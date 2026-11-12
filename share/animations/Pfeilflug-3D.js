@@ -206,6 +206,7 @@ function makeArrow(opacity) {
 
 // --- Hauptfunktion ----------------------------------------------------------------------------------------------------
 const SLIDER_AREA = 34;       // px unten für den Regler
+const END_EXTRA = 0.10;       // s, die der Regler über das Ende des Flugs hinausreicht (größtes Zeitfenster): alle Kopien erreichen das Ziel
 const WINDOWS = [0.10, 0.03, 0.01, 0];   // s wählbare Zeitfenster Δt
 const GHOSTS = 16;
 const SLOW = 0.2;             // Zeitlupe: 1 s Pfeilflug dauert 5 s
@@ -361,22 +362,24 @@ export function initArrowAnimation(containerId) {
 
   function renderFrame() {
     const t = Math.min(Math.max(clock - PRE, 0), T);
-    slider.value = String(t / T);
+    slider.value = String(Math.min(Math.max(clock - PRE, 0), T + END_EXTRA) / (T + END_EXTRA));
     const cur = stateAt(t);
     arrow.position.set(cur.x, cur.y, 0); arrow.rotation.set(0, 0, cur.phi);
     followArrow(cur.x, cur.y);
-    // Zeitfenster [t - Δt, t]; ganz am Anfang (t < Δt) stattdessen [t, t + Δt]
-    const tA = t >= tau ? t - tau : t, tB = t >= tau ? t : Math.min(t + tau, T);
-    const dtEff = tB - tA;
-    const showGhosts = tau > 0 && dtEff > 0.0004;
+    // Kopien: die k-te Kopie zeigt den Pfeil zur Zeit tRaw - Δt·k/N (tRaw läuft auch vor dem Start und nach dem Ziel weiter,
+    // der Ort ist dort der Start- bzw. Zielort). Beim Start fliegt erst der Pfeil los, dann die nächste Kopie usw.;
+    // im Ziel kommt erst der Pfeil an, danach nacheinander alle Kopien, bis alle wieder an einem Ort vereint sind.
+    const tRaw = clock - PRE;
+    const showGhosts = tau > 0;
     ghosts.forEach((gh, k) => {
       gh.visible = showGhosts;
       if (!showGhosts) return;
-      const s = stateAt(tB - dtEff * (k + 1) / GHOSTS);
+      const s = stateAt(tRaw - tau * (k + 1) / GHOSTS);
       gh.position.set(s.x, s.y, 0); gh.rotation.set(0, 0, s.phi);
     });
-    const pA = stateAt(tA), pB = stateAt(tB);
+    const pA = stateAt(tRaw - tau), pB = cur;   // ältester Zeitpunkt des Fensters und aktueller Pfeil
     const dx = Math.hypot(pB.x - pA.x, pB.y - pA.y);
+    const dtEff = tau;
     // Maßlinie unter dem Pfeil, von Pfeilmitte zu Pfeilmitte
     [bar, tickA, tickB].forEach((m) => { m.visible = showGhosts; });
     if (showGhosts) {
@@ -425,7 +428,7 @@ export function initArrowAnimation(containerId) {
     if (rafId) cancelAnimationFrame(rafId);
     playControl.refresh();
   }
-  slider.addEventListener('input', () => { stop(); clock = PRE + parseFloat(slider.value) * T; renderFrame(); });
+  slider.addEventListener('input', () => { stop(); clock = PRE + parseFloat(slider.value) * (T + END_EXTRA); renderFrame(); });
   // #: Ein Ziehen (Drehen der Ansicht) soll die Zeit nicht anhalten: Klick nach Ziehen wird verworfen.
   let downX = 0, downY = 0, dragged = false;
   renderer.domElement.addEventListener('pointerdown', (e) => { downX = e.clientX; downY = e.clientY; dragged = false; });
