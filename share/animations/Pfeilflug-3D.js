@@ -209,6 +209,8 @@ const SLIDER_AREA = 34;       // px unten für den Regler
 const END_EXTRA = 0.10;       // s, die der Regler über das Ende des Flugs hinausreicht (größtes Zeitfenster): alle Kopien erreichen das Ziel
 const WINDOWS = [0.10, 0.03, 0.01, 0];   // s wählbare Zeitfenster Δt
 const GHOSTS = 16;
+const FUTURE = 2;             // zusätzliche blasse Kopien in der Zukunft, je einen Zeitschritt (Δt / GHOSTS) vor dem Vollfarbpfeil
+const START_EXTRA = 0.10 * FUTURE / GHOSTS;   // s, die der Regler vor dem Start beginnt (größtes Zeitfenster × FUTURE / GHOSTS): am Anfang sind alle Kopien beieinander
 const SLOW = 0.2;             // Zeitlupe: 1 s Pfeilflug dauert 5 s
 const PRE = 0.12, HOLD = 0.5; // s (Simulationszeit) Ruhe vor dem Abschuss / nach dem Treffer
 
@@ -291,7 +293,7 @@ export function initArrowAnimation(containerId) {
   const T = (flight.xs.length - 1) * SIM_DT;
   const arrow = makeArrow(1); scene.add(arrow);
   const ghosts = [];
-  for (let i = 0; i < GHOSTS; i++) { const gh = makeArrow(0.2); gh.visible = false; scene.add(gh); ghosts.push(gh); }
+  for (let i = 0; i < GHOSTS + FUTURE; i++) { const gh = makeArrow(0.2); gh.visible = false; scene.add(gh); ghosts.push(gh); }
   // Maßlinie unter dem Pfeil für den Weg Δx im Zeitfenster (mit Beschriftung)
   const barMat = new THREE.MeshBasicMaterial({ color: 0xd63a2f });
   const bar = new THREE.Mesh(new THREE.BoxGeometry(1, 0.05, 0.05), barMat);
@@ -362,7 +364,7 @@ export function initArrowAnimation(containerId) {
 
   function renderFrame() {
     const t = Math.min(Math.max(clock - PRE, 0), T);
-    slider.value = String(Math.min(Math.max(clock - PRE, 0), T + END_EXTRA) / (T + END_EXTRA));
+    slider.value = String((Math.min(Math.max(clock - PRE, -START_EXTRA), T + END_EXTRA) + START_EXTRA) / (T + START_EXTRA + END_EXTRA));
     const cur = stateAt(t);
     arrow.position.set(cur.x, cur.y, 0); arrow.rotation.set(0, 0, cur.phi);
     followArrow(cur.x, cur.y);
@@ -374,7 +376,8 @@ export function initArrowAnimation(containerId) {
     ghosts.forEach((gh, k) => {
       gh.visible = showGhosts;
       if (!showGhosts) return;
-      const s = stateAt(tRaw - tau * (k + 1) / GHOSTS);
+      // k >= GHOSTS: zusätzliche blasse Kopien in der Zukunft, ein bzw. zwei Zeitschritte vor dem Vollfarbpfeil
+      const s = stateAt(k >= GHOSTS ? tRaw + tau * (k - GHOSTS + 1) / GHOSTS : tRaw - tau * (k + 1) / GHOSTS);
       gh.position.set(s.x, s.y, 0); gh.rotation.set(0, 0, s.phi);
     });
     const pA = stateAt(tRaw - tau), pB = cur;   // ältester Zeitpunkt des Fensters und aktueller Pfeil
@@ -428,7 +431,7 @@ export function initArrowAnimation(containerId) {
     if (rafId) cancelAnimationFrame(rafId);
     playControl.refresh();
   }
-  slider.addEventListener('input', () => { stop(); clock = PRE + parseFloat(slider.value) * (T + END_EXTRA); renderFrame(); });
+  slider.addEventListener('input', () => { stop(); clock = PRE - START_EXTRA + parseFloat(slider.value) * (T + START_EXTRA + END_EXTRA); renderFrame(); });
   // #: Ein Ziehen (Drehen der Ansicht) soll die Zeit nicht anhalten: Klick nach Ziehen wird verworfen.
   let downX = 0, downY = 0, dragged = false;
   renderer.domElement.addEventListener('pointerdown', (e) => { downX = e.clientX; downY = e.clientY; dragged = false; });
