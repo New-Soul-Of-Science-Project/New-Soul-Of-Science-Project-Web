@@ -293,7 +293,12 @@ export function initArrowAnimation(containerId) {
   const T = (flight.xs.length - 1) * SIM_DT;
   const arrow = makeArrow(1); scene.add(arrow);
   const ghosts = [];
-  for (let i = 0; i < GHOSTS + FUTURE; i++) { const gh = makeArrow(0.2); gh.visible = false; scene.add(gh); ghosts.push(gh); }
+  for (let i = 0; i < GHOSTS + FUTURE; i++) {
+    // Je weiter die Kopie zeitlich vom Vollfarbpfeil entfernt ist (d Zeitschritte), desto blasser: 0,25 bei d = 1 bis 0,06 bei d = 16
+    const d = i >= GHOSTS ? i - GHOSTS + 1 : i + 1;
+    const opacity = 0.06 + 0.19 * (1 - (Math.min(d, GHOSTS) - 1) / (GHOSTS - 1));
+    const gh = makeArrow(opacity); gh.visible = false; scene.add(gh); ghosts.push(gh);
+  }
   // Maßlinie unter dem Pfeil für den Weg Δx im Zeitfenster (mit Beschriftung)
   const barMat = new THREE.MeshBasicMaterial({ color: 0xd63a2f });
   const bar = new THREE.Mesh(new THREE.BoxGeometry(1, 0.05, 0.05), barMat);
