@@ -23,6 +23,11 @@ const FONT = '"Open Sans", Arial, sans-serif';
 const SUB = '₀₁₂₃₄₅₆₇₈₉';
 function sub(n) { return String(n).split('').map((c) => SUB[+c]).join(''); }
 // #: Laufende Zahlen immer mit zwei Nachkommastellen, damit die Anzeige nicht springt.
+const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(n) { return String(n).split('').map((c) => SUP[+c]).join(''); }
+// #: Ort der Marke A(n) in Einheiten des Vorsprungs D (für q = 1/2): A(n) = 2 - 1/2^(n-1) = (2^n - 1) / 2^(n-1).
+// Bei kleinem n als Bruch (1, 3/2, 7/4, ...), bei größerem n in Potenzform, damit die Beschriftung kurz bleibt.
+function markerFraction(n) { return n <= 6 ? (n === 1 ? '1' : (Math.pow(2, n) - 1) + '/' + Math.pow(2, n - 1)) : '2 − 1/2' + sup(n - 1); }
 function deNum(n) { return n.toFixed(2).replace('.', ','); }
 function fmtLen(m) {
   const a = Math.abs(m);
@@ -234,7 +239,7 @@ export function initAchillesAnimation(containerId, options = {}) {
     const r = Math.max(1 - t / tStar, 1e-12);
     const passed = Math.floor(Math.log(r) / Math.log(q) + 1e-9);   // Zahl der Marken, die Achilles schon passiert hat
     const nEt = Math.min(passed + 1, N_MAX);
-    ctx.font = '600 18px ' + FONT; ctx.textAlign = 'center';
+    ctx.font = '600 20px ' + FONT; ctx.textAlign = 'center';
     let lastLabelX = -1e9;
     for (let n = Math.min(nEt + 8, N_MAX + 6); n >= 1; n--) {
       const px = sx(marker(n));
@@ -243,7 +248,8 @@ export function initAchillesAnimation(containerId, options = {}) {
       ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = isTarget ? 4 : 3;
       ctx.beginPath(); ctx.moveTo(px, GY); ctx.lineTo(px, GY - 78); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(px, GY - 78); ctx.lineTo(px + 26, GY - 69); ctx.lineTo(px, GY - 60); ctx.closePath(); ctx.fill();
-      if (Math.abs(px - lastLabelX) > 44) { ctx.fillText('A' + sub(n), px + 2, GY - 86); lastLabelX = px; }
+      const txt = 'A' + sub(n) + ' = ' + markerFraction(n), tw = ctx.measureText(txt).width;
+      if (Math.abs(px - lastLabelX) > tw + 14) { ctx.fillText(txt, px + 2, GY - 86); lastLabelX = px; }
     }
     if (view === 'wirklichkeit') { // Überholpunkt
       const px = sx(xOver);
@@ -280,7 +286,7 @@ export function initAchillesAnimation(containerId, options = {}) {
     let text = it('t') + ' = ' + deNum(t) + ' s';
     if (view === 'zenon') {
       const g = D * Math.pow(q, nEt - 1);
-      text += '<br>Etappe ' + it('n') + ' = ' + nEt + ' (Ziel A' + sub(nEt) + ')<br>Länge der Etappe: ' + fmtLen(g) + '<br>Dauer der Etappe: ' + fmtTime(g / V_A);
+      text += '<br>Etappe ' + it('n') + ' = ' + nEt + ' (Ziel A' + sub(nEt) + ')<br>Länge der Etappe: ' + fmtLen(g) + '<br>Dauer der Etappe: ' + fmtTime(g / V_A) + '<br><span style="font-size:16px;">Marken in Einheiten des Vorsprungs Δ' + it('x') + ' = ' + fmtLen(D) + '</span>';
     } else {
       text += '<br>Achilles: ' + String(V_A).replace('.', ',') + ' m/s, Schildkröte: ' + String(q * V_A).replace('.', ',') + ' m/s';
     }
