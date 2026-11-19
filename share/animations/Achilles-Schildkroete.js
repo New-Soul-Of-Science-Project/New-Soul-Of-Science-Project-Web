@@ -312,7 +312,16 @@ export function initAchillesAnimation(containerId, options = {}) {
   function syncWithSlide() {
     const section = container.closest('section');
     if (section && section.classList.contains('present')) start(); else stop();
+    renderFrame();
   }
+  // #: Der Browser (vor allem Safari) kann den Inhalt einer Zeichenfläche verwerfen, wenn man zwischendurch woanders war
+  // (anderer Tab, anderes Programm, ausgeblendete Folie). Läuft die Animation, wird sofort neu gezeichnet; steht sie, bleibt
+  // die Fläche leer. Deshalb zusätzlich neu zeichnen, sobald Seite oder Folie wieder sichtbar werden.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) renderFrame(); });
+  window.addEventListener('focus', () => renderFrame());
+  window.addEventListener('pageshow', () => renderFrame());
+  if (typeof IntersectionObserver === 'function') new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) renderFrame(); }).observe(container);
+  new ResizeObserver(() => { if (container.clientWidth > 0) renderFrame(); }).observe(container);
   syncWithSlide();
   if (window.Reveal && typeof window.Reveal.on === 'function') {
     window.Reveal.on('slidechanged', syncWithSlide);

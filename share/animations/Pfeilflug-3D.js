@@ -410,7 +410,7 @@ export function initArrowAnimation(containerId) {
       text += 'Weg Δ' + it('x') + ' = 0 m<br>Geschwindigkeit Δ' + it('x') + ' / Δ' + it('t') + ' = 0 / 0 – nicht bestimmbar';
     } else {
       const v = dtEff > 0 ? dx / dtEff : 0;
-      text += 'Weg Δ' + it('x') + ' = ' + deNum(dx, 2) + ' m<br>Geschwindigkeit Δ' + it('x') + ' / Δ' + it('t') + ' = ' + deNum(v, 0) + ' m/s';
+      text += 'Weg Δ' + it('x') + ' = ' + deNum(dx, 2) + ' m<br>Geschwindigkeit Δ' + it('x') + ' / Δ' + it('t') + ' = ' + deNum(v, 2) + ' m/s';
     }
     hud.innerHTML = text;
     renderer.render(scene, camera);
@@ -454,6 +454,7 @@ export function initArrowAnimation(containerId) {
   function syncWithSlide() {
     const section = container.closest('section');
     if (section && section.classList.contains('present')) start(); else stop();
+    renderFrame();
   }
   resetView(stateAt(clock - PRE).x, stateAt(clock - PRE).y);
   controls.addEventListener('change', () => { if (!inRender) renderFrame(); });
@@ -470,6 +471,12 @@ export function initArrowAnimation(containerId) {
     };
     console.log(out.INIT_OFFSET, out); return out;
   };
+  // #: Nach Rückkehr (anderer Tab, ausgeblendete Folie) neu zeichnen; der Browser kann den Inhalt der Zeichenfläche verworfen haben.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) renderFrame(); });
+  window.addEventListener('focus', () => renderFrame());
+  window.addEventListener('pageshow', () => renderFrame());
+  renderer.domElement.addEventListener('webglcontextrestored', () => renderFrame());
+  if (typeof IntersectionObserver === 'function') new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) renderFrame(); }).observe(container);
   syncWithSlide();
   if (window.Reveal && typeof window.Reveal.on === 'function') {
     window.Reveal.on('slidechanged', syncWithSlide);
