@@ -27,7 +27,30 @@ const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 function sup(n) { return String(n).split('').map((c) => SUP[+c]).join(''); }
 // #: Ort der Marke A(n) in Einheiten des Vorsprungs D (für q = 1/2): A(n) = 2 - 1/2^(n-1) = (2^n - 1) / 2^(n-1).
 // Bei kleinem n als Bruch (1, 3/2, 7/4, ...), bei größerem n in Potenzform, damit die Beschriftung kurz bleibt.
-function markerFraction(n) { return n <= 6 ? (n === 1 ? '1' : (Math.pow(2, n) - 1) + '/' + Math.pow(2, n - 1)) : '2 − 1/2' + sup(n - 1); }
+function markerFraction(n) { return n <= 6 ? (n === 1 ? '1' : (Math.pow(2, n) - 1) + '/' + Math.pow(2, n - 1)) : '(2 − 1/2' + sup(n - 1) + ')'; }
+// #: Primfaktorzerlegung (Probedivision genügt für die hier vorkommenden Zahlen 2^n - 1 bis n = 26).
+function factorize(m) {
+  const f = [];
+  for (let p = 2; p * p <= m; p++) { let e = 0; while (m % p === 0) { m /= p; e++; } if (e) f.push([p, e]); }
+  if (m > 1) f.push([m, 1]);
+  return f;
+}
+// #: Zähler (Primfaktoren) durch 2^e, gekürzt; zum Beispiel (45, 8) -> (3²·5)/2⁸.
+function primeOverPowerOfTwo(num, e) {
+  while (num % 2 === 0 && e > 0) { num /= 2; e--; }
+  const f = num === 1 ? '1' : factorize(num).map(([p, x]) => p + (x > 1 ? sup(x) : '')).join('·');
+  if (e === 0) return f;
+  return (f.includes('·') ? '(' + f + ')' : f) + '/' + (e === 1 ? '2' : '2' + sup(e));
+}
+// #: Ort der Marke A(n) als Bruch aus Primzahlpotenzen, z. B. A(4) = (3·5)/2³, A(6) = (3²·7)/2⁵.
+function markerPrimeFraction(n) {
+  if (n === 1) return '1';
+  const f = factorize(Math.pow(2, n) - 1).map(([p, e]) => p + (e > 1 ? sup(e) : '')).join('·');
+  const den = n - 1 === 1 ? '2' : '2' + sup(n - 1);
+  return (f.includes('·') ? '(' + f + ')' : f) + '/' + den;
+}
+// #: Länge der Etappe n in Einheiten des Vorsprungs D (für q = 1/2): 1, 1/2, 1/2², 1/2³, ...
+function etappeFraction(n) { return n === 1 ? '1' : n === 2 ? '1/2' : '1/2' + sup(n - 1); }
 function deNum(n) { return n.toFixed(2).replace('.', ','); }
 function fmtLen(m) {
   const a = Math.abs(m);
@@ -162,6 +185,7 @@ export function initAchillesAnimation(containerId, options = {}) {
   panel.innerHTML = '<div style="margin-bottom:6px;">Ansicht</div>';
   const btnWrap = document.createElement('div');
   panel.appendChild(btnWrap);
+  let notation = 'bruch';   // Schreibweise der Marken: 'bruch' (gekürzte Brüche) oder 'prim' (Primzahlpotenzen)
   const VIEWS = [['wirklichkeit', 'Wirklichkeit'], ['zenon', 'Zenons Ansicht']];
   const buttons = VIEWS.map(([id, label]) => {
     const b = document.createElement('button');
@@ -175,6 +199,23 @@ export function initAchillesAnimation(containerId, options = {}) {
     buttons.forEach(([id, b]) => { const on = id === view; b.style.background = on ? '#cc3333' : '#fff'; b.style.color = on ? '#fff' : '#cc3333'; });
   }
   styleButtons();
+  const nHead = document.createElement('div');
+  nHead.style.cssText = 'margin:8px 0 6px 0;'; nHead.textContent = 'Schreibweise der Marken';
+  panel.appendChild(nHead);
+  const nWrap = document.createElement('div');
+  panel.appendChild(nWrap);
+  const nButtons = [['bruch', 'Brüche'], ['prim', 'Primzahlpotenzen']].map(([id, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    b.style.cssText = 'margin-left:6px; padding:4px 12px; font:inherit; border:2px solid #cc3333; border-radius:6px; cursor:pointer;';
+    b.addEventListener('click', () => { notation = id; styleNotation(); renderFrame(); });
+    nWrap.appendChild(b);
+    return [id, b];
+  });
+  function styleNotation() {
+    nButtons.forEach(([id, b]) => { const on = id === notation; b.style.background = on ? '#cc3333' : '#fff'; b.style.color = on ? '#fff' : '#cc3333'; });
+  }
+  styleNotation();
   container.appendChild(panel);
 
   const hud = document.createElement('div');
@@ -248,7 +289,7 @@ export function initAchillesAnimation(containerId, options = {}) {
       ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = isTarget ? 4 : 3;
       ctx.beginPath(); ctx.moveTo(px, GY); ctx.lineTo(px, GY - 78); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(px, GY - 78); ctx.lineTo(px + 26, GY - 69); ctx.lineTo(px, GY - 60); ctx.closePath(); ctx.fill();
-      const txt = 'A' + sub(n) + ' = ' + markerFraction(n), tw = ctx.measureText(txt).width;
+      const txt = 'A' + sub(n) + ' = ' + (notation === 'prim' ? markerPrimeFraction(n) : markerFraction(n)) + ' · ' + D + ' m', tw = ctx.measureText(txt).width;
       if (Math.abs(px - lastLabelX) > tw + 14) { ctx.fillText(txt, px + 2, GY - 86); lastLabelX = px; }
     }
     if (view === 'wirklichkeit') { // Überholpunkt
@@ -270,7 +311,10 @@ export function initAchillesAnimation(containerId, options = {}) {
       ctx.strokeStyle = '#b3261e'; ctx.fillStyle = '#b3261e'; ctx.lineWidth = 3;
       ctx.beginPath(); ctx.moveTo(bx0, by); ctx.lineTo(bx1, by); ctx.moveTo(bx0, by - 9); ctx.lineTo(bx0, by + 9); ctx.moveTo(bx1, by - 9); ctx.lineTo(bx1, by + 9); ctx.stroke();
     }
-    let label = gapM >= 0 ? (view === 'zenon' ? 'Rest bis zur Schildkröte: ' : 'Abstand: ') + fmtLen(gapM) : 'Achilles liegt vorn: ' + fmtLen(-gapM);
+    // Im Modus "Primzahlpotenzen" (Zenons Ansicht): Rest = Faktor (von 1 bis 1/2 laufend) · Länge der Etappe als Bruch · D
+    // Der Rest läuft stetig, deshalb auf 1/64 der Etappenlänge gerundet: Rest ≈ k / 2^(n+5) · D mit ganzem k (32 bis 64).
+    const restPrim = '≈ ' + primeOverPowerOfTwo(Math.max(0, Math.round(gapM / (D * Math.pow(q, nEt - 1)) * 64)), nEt + 5) + ' · ' + D + ' m';
+    let label = gapM >= 0 ? (view === 'zenon' ? 'Rest bis zur Schildkröte: ' : 'Abstand: ') + (view === 'zenon' && notation === 'prim' ? restPrim : fmtLen(gapM)) : 'Achilles liegt vorn: ' + fmtLen(-gapM);
     ctx.font = '600 24px ' + FONT; ctx.textAlign = 'center';
     const lw = ctx.measureText(label).width + 20, lx = Math.min(Math.max((bx0 + bx1) / 2, lw / 2 + 4), W - lw / 2 - 4);
     ctx.fillStyle = 'rgba(255,255,255,0.88)'; ctx.beginPath(); ctx.roundRect(lx - lw / 2, by - 44, lw, 32, 7); ctx.fill();
@@ -286,7 +330,7 @@ export function initAchillesAnimation(containerId, options = {}) {
     let text = it('t') + ' = ' + deNum(t) + ' s';
     if (view === 'zenon') {
       const g = D * Math.pow(q, nEt - 1);
-      text += '<br>Etappe ' + it('n') + ' = ' + nEt + ' (Ziel A' + sub(nEt) + ')<br>Länge der Etappe: ' + fmtLen(g) + '<br>Dauer der Etappe: ' + fmtTime(g / V_A) + '<br><span style="font-size:16px;">Marken in Einheiten des Vorsprungs Δ' + it('x') + ' = ' + fmtLen(D) + '</span>';
+      text += '<br>Etappe ' + it('n') + ' = ' + nEt + ' (Ziel A' + sub(nEt) + ')<br>Länge der Etappe: ' + (notation === 'prim' ? etappeFraction(nEt) + ' · ' + D + ' m' : fmtLen(g)) + '<br>Dauer der Etappe: ' + fmtTime(g / V_A) + '<br><span style="font-size:16px;">Marken in Einheiten des Vorsprungs Δ' + it('x') + ' = ' + fmtLen(D) + '</span>';
     } else {
       text += '<br>Achilles: ' + String(V_A).replace('.', ',') + ' m/s, Schildkröte: ' + String(q * V_A).replace('.', ',') + ' m/s';
     }
