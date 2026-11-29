@@ -2,7 +2,8 @@
 // Die natürlichen Zahlen n = 1, 2, 3, ... kommen der Reihe nach hinzu. Von den Primfaktoren jeder Zahl werden nur die
 // noch fehlenden gesammelt; so ist die Zahl der Teile N immer das kleinste gemeinsame Vielfache der Zahlen 1 bis n
 // (wie die Konstruktion in "Zwei-Konstruktionen-von-s-3D.html"). Alle früheren Teilpunkte bleiben erhalten. Die Farbe
-// eines Teilpunkts zeigt, durch welche Primzahl er neu hinzugekommen ist. Die Lupe darunter zeigt die Umgebung eines
+// eines Teilpunkts zeigt, durch welche Primzahl er neu hinzugekommen ist. Mit den Primzahlknöpfen lässt sich filtern:
+// nur die Faktoren der gewählten Primzahlen werden gesammelt. Die Lupe darunter zeigt die Umgebung eines
 // gesuchten Punkts (anfangs 1/3, auf beiden Strecken mit der Maus verschiebbar) und vergrößert so stark, dass immer
 // etwa gleich viele Teile sichtbar sind.
 // Der Regler unten läuft durch die Zahlen n. Klick in die Grafik oder das Symbol links vor dem Regler spielt
@@ -12,7 +13,8 @@ import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=2';
 // --- Modell -----------------------------------------------------------------------------------------------------------
 const PRIMES = [2, 3, 5, 7];
 const COLORS = { 1: '#222', 2: '#1f6fb4', 3: '#c8262b', 5: '#238b23', 7: '#c97a00' };
-const N_TOP = 10;                     // größte gezeigte Zahl n (N = 2520)
+const N_TOP = 10;                     // größte Zahl n, wenn alle Primzahlen gewählt sind
+const PARTS_TOP = 2520;               // höchste Zahl der Teile N (= kgV der Zahlen 1 bis N_TOP)
 const STEP_S = 2.4;                   // s je Schritt beim Abspielen
 const HOLD_S = 4.0;                   // s Ruhe am Ende vor dem Neustart
 const GROW_MS = 700;                  // Wachsen der neuen Teilstriche
@@ -47,9 +49,25 @@ function factorize(m) {
   for (let p = 2; m > 1; p++) { let e = 0; while (m % p === 0) { m /= p; e++; } if (e) f.push([p, e]); }
   return f;
 }
-// #: STEPS[i] = Faktor, um den N beim Hinzukommen der Zahl n = i + 2 wächst (1: schon enthalten).
-const STEPS = [];
-for (let n = 2, N = 1; n <= N_TOP; n++) { const factor = n / gcd(N, n); STEPS.push(factor); N *= factor; }
+// #: Folge der Haltepunkte zu den gewählten Primzahlen: "ns[i]" ist die Zahl n im Schritt i + 1, "factors[i]" der
+// Faktor, um den N dabei wächst (1: schon enthalten). Mit allen Primzahlen kommt jede Zahl n bis N_TOP vor; mit Filter
+// nur die Zahlen, die einen neuen Faktor bringen (die Potenzen der gewählten Primzahlen), solange N <= PARTS_TOP.
+function buildSequence(primes) {
+  const all = primes.length === PRIMES.length;
+  const ns = [], factors = [];
+  for (let n = 2, N = 1; all ? n <= N_TOP : n <= PARTS_TOP; n++) {
+    const f = factorize(n);
+    if (!all && !(f.length === 1 && primes.includes(f[0][0]))) continue;
+    const factor = n / gcd(N, n);
+    if (N * factor > PARTS_TOP) break;
+    ns.push(n); factors.push(factor); N *= factor;
+  }
+  return { ns, factors };
+}
+// #: Aufzählung "2", "2 und 5", "2, 3 und 5".
+function listing(items) {
+  return items.length === 1 ? String(items[0]) : items.slice(0, -1).join(', ') + ' und ' + items[items.length - 1];
+}
 
 // --- Hauptfunktion ----------------------------------------------------------------------------------------------------
 export function initRasterAnimation(containerId) {
@@ -71,7 +89,9 @@ export function initRasterAnimation(containerId) {
   const ctx = canvas.getContext('2d');
   ctx.scale(dpr, dpr);
 
-  const history = STEPS;               // Faktor je Schritt
+  let active = PRIMES.slice();         // gewählte Primzahlen
+  let sequence = buildSequence(active);
+  let history = sequence.factors;      // Faktor je Schritt
   let step = 0;                        // gezeigter Schritt (0: n = 1, die ungeteilte Strecke)
   let target = { p: 1, q: 3, x: 1 / 3 };  // gesuchter Punkt; q = 0: frei gewählte Stelle ohne einfachen Bruch
   let grownAt = 0, growRaf = null;
@@ -85,23 +105,47 @@ export function initRasterAnimation(containerId) {
 
   // Anzeige links oben
   const hud = document.createElement('div');
-  hud.style.cssText = 'position:absolute; left:14px; top:10px; font-family:' + FONT + '; font-size:24px; line-height:1.5; color:#111; pointer-events:none;';
+  hud.style.cssText = 'position:absolute; left:14px; top:10px; font-family:' + FONT + '; font-size:' + (W < 1300 ? 19 : 24) + 'px; line-height:1.5; color:#111; pointer-events:none;';
   container.appendChild(hud);
 
   // Knöpfe rechts oben
   const panel = document.createElement('div');
   panel.style.cssText = 'position:absolute; right:14px; top:12px; font-family:' + FONT + '; font-size:19px; text-align:right;';
-  function makeButton(label, color, onClick) {
+  function makeButton(label, color, onClick, parent = panel) {
     const bt = document.createElement('button');
     bt.type = 'button'; bt.textContent = label;
     bt.style.cssText = 'margin-left:8px; padding:6px 16px; font:inherit; font-weight:600; border:2px solid ' + color + '; color:' + color + '; background:#fff; border-radius:6px; cursor:pointer;';
     bt.addEventListener('click', onClick);
-    panel.appendChild(bt);
+    parent.appendChild(bt);
     return bt;
   }
   makeButton('n zurück', '#4a7a3a', () => go(step - 1));
   makeButton('n weiter', '#4a7a3a', () => go(step + 1));
-  makeButton('Zurücksetzen', '#555', () => go(0));
+  makeButton('Zurücksetzen', '#555', () => { setPrimes(PRIMES.slice()); go(0); });
+  // Zweite Reihe: Primzahlfilter
+  const filterRow = document.createElement('div');
+  filterRow.style.cssText = 'margin-top:10px;';
+  filterRow.appendChild(document.createTextNode('Primzahlen:'));
+  panel.appendChild(filterRow);
+  const primeButtons = PRIMES.map((p) => makeButton(String(p), COLORS[p], () => togglePrime(p), filterRow));
+  primeButtons.forEach((bt) => { bt.style.minWidth = '48px'; });
+  // #: Auswahl übernehmen (ausgefüllter Knopf = berücksichtigt) und die zugehörige Folge bilden.
+  function setPrimes(primes) {
+    active = primes;
+    sequence = buildSequence(active); history = sequence.factors; step = 0;
+    primeButtons.forEach((bt, i) => {
+      const on = active.includes(PRIMES[i]);
+      bt.setAttribute('aria-pressed', String(on));
+      bt.style.background = on ? COLORS[PRIMES[i]] : '#fff';
+      bt.style.color = on ? '#fff' : COLORS[PRIMES[i]];
+    });
+  }
+  // #: Eine Primzahl bleibt immer gewählt; nach jeder Änderung beginnt die Folge neu.
+  function togglePrime(p) {
+    const next = PRIMES.filter((q) => (q === p) !== active.includes(q));
+    if (next.length === 0) return;
+    stop(); setPrimes(next); start();
+  }
   container.appendChild(panel);
 
   // Regler: Teilungsschritt
@@ -122,7 +166,7 @@ export function initRasterAnimation(containerId) {
   // #: Zu Schritt "s" gehen (Abspielen anhalten); beim Vorwärtsgehen wachsen die neuen Striche.
   function go(s) {
     stop();
-    const next = Math.min(Math.max(s, 0), STEPS.length);
+    const next = Math.min(Math.max(s, 0), history.length);
     if (next > step) { step = next; grow(); } else step = next;
     renderFrame();
   }
@@ -160,7 +204,7 @@ export function initRasterAnimation(containerId) {
 
   function renderFrame() {
     const N = partsAt(step);
-    slider.max = String(STEPS.length); slider.value = String(step);
+    slider.max = String(history.length); slider.value = String(step);
     ctx.fillStyle = '#f7f5ec'; ctx.fillRect(0, 0, W, H);
 
     // ganze Strecke
@@ -204,16 +248,18 @@ export function initRasterAnimation(containerId) {
     ctx.fillText(msg, W / 2, Y_LENS - 74);
 
     // Anzeige links oben: die hinzukommende Zahl n mit ihren Primfaktoren, darunter das gesammelte N
-    const n = step + 1;
+    const n = step === 0 ? 1 : sequence.ns[step - 1];
     const col = (p, txt) => '<span style="color:' + COLORS[p] + '; font-weight:700;">' + txt + '</span>';
     const powers = (m) => factorize(m).map(([p, e]) => col(p, p + (e > 1 ? sup(e) : ''))).join(' · ');
     let text;
     if (n === 1) text = 'Zahl <i>n</i> = 1: die ganze Strecke<br><i>N</i> = 1 Teil';
     else {
-      const factor = STEPS[step - 1], f = factorize(n);
+      const factor = history[step - 1], f = factorize(n);
       text = 'Zahl <i>n</i> = <b>' + n + '</b>' + (f.length === 1 && f[0][1] === 1 ? ', eine Primzahl' : ' = ' + powers(n)) + ': ';
       text += factor > 1 ? 'neu ist der Faktor ' + col(factor, factor) : 'schon ganz enthalten';
-      text += '<br><i>N</i> = ' + powers(N) + (factorize(N).length > 1 || factorize(N)[0][1] > 1 ? ' = ' + N : '') + ' Teile, teilbar durch alle Zahlen von 1 bis ' + n;
+      text += '<br><i>N</i> = ' + powers(N) + (factorize(N).length > 1 || factorize(N)[0][1] > 1 ? ' = ' + N : '') + ' Teile, teilbar durch alle Zahlen ';
+      text += active.length === PRIMES.length ? 'von 1 bis ' + n
+        : 'bis ' + n + ', die nur aus ' + (active.length === 1 ? 'der ' : '') + listing(active.map((p) => col(p, p))) + ' bestehen';
     }
     hud.innerHTML = text + '<br>Abstand zweier Teilpunkte: ' + (N === 1 ? '1' : '1/' + N);
   }
@@ -263,13 +309,13 @@ export function initRasterAnimation(containerId) {
   let running = false, timer = null;
   function tick() {
     if (!running) return;
-    if (step >= STEPS.length) step = 0; else { step++; grow(); }
+    if (step >= history.length) step = 0; else { step++; grow(); }
     renderFrame();
-    timer = setTimeout(tick, (step >= STEPS.length ? HOLD_S : STEP_S) * 1000);
+    timer = setTimeout(tick, (step >= history.length ? HOLD_S : STEP_S) * 1000);
   }
   function start() {
     if (running) return;
-    if (step >= STEPS.length) step = 0;
+    if (step >= history.length) step = 0;
     running = true; timer = setTimeout(tick, STEP_S * 1000); renderFrame(); playControl.refresh();
   }
   function stop() { running = false; clearTimeout(timer); playControl.refresh(); }
@@ -287,7 +333,7 @@ export function initRasterAnimation(containerId) {
   function syncWithSlide() {
     const section = container.closest('section');
     const now = !!(section && section.classList.contains('present'));
-    if (now && !present) { stop(); step = 0; start(); }
+    if (now && !present) { stop(); setPrimes(PRIMES.slice()); start(); }
     if (!now) stop();
     present = now;
     renderFrame();
@@ -298,6 +344,7 @@ export function initRasterAnimation(containerId) {
   window.addEventListener('pageshow', () => renderFrame());
   if (typeof IntersectionObserver === 'function') new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) renderFrame(); }).observe(container);
   new ResizeObserver(() => { if (container.clientWidth > 0) renderFrame(); }).observe(container);
+  setPrimes(active);
   if (window.Reveal && typeof window.Reveal.on === 'function') {
     window.Reveal.on('slidechanged', syncWithSlide);
     window.Reveal.on('ready', syncWithSlide);
