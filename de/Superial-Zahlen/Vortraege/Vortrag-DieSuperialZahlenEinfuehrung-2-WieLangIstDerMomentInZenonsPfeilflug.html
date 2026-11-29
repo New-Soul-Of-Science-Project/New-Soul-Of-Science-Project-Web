@@ -151,20 +151,47 @@
     <section data-title="Was die Erzählung zeigt">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Was die Erzählung zeigt</h2>
-      <p style="margin: 2em 0 0.3em 0;">Mit der Hälfte: Teile durch <span class="mjx-pending">\( 2,\; 2^{2},\; 2^{3},\; \ldots,\; 2^{\omega} \)</span>.</p>
-      <p style="margin: 0.3em 0;">Mit einem Drittel: Teile durch <span class="mjx-pending">\( 3,\; 3^{2},\; 3^{3},\; \ldots,\; 3^{\omega} \)</span>.</p>
-      <p style="margin: 0.3em 0;">Mit einem Sechstel: Teile durch <span class="mjx-pending">\( 2 \cdot 3,\; (2 \cdot 3)^{2},\; (2 \cdot 3)^{3},\; \ldots,\; 2^{\omega} \cdot 3^{\omega} \)</span>.</p>
-      <p style="margin: 0.3em 0;">Jede Primzahl bringt ihre eigene Teilung mit.</p>
-      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Mit unendlich großen Exponenten umfasst diese Teilung alle Radikale, alle Radikalformen und sogar alle reell algebraischen Zahlen.</p>
-      <p style="margin: 2em 0 0.3em 0;">Dafür habe ich Beweise. Ich zeige sie später.</p>
+      <p style="margin: 2em 0 0.3em 0;">Mit der Hälfte: <span class="mjx-pending">\( 2,\; 2^{2},\; 2^{3},\; \ldots \)</span></p>
+      <p style="margin: 0.3em 0;">Mit einem Drittel: <span class="mjx-pending">\( 3,\; 3^{2},\; 3^{3},\; \ldots \)</span></p>
+      <p style="margin: 0.3em 0;">Mit einem Sechstel: <span class="mjx-pending">\( 2^{a} \cdot 3^{b} \)</span> mit beliebigen natürlichen Zahlen <span class="mjx-pending">\( a \)</span> und <span class="mjx-pending">\( b \)</span>.</p>
+      <p style="margin: 1.2em 0 0.3em 0;">Kein endlicher Exponent umfasst alle. Die Hülle aller Exponenten drückt erst <span class="mjx-pending">\( \upomega \)</span> aus:</p>
+      <p style="text-align: center; margin: 2em 0 0 0;"><span class="mjx-pending mjx-pending-display">\[ 2^{\upomega} \cdot 3^{\upomega} \cdot 5^{\upomega} \cdot 7^{\upomega} \cdot \ldots \]</span></p>
       <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schauen wir noch einmal auf die Brüche. Läuft die Schildkröte halb so schnell, so zeigt das Rennen Teile durch jede Potenz von zwei. Bei einem Drittel sind es die Potenzen von drei, und bei einem Sechstel beide zusammen.
         <span class="notes-gap"></span>
         Das Verhältnis der Geschwindigkeiten können wir frei wählen. Also muss die Strecke durch jede Primzahl, durch jede ihrer Potenzen und durch alle ihre Kombinationen teilbar sein, ohne dass die Teilung je endet.
         <span class="notes-gap"></span>
-        Auf der Folie steht am Ende jeder Reihe der Exponent ω. Das ist der griechische Buchstabe Omega. Georg Cantor bezeichnete damit die erste unendlich große Zahl, die nach allen natürlichen Zahlen 1, 2, 3 und so weiter kommt. Erlauben wir jedem Primzahlexponenten, diesen unendlich großen Wert zu erreichen, so reicht die Teilung erstaunlich weit. Sie umfasst alle Radikale, also zum Beispiel die Wurzel aus zwei, alle Radikalformen und sogar alle reell algebraischen Zahlen. Dafür habe ich Beweise. Ich zeige sie später in eigenen Vorträgen: in einem zum Überrationalitätsbeweis und in einem zur Algebraischen-Koeffizienten-Vermutung.“</div>
+        Jeder einzelne Teil hat endliche Exponenten. Aber kein endlicher Exponent ist groß genug, um alle zu umfassen. Um die Hülle aller Exponenten auszudrücken, führe ich deshalb ω ein, den griechischen Buchstaben Omega. Er steht für das Unendliche, das nach allen natürlichen Zahlen 1, 2, 3 und so weiter kommt.
+        <span class="notes-gap"></span>
+        Wichtig ist, wo das ω steht: im Exponenten. Der Exponent sagt, wie oft eine Primzahl als Faktor enthalten ist. In der Mathematik heißt das die p-adische Bewertung. Geben wir jeder Primzahl den Exponenten ω, so enthält dieses Primexponentenprodukt alle Teilungen zugleich.“</div>
     </section>
 
-    <!-- Folie 10: Die Halbierung -->
+    <!-- Folie 10: Wie weit reicht diese Teilung? -->
+    <section data-title="Wie weit reicht diese Teilung?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Wie weit reicht diese Teilung?</h2>
+      <p style="text-align: center; margin: 1.6em 0 0 0;"><span class="mjx-pending mjx-pending-display">\[ 2^{\upomega} \cdot 3^{\upomega} \cdot 5^{\upomega} \cdot 7^{\upomega} \cdot \ldots \]</span></p>
+      <p style="margin: 2em 0 0.3em 0;">Es wird sich herausstellen, dass diese Teilung viel weiter reicht, als naiv zu vermuten ist.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Mit unendlich großen Exponenten umfasst diese Teilung alle Radikale, alle Radikalformen und sogar alle reell algebraischen Zahlen.</p>
+      <p style="margin: 2em 0 0.3em 0;">Dafür gibt es Beweise, die ich in späteren Vorträgen gerne zeige.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Es wird sich herausstellen, dass diese Teilung viel weiter reicht, als naiv zu vermuten ist. Sie umfasst alle Radikale, also zum Beispiel die Wurzel aus zwei, alle Radikalformen und sogar alle reell algebraischen Zahlen.
+        <span class="notes-gap"></span>
+        Dafür gibt es Beweise, die ich gerne in späteren Vorträgen zeige: in einem zum Überrationalitätsbeweis und in einem zur Algebraischen-Koeffizienten-Vermutung.“</div>
+    </section>
+
+    <!-- Folie 11: Welches Unendliche ist das? -->
+    <section data-title="Welches Unendliche ist das?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Welches Unendliche ist das?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Die Etappen enden nie.</p>
+      <p style="margin: 0.3em 0;">Die Teilung braucht unendlich große Exponenten.</p>
+      <p style="margin: 0.3em 0;">Hypothese: Die Zahl der Etappen ist <span class="mjx-pending">\( a \cdot \s \)</span>, die normierte Größe der Teile ist <span class="mjx-pending">\( k \cdot \s^{-1} \)</span>.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Welches Unendliche ist das?</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Halten wir fest, was wir gesehen haben. Die Etappen enden nie, und die Teilung verlangt unendlich große Exponenten. Ein Unendliches, das nur immer weiter wachsen kann, genügt dafür nicht. Wir brauchen eine unendlich große Zahl, mit der wir rechnen können.
+        <span class="notes-gap"></span>
+        Ich stelle dazu eine Hypothese auf. Die Zahl der Etappen ist ein Vielfaches a mal s eines unendlich großen Superials s, mit einem reell algebraischen Faktor a. Die Teile haben eine normierte Größe k mal s hoch minus eins, mit einer ganzen Superial-Zahl k. Was das Superial s genau ist, entwickeln wir im weiteren Verlauf.“</div>
+    </section>
+
+    <!-- Folie 12: Die Halbierung -->
     <section data-title="Die Halbierung">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Die Halbierung</h2>
@@ -178,7 +205,7 @@
         Der Gedanke gilt genauso für die Zeit. David Foster Wallace beschreibt es so: Zwischen zwei verschiedenen Momenten liegt immer ein weiterer Moment. Nach einem Moment gibt es nie einen unmittelbar folgenden. Wer so teilt, findet keinen kleinsten Schritt.“</div>
     </section>
 
-    <!-- Folie 11: Was die drei Rätsel gemeinsam haben -->
+    <!-- Folie 13: Was die drei Rätsel gemeinsam haben -->
     <section data-title="Was die drei Rätsel gemeinsam haben">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Was die drei Rätsel gemeinsam haben</h2>
@@ -191,7 +218,7 @@
         Alle drei fragen nicht nach Pfeilen oder Läufern. Sie fragen, woraus Raum und Zeit im Innersten zusammengesetzt sind: aus Punkten, aus Augenblicken oder aus Teilen, die sich weiter teilen lassen.“</div>
     </section>
 
-    <!-- Folie 12: Aristoteles: Ein Ende ohne Ende -->
+    <!-- Folie 14: Aristoteles: Ein Ende ohne Ende -->
     <section data-title="Aristoteles: Ein Ende ohne Ende">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Aristoteles: Ein Ende ohne Ende</h2>
@@ -205,7 +232,7 @@
         Diese Auffassung hat die Mathematik über zweitausend Jahre geprägt.“</div>
     </section>
 
-    <!-- Folie 13: Der Grenzwert -->
+    <!-- Folie 15: Der Grenzwert -->
     <section data-title="Der Grenzwert">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Der Grenzwert</h2>
@@ -216,7 +243,7 @@
         Diesen Wert nennen wir den Grenzwert. Mit ihm lässt sich zeigen: Achilles überholt die Schildkröte nach endlicher Zeit. Die unendlich vielen Etappen ergeben zusammen eine endliche Strecke und eine endliche Zeit.“</div>
     </section>
 
-    <!-- Folie 14: Was offen bleibt -->
+    <!-- Folie 16: Was offen bleibt -->
     <section data-title="Was offen bleibt">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Was offen bleibt</h2>
