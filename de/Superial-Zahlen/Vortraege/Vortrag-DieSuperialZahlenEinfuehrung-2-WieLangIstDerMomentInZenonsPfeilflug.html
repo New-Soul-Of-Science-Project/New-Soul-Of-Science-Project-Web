@@ -265,14 +265,56 @@
     <section data-title="Die Halbierung">
       <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
       <h2>Die Halbierung</h2>
-      <p style="margin: 2em 0 0.3em 0;">Um ans Ziel zu kommen, muss man zuerst die Hälfte des Weges schaffen.</p>
-      <p style="margin: 0.3em 0;">Dann die Hälfte des Rests. Dann wieder die Hälfte.</p>
-      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Es gibt immer einen nächsten Teil – wo ist der erste Schritt?</p>
-      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Zenons dritte Überlegung geht noch einen Schritt weiter. Wer irgendwohin gehen will, muss zuerst die Hälfte des Weges zurücklegen. Davor aber die Hälfte dieser Hälfte, und davor wieder die Hälfte davon. Vor jedem Teilstück gibt es ein kleineres.
+      <p style="margin: 0 0 1.5em 0;">Wir halbieren die Strecke Eins, dann jeden Teil: <span class="mjx-pending">\( 2,\; 2^{2},\; 2^{3},\; 2^{4},\; \ldots \)</span> Teile.</p>
+      <svg viewBox="0 0 1600 370" role="img" aria-label="Die Strecke von 0 bis 1, fortgesetzt halbiert" style="display: block; width: 1500px; height: auto; margin: 0 auto; font-size: 22px; text-anchor: middle;">
+        <line x1="80" y1="14" x2="1520" y2="14" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="3" x2="80" y2="25" stroke="#333" stroke-width="4"/><text x="80" y="50" fill="#333">0</text>
+        <line x1="1520" y1="3" x2="1520" y2="25" stroke="#333" stroke-width="4"/><text x="1520" y="50" fill="#333">1</text>
+        <line x1="80" y1="86" x2="1520" y2="86" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="75" x2="80" y2="97" stroke="#333" stroke-width="4"/><text x="80" y="122" fill="#333">0</text>
+        <line x1="800" y1="75" x2="800" y2="97" stroke="#4a7a3a" stroke-width="4"/><text x="800" y="118" fill="#4a7a3a">1</text><line x1="786" y1="124" x2="814" y2="124" stroke="#4a7a3a" stroke-width="2"/><text x="800" y="145" fill="#4a7a3a">2</text>
+        <line x1="1520" y1="75" x2="1520" y2="97" stroke="#333" stroke-width="4"/><text x="1520" y="122" fill="#333">1</text>
+        <line x1="80" y1="158" x2="1520" y2="158" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="147" x2="80" y2="169" stroke="#333" stroke-width="4"/><text x="80" y="194" fill="#333">0</text>
+        <line x1="440" y1="147" x2="440" y2="169" stroke="#4a7a3a" stroke-width="4"/><text x="440" y="190" fill="#4a7a3a">1</text><line x1="426" y1="196" x2="454" y2="196" stroke="#4a7a3a" stroke-width="2"/><text x="440" y="217" fill="#4a7a3a">4</text>
+        <line x1="800" y1="147" x2="800" y2="169" stroke="#333" stroke-width="4"/><text x="800" y="190" fill="#333">1</text><line x1="786" y1="196" x2="814" y2="196" stroke="#333" stroke-width="2"/><text x="800" y="217" fill="#333">2</text>
+        <line x1="1160" y1="147" x2="1160" y2="169" stroke="#4a7a3a" stroke-width="4"/><text x="1160" y="190" fill="#4a7a3a">3</text><line x1="1146" y1="196" x2="1174" y2="196" stroke="#4a7a3a" stroke-width="2"/><text x="1160" y="217" fill="#4a7a3a">4</text>
+        <line x1="1520" y1="147" x2="1520" y2="169" stroke="#333" stroke-width="4"/><text x="1520" y="194" fill="#333">1</text>
+        <line x1="80" y1="230" x2="1520" y2="230" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="219" x2="80" y2="241" stroke="#333" stroke-width="4"/><text x="80" y="266" fill="#333">0</text>
+        <line x1="260" y1="219" x2="260" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="260" y="262" fill="#4a7a3a">1</text><line x1="246" y1="268" x2="274" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="260" y="289" fill="#4a7a3a">8</text>
+        <line x1="440" y1="219" x2="440" y2="241" stroke="#333" stroke-width="4"/><text x="440" y="262" fill="#333">1</text><line x1="426" y1="268" x2="454" y2="268" stroke="#333" stroke-width="2"/><text x="440" y="289" fill="#333">4</text>
+        <line x1="620" y1="219" x2="620" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="620" y="262" fill="#4a7a3a">3</text><line x1="606" y1="268" x2="634" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="620" y="289" fill="#4a7a3a">8</text>
+        <line x1="800" y1="219" x2="800" y2="241" stroke="#333" stroke-width="4"/><text x="800" y="262" fill="#333">1</text><line x1="786" y1="268" x2="814" y2="268" stroke="#333" stroke-width="2"/><text x="800" y="289" fill="#333">2</text>
+        <line x1="980" y1="219" x2="980" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="980" y="262" fill="#4a7a3a">5</text><line x1="966" y1="268" x2="994" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="980" y="289" fill="#4a7a3a">8</text>
+        <line x1="1160" y1="219" x2="1160" y2="241" stroke="#333" stroke-width="4"/><text x="1160" y="262" fill="#333">3</text><line x1="1146" y1="268" x2="1174" y2="268" stroke="#333" stroke-width="2"/><text x="1160" y="289" fill="#333">4</text>
+        <line x1="1340" y1="219" x2="1340" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="1340" y="262" fill="#4a7a3a">7</text><line x1="1326" y1="268" x2="1354" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="1340" y="289" fill="#4a7a3a">8</text>
+        <line x1="1520" y1="219" x2="1520" y2="241" stroke="#333" stroke-width="4"/><text x="1520" y="266" fill="#333">1</text>
+        <line x1="80" y1="302" x2="1520" y2="302" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="291" x2="80" y2="313" stroke="#333" stroke-width="4"/><text x="80" y="338" fill="#333">0</text>
+        <line x1="170" y1="291" x2="170" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="170" y="334" fill="#4a7a3a">1</text><line x1="156" y1="340" x2="184" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="170" y="361" fill="#4a7a3a">16</text>
+        <line x1="260" y1="291" x2="260" y2="313" stroke="#333" stroke-width="4"/><text x="260" y="334" fill="#333">1</text><line x1="246" y1="340" x2="274" y2="340" stroke="#333" stroke-width="2"/><text x="260" y="361" fill="#333">8</text>
+        <line x1="350" y1="291" x2="350" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="350" y="334" fill="#4a7a3a">3</text><line x1="336" y1="340" x2="364" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="350" y="361" fill="#4a7a3a">16</text>
+        <line x1="440" y1="291" x2="440" y2="313" stroke="#333" stroke-width="4"/><text x="440" y="334" fill="#333">1</text><line x1="426" y1="340" x2="454" y2="340" stroke="#333" stroke-width="2"/><text x="440" y="361" fill="#333">4</text>
+        <line x1="530" y1="291" x2="530" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="530" y="334" fill="#4a7a3a">5</text><line x1="516" y1="340" x2="544" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="530" y="361" fill="#4a7a3a">16</text>
+        <line x1="620" y1="291" x2="620" y2="313" stroke="#333" stroke-width="4"/><text x="620" y="334" fill="#333">3</text><line x1="606" y1="340" x2="634" y2="340" stroke="#333" stroke-width="2"/><text x="620" y="361" fill="#333">8</text>
+        <line x1="710" y1="291" x2="710" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="710" y="334" fill="#4a7a3a">7</text><line x1="696" y1="340" x2="724" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="710" y="361" fill="#4a7a3a">16</text>
+        <line x1="800" y1="291" x2="800" y2="313" stroke="#333" stroke-width="4"/><text x="800" y="334" fill="#333">1</text><line x1="786" y1="340" x2="814" y2="340" stroke="#333" stroke-width="2"/><text x="800" y="361" fill="#333">2</text>
+        <line x1="890" y1="291" x2="890" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="890" y="334" fill="#4a7a3a">9</text><line x1="876" y1="340" x2="904" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="890" y="361" fill="#4a7a3a">16</text>
+        <line x1="980" y1="291" x2="980" y2="313" stroke="#333" stroke-width="4"/><text x="980" y="334" fill="#333">5</text><line x1="966" y1="340" x2="994" y2="340" stroke="#333" stroke-width="2"/><text x="980" y="361" fill="#333">8</text>
+        <line x1="1070" y1="291" x2="1070" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1070" y="334" fill="#4a7a3a">11</text><line x1="1056" y1="340" x2="1084" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1070" y="361" fill="#4a7a3a">16</text>
+        <line x1="1160" y1="291" x2="1160" y2="313" stroke="#333" stroke-width="4"/><text x="1160" y="334" fill="#333">3</text><line x1="1146" y1="340" x2="1174" y2="340" stroke="#333" stroke-width="2"/><text x="1160" y="361" fill="#333">4</text>
+        <line x1="1250" y1="291" x2="1250" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1250" y="334" fill="#4a7a3a">13</text><line x1="1236" y1="340" x2="1264" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1250" y="361" fill="#4a7a3a">16</text>
+        <line x1="1340" y1="291" x2="1340" y2="313" stroke="#333" stroke-width="4"/><text x="1340" y="334" fill="#333">7</text><line x1="1326" y1="340" x2="1354" y2="340" stroke="#333" stroke-width="2"/><text x="1340" y="361" fill="#333">8</text>
+        <line x1="1430" y1="291" x2="1430" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1430" y="334" fill="#4a7a3a">15</text><line x1="1416" y1="340" x2="1444" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1430" y="361" fill="#4a7a3a">16</text>
+        <line x1="1520" y1="291" x2="1520" y2="313" stroke="#333" stroke-width="4"/><text x="1520" y="338" fill="#333">1</text>
+      </svg>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 1.5em;">Jeder Teilpunkt bleibt erhalten, und immer neue kommen hinzu.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schon Zenon hat die Strecke halbiert. Er wollte damit zeigen, dass eine Bewegung gar nicht beginnen kann, denn vor jeder Hälfte liegt eine noch kleinere. Wir nutzen denselben Gedanken, um die Strecke aufzubauen.
         <span class="notes-gap"></span>
-        Damit scheint es unmöglich, überhaupt loszugehen. Es gibt keinen ersten Schritt, weil jeder Anfang schon einen noch früheren Teil voraussetzt.
+        Wir halbieren die Strecke Eins, dann jede Hälfte, dann jedes Viertel. Mit jedem Schritt verdoppelt sich die Zahl der Teile. Jeder Punkt, den wir einmal gesetzt haben, bleibt erhalten.
         <span class="notes-gap"></span>
-        Der Gedanke gilt genauso für die Zeit. David Foster Wallace beschreibt es so: Zwischen zwei verschiedenen Momenten liegt immer ein weiterer Moment. Nach einem Moment gibt es nie einen unmittelbar folgenden. Wer so teilt, findet keinen kleinsten Schritt.“</div>
+        David Foster Wallace beschreibt, was daraus für die Zeit folgt: Zwischen zwei verschiedenen Momenten liegt immer ein weiterer Moment. So entstehen immer neue Punkte. Aber ist damit schon jeder Punkt der Strecke erfasst? Mit einem Drittel sehen wir sofort, dass noch etwas fehlt.“</div>
     </section>
 
   </div>
