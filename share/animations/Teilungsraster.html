@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Teilungsraster – Superial-Zahlen</title>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+    <!-- #: Eigenständige Seite wie "Achilles-Schildkroete.html" (bewusst ohne "main.css"/"animation.css"). -->
+    <style>
+      body { margin: 0; }
+      #raster-animation { width: 1100px; height: 560px; box-sizing: border-box; overflow: hidden; position: relative; }
+    </style>
+  </head>
+  <body>
+    <div id="raster-animation"></div>
+
+    <script type="module">
+      import { initRasterAnimation } from './Teilungsraster.js?v=4';
+      initRasterAnimation('raster-animation');
+    </script>
+  </body>
+</html>
