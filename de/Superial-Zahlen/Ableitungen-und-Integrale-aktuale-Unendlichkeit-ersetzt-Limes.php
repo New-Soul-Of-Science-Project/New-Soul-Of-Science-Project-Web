@@ -1338,7 +1338,7 @@
                 'Der metaphysische Moment der Bewegung', subline =>
                   'Das Pfeilparadoxon Zenons aus naturphilosophischer Perspektive und in superialer Interpretation')),
                   array( 'text', array( text => array(
-                    'Bei Zenons Pfeilparadoxon handelt es sich um eine metaphysische und naturphilosophische Betrachtung zum Szenario eines Pfeilflugs'."\n".
+                    'Bei Zenons Pfeilparadoxon (siehe den Vortrag \jump['.$Glo_PathRel_back.'../de/Superial-Zahlen/Vortraege/Vortrag-DieSuperialZahlenEinfuehrung-2-WieLangIstDerMomentInZenonsPfeilflug.html]{}{›Wie lang ist der Moment in Zenons Pfeilflug?‹}) handelt es sich um eine metaphysische und naturphilosophische Betrachtung zum Szenario eines Pfeilflugs'."\n".
                     'vom Abschuss mit dem Bogen bis ins Ziel.\footnote{Vgl. \cite{Wallace:DieEntdeckungDesUnendlichen:2010}, § 4 b., S. 177-189.}'."\n".
                     'Dabei stellen sich metaphysische Fragen:'."\n",
                       'Zenons Beschreibung geht davon aus, dass der Pfeil zu jedem Zeitpunkt seines Fluges, in der jeweiligen Momentaufnahme, in Ruhe sei;'."\n".
