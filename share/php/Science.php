@@ -306,8 +306,8 @@
     echo '            supp: "\\\\operatorname{supp}",'."\n"; // for support of
     echo '            llangle: "\\\\langle \\\\mspace{-3.5mu} \\\\langle",'."\n";
     echo '            rrangle: "\\\\rangle \\\\mspace{-3.5mu} \\\\rangle",'."\n";
-    echo '            lOpera: "\\\\langle \\\\mspace{-2.2mu} \\\\raise -.375ex {\\\\tiny{\\\\text{-}}} \\\\mspace{-1.0mu}",'."\n";
-    echo '            rOpera: "\\\\mspace{-1.0mu} \\\\raise -.375ex {\\\\tiny{\\\\text{-}}} \\\\mspace{-2.4mu} \\\\rangle \\\\mspace{2.0mu}",'."\n";
+    echo '            lOpera: "\\\\langle \\\\mspace{-2.0mu} \\\\raise -.8ex {\\\\tiny{\\\\text{-}}} \\\\mspace{-1.0mu}",'."\n";
+    echo '            rOpera: "\\\\mspace{-1.0mu} \\\\raise -.8ex {\\\\tiny{\\\\text{-}}} \\\\mspace{-1.8mu} \\\\rangle \\\\mspace{2.0mu}",'."\n";
     echo '            lROpera: "\\\\lfloor \\\\mspace{.0mu}",'."\n";
     echo '            rROpera: "\\\\rOpera",'."\n";
     echo '            lLOpera: "\\\\lOpera",'."\n";

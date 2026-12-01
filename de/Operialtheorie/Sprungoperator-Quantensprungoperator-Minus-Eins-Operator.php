@@ -198,7 +198,7 @@
                     ''))),
                   array( 'equations',
                     array( equ_text_std => 'OT.SpruO.NE', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
-                      array( display => 'on',  latex => '{  *( \forall a \in \mathbb{R}  *) *( \forall c_{1},c_{2},\cdots \in \mathbb{R} *) *[  a  =  \cdots \, *o( -1 *o) a *o( -1 *o) a \\\ \qquad\qquad\qquad\qquad\qquad\;\;\;\, *o( -1 *o) {*a*} \\\ \qquad\qquad\qquad\qquad\qquad\;\;\;\, *o( -1 *o) {c_{1}} *o( -1 *o) {c_{2}} *o( -1 *o) \cdots  *]  }',
+                      array( display => 'on',  latex => '{  \, *( \forall a \in \mathbb{R}  *) *( \forall c_{1},c_{2},\cdots \in \mathbb{R} *) \\\ *[  a  =  \cdots \, *o( -1 *o) a *o( -1 *o) a *o( -1 *o) \boldsymbol{a} *o( -1 *o) {c_{1}} *o( -1 *o) {c_{2}} *o( -1 *o) \cdots  *]  }',
                                                label_name => 'OM:OT:Sprungoperator:Neutrale-Elemente:Equ-Minus-Eins-Einbettung', label_text => '\name{OM:OT:Sprungoperator:Neutrale-Elemente:Equ-Minus-Eins-Einbettung}', label_incr => true),
                     ))),
                   array( 'text', array( text => array(
