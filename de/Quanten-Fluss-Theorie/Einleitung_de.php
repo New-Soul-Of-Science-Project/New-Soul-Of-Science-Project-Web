@@ -815,6 +815,8 @@
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_PhotonFT, array( name => 'OM:FrQFT:Einleitung:Fundierung:Fig-Photon',
                                                          /*text => 'XXX'."\n"*/))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_PhotonFT, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon'))),
                       
                   array( 'headline', array( jump_name => 'OM:FrQFT:Einleitung:Fundierung:XXX', text =>
                                            
@@ -822,7 +824,7 @@
                   array( 'text', array( text => array(
                     'Welche Struktur der Elementarteilchen-Strings ist für den Elektromagnetismus oder allgemeiner für die elektroschwache Wechselwirkung verantwortlich?'."\n",
                       'Die elektroschwache Wechselwirkung soll nun durch unterschiedlich dicht mit Fundamentalteilchen'."\n".
-                    'besetzte Abschnitte im Elementarteilchen-String zustande kommen, die mit dem String rotieren und so in ihm schwingen (siehe \\jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton} und \\jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon}).'."\n".
+                    'besetzte Abschnitte im Elementarteilchen-String zustande kommen, die mit dem String rotieren und so in ihm schwingen (siehe \\jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton} und \\jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon} sowie \\jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon}).'."\n".
                     'Die unterschiedlich dicht besetzten Stellen im Elementarteilchen-String senden unterschiedliche Frequenzen der Impulse der Fundamentalteilchen aus.'."\n".
                     'Diese schwingenden Dichteunterschiede der Fundamentalteilchen auf den Elementarteilchen-Strings induzieren ebensolche Dichteunterschiede in den Strings des Vakuums,'."\n".
                     'auf die ich im Anschluss zu sprechen komme, und verbreiten so das Feld der elektroschwachen Wechselwirkung im Raum.'."\n",
@@ -830,7 +832,7 @@
                     'in den Strings benachbarter Elementarteilchen Veränderungen auslösen können, die deren Bewegung und deren Grundstruktur verändern.'."\n"))),
                   array( 'text', array( text => array(
                   '\\condb{Elektromagnetische Polarisation …} \\\\'."\n".
-                    'Ein zirkulär polarisiertes Photon (siehe die elliptische Form der \\jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon} mit der rotierenden Dynamik der \\jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson})'."\n".
+                    'Ein zirkulär polarisiertes Photon (siehe die elliptische Form der \\jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon} mit der rotierenden Dynamik der \\jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon})'."\n".
                     'ist ein senkrecht zu seiner Bewegungsrichtung rotierender elliptischer Ring.'."\n".
                     'Auf seinem String sind die Fundamentalteilchen ungleichmäßig dicht verteilt.'."\n",
                       'Dieser Dichteunterschied rotiert entgegengesetzt zu den Fundamentalteilchen durch den String und entspricht seiner elektromagnetischen Polarisation.'."\n"))),

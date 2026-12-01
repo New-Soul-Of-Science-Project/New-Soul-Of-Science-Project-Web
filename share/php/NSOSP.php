@@ -3,9 +3,12 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 04.11.2026, 15:00h
+  // #: Stand: 01.12.2026, 05:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
+
+  //           20261201:  +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
+  //                      +:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Neuer Eintrag 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' (3D-Animation) und 'LiveAni_init' im Eintrag '<init>'.
 
   //           20261104:  +:  "$SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm":  Neue Einbindung der Animation "Zwei-Konstruktionen-von-s-3D" im dritten Modus "?konstruktion=primturm" (Die Lücken der Primzahltürme: Halbieren bis 2^ω lässt 1/3 aus, Dritteln bis 3^ω lässt 1/5 aus, selbst beider Vereinigung lässt 1/6 aus, erst das Produkt 2^ω · 3^ω trifft sie). Druckbild "Zwei-Konstruktionen-von-s-3D-Primturm-print.png" (Schritt 3, "1/6 fehlt").
 
@@ -748,6 +751,13 @@
                                                          print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-print.png',
                                                          print_image_alt => 'Helles Photon, interaktive 3D-Animation');
 
+  $FrQFT_g_iframe_ary_PhotonFT                  = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt, wie jedes Fundamentalteilchen auf einer eigenen, fest orientierten elliptischen Bahn um das Zentrum kreist.'."\n".
+                                                                  'Da die Ellipsen der einzelnen Fundamentalteilchen gegeneinander verdreht sind, ergibt ihre gemeinsame Bewegung die zirkulare Polarisation des Photons.'."\n".
+                                                                  'Der Regler "Polarisation" erlaubt den stufenlosen Übergang zwischen einem unpolarisierten (kreisförmigen) und einem zirkular polarisierten (elliptischen) Fundamentalteilchen-String.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-print.png',
+                                                         print_image_alt => 'Helles Photon, interaktive 3D-Animation');
+
 
 
   // alter Film $FrQFT_g_youtube_ary_Lepton                   = array( source => 'http://www.youtube.com/embed/SFW0iG_D28c?rel=0', width => '420px', height => '426px', name => 'OM:FrQFT:Elementarteilchen:Vid-Lepton',
@@ -1376,7 +1386,7 @@
            text_undertitel_h2 => 'Vereinheitlichung der Physik in einer neuen Physik',
            //text_titel_discr_h3 => 'Ein tiefes Verständnis von Raum, Zeit und Existenz ist notwendig, um die grundlegenden Probleme der heutigen Physik zu lösen; die Physik zu vereinheitlichen.',
            jump_ary => array(
-                  'OM:FrQFT:Einleitung:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Einleitung:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                     // 'OM:FrQFT:Einleitung:Vortext:X' => array( headline_text => 'X', headline_text_short => 'X'),
@@ -1390,6 +1400,7 @@
                     'OM:FrQFT:Einleitung:Fundierung:Folge-LichtUhr-Mat' => array( headline_text => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie', headline_text_short => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie'),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-GravitationspotMulti' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-Photon' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Vakuum' => array( headline_text => 'Hypothese: Das Vakuum und wie es die Wechselwirkungen vermittelt'/*, headline_text_short => 'X'*/),
                   'OM:FrQFT:Einleitung:PhysikNeuVerstehen' => array( headline_text => 'Physik neu verstehen'/*, headline_text_short => 'X'*/),
                 ),
