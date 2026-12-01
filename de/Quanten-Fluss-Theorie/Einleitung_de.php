@@ -467,12 +467,7 @@
                   // array( 'youtube',
                   //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson'))),
                   array( 'iframe',
-                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson',
-                                                         text => 'Die Animation zeigt eine wesentliche Grundstruktur der Elementarteilchen und des Vakuums.'."\n".
-                                                                 'Die roten Punkte stehen hier für die Fundamentalteilchen.'."\n".
-                                                                 'Das Nach-Vorne-Schrauben – der Gang oder die Translation der Helixspirale – steht für die Lichtgeschwindigkeit, die Alterung als Zeitbegriff der Relativitätstheorie.'."\n".
-                                                                 'Die Gesamtbewegung der Fundamentalteilchen steht für die „neue“ Zeit, die jeder Veränderung zugrunde liegt.'."\n".
-                                                                 'Diese Struktur kann als unpolarisiertes Vakuum-Photon verstanden werden.'))),
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapsonFT, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson'))),
                       
                   array( 'text', array( text => array(
                     'Dieser Anteil seiner zeitlichen Veränderung leistet keinen Beitrag zur \italic{Alterung} des Dings, zu dessen Reifeprozess.'."\n",

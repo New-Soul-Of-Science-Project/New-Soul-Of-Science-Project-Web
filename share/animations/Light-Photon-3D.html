@@ -216,7 +216,11 @@
       // Alle wq-Einheiten teilen dieselbe Uhr; die scheinbare Rotation der Gesamtfigur entsteht rein
       // daraus, dass dieselbe Uhr durch 8 unterschiedlich fest gedrehte (nicht kreisförmige) Ellipsen
       // "betrachtet" wird - keine zusätzliche Präzession nötig.
-      let polarization = 1 // Standardmäßig hell/polarisiert, nicht dunkel
+      // Startwert per URL-Parameter wählbar, z.B. "?polarisation=0" für das dunkle Photon (Werte außerhalb
+      // des Regler-Bereichs 0 bis 1.5 werden begrenzt, ohne oder mit ungültigem Parameter gilt 1).
+      const polarizationParam = parseFloat( new URLSearchParams( window.location.search ).get( 'polarisation' ) )
+      // Standardmäßig hell/polarisiert, nicht dunkel
+      let polarization = Number.isFinite( polarizationParam ) ? Math.min( 1.5, Math.max( 0, polarizationParam ) ) : 1
       updateTitleForPolarization()
       const maxEllipseStretch = 0.5 // bei polarization=1: a = radius*1.5, b = radius*0.5; bei 2: a=2·radius, b→0
       let ellipseA, ellipseB // aktuelle Halbachsen (a: in ursprünglicher +X-Richtung der eigenen Ellipse)

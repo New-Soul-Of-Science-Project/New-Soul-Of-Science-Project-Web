@@ -7,7 +7,8 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
-  //           20261201:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Der Eintrag 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' (GIF-Animation) heißt jetzt 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' (3D-Animation "Dark-Photon-3D").
+  //           20261201:  +:  "$FrQFT_g_iframe_ary_VakuumElapsonFT":  Neue Einbindung der Animation "Light-Photon-3D" im Startzustand "?polarisation=0" (dunkles Photon) für 'OM:FrQFT:Einleitung', mit der bisher in "Einleitung_de.php" stehenden Bildunterschrift und eigenem Druckbild "Light-Photon-3D-unpolarisiert-print.png".
+  //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Der Eintrag 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' (GIF-Animation) heißt jetzt 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' (3D-Animation "Dark-Photon-3D").
   //                      +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
   //                      +:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Neuer Eintrag 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' (3D-Animation) und 'LiveAni_init' im Eintrag '<init>'.
 
@@ -743,6 +744,15 @@
                                                                   'Die Wechselwirkung zwischen allen Wirkungsquanten ist nur bei einer helixförmigen Spiralgeometrie ihrer Bahn möglich, wenn der String geschlossen ist.'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}'."\n",
                                                          print_image => $Glo_PathRel_back.'../share/images/FrQFT/Dark-Photon-3D-print.png',
+                                                         print_image_alt => 'Vakuum-Elapson, interaktive 3D-Animation');
+
+  $FrQFT_g_iframe_ary_VakuumElapsonFT           = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html?polarisation=0', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt eine wesentliche Grundstruktur der Elementarteilchen und des Vakuums.'."\n".
+                                                                 'Die roten Punkte stehen hier für die Fundamentalteilchen.'."\n".
+                                                                 'Das Nach-Vorne-Schrauben – der Gang oder die Translation der Helixspirale – steht für die Lichtgeschwindigkeit, die Alterung als Zeitbegriff der Relativitätstheorie.'."\n".
+                                                                 'Die Gesamtbewegung der Fundamentalteilchen steht für die „neue“ Zeit, die jeder Veränderung zugrunde liegt.'."\n".
+                                                                 'Diese Struktur kann als unpolarisiertes Vakuum-Photon verstanden werden.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-unpolarisiert-print.png',
                                                          print_image_alt => 'Vakuum-Elapson, interaktive 3D-Animation');
 
   $FrQFT_g_iframe_ary_PhotonWQ                  = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
