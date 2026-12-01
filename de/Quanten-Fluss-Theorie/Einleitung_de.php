@@ -27,45 +27,55 @@
                     'Wir streben mit der nachfolgend entwickelten Theorie an, die in der modernen Physik gesuchte Theorie von Allem – Theory of Everything (TOE) –'."\n".
                     'naturphilosophisch zu begründen und analytisch zu entwickeln, also die Physik durch eine „neue“ Physik zu vereinheitlichen.'."\n",
                       'Mit dieser neuen Physik ist die Hoffnung verbunden, die unerklärten Beobachtungen der modernen Physik zu erklären und'."\n".
-                    'ihre offenen Fragen zu beantworten.\footnote{\const{FrQFT_g_footnote_text_NotNeuePhysik}}'."\n"))),
+                    'ihre offenen Fragen zu beantworten.\footnote{\const{FrQFT_g_footnote_text_NotNeuePhysik}}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Vortext:X', text =>
                                            
                 'Wie kann die Physik vereinheitlicht werden?', subline =>
                   '')),
                   array( 'text', array( text => array(
-                    'Um die Physik zu vereinheitlichen, müssen wir uns mit den grundlegensten Fragen der Physik befassen …'."\n"))),
+                    'Um die Physik zu vereinheitlichen, müssen wir uns mit den grundlegensten Fragen der Physik befassen …'."\n".
+                    ''))),
                   array( 'text', array( text => array(
-                    'Die grundlegendste Frage der heutigen Physik ist vermutlich:'."\n"))),
+                    'Die grundlegendste Frage der heutigen Physik ist vermutlich:'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Vortext:X', text =>
                                            
                 'Was ist Zeit?', subline =>
                   '')),
                   array( 'text', array( text => array(
                     'Der anregend kritische Physiker Lee Smolin stellt sich bezüglich seiner Forschung zu den Grundlagen der Physik seit vielen Jahren diese tiefgreifende Frage'."\n".
-                    'und begründet ihre Wichtigkeit folgendermaßen:'."\n"))),
+                    'und begründet ihre Wichtigkeit folgendermaßen:'."\n".
+                    ''))),
                   array( 'text', array( Shape  => 'quote', text => array(
                         'Was ist Zeit?'."\n".
                         'Diese täuschend einfache Frage ist das wichtigste Einzelproblem, das sich der Naturwissenschaft stellt,'."\n".
                         'während wir immer tiefer in die Grundlagen des Universums eindringen.'."\n".
                         'Alle Rätsel, mit denen Physiker und Kosmologen ringen – vom Urknall bis zur Zukunft des Universums,'."\n".
-                        'von den Rätseln der Quantenphysik bis zur Vereinheitlichung von Kräften und Teilchen –, laufen auf das Wesen der Zeit hinaus.'."\n"),
+                        'von den Rätseln der Quantenphysik bis zur Vereinheitlichung von Kräften und Teilchen –, laufen auf das Wesen der Zeit hinaus.'."\n".
+                        ''),
                         addtext => '\footnote{\cite{Smolin:ImUnIversumDerZeIt:2014}, Prolog, S. 11.}')),
                   array( 'text', array( text => array(
-                    'In seinem Buch zur Zukunft der Physik äußert er in Bezug auf die heutige Perspektive auf die Zeit und deren nötiger Veränderung:'."\n"))),
+                    'In seinem Buch zur Zukunft der Physik äußert er in Bezug auf die heutige Perspektive auf die Zeit und deren nötiger Veränderung:'."\n".
+                    ''))),
                   array( 'text', array( Shape  => 'quote', text => array(
-                        'Wir müssen eine Möglichkeit finden, die \bold{Zeit aus ihrer Erstarrung zu erlösen} – sie darzustellen, ohne sie in Raum zu verwandeln.'."\n"),
+                        'Wir müssen eine Möglichkeit finden, die \bold{Zeit aus ihrer Erstarrung zu erlösen} – sie darzustellen, ohne sie in Raum zu verwandeln.'."\n".
+                        ''),
                         addtext => '\footnote{\cite{Smolin:ZukunftPhysik2009}, Kap. 15 Die Physik nach der Stringtheorie, S. 322-347, besonders S. 344-346, hier S. 345.}')),
                   array( 'text', array( text => array(
-                    'Genau dies werden wir tun.'."\n"))),
+                    'Genau dies werden wir tun.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Wir werden die Zeit aus ihrer Erstarrung lösen und ihr Wesen ergründen, ohne sie sogleich unbedingt in Raum zu verwandeln,'."\n".
-                      'indem wir ihre Aspekte differenzieren und diese als unterschiedliche Facetten des Zusammenhangs und der Veränderung von Strukturen begreifen.'."\n"))),
+                      'indem wir ihre Aspekte differenzieren und diese als unterschiedliche Facetten des Zusammenhangs und der Veränderung von Strukturen begreifen.'."\n".
+                      ''))),
  
                   array( 'text', array( text => array(
                     'Zu diesem Zweck werden wir feststellen, dass dem Zusammenhang und der Veränderung der Strukturen der Dinge ein neues naturphilosophisches Prinzip der Existenz zugrunde liegt.'."\n".
                     'Mit dessen Hilfe kommen wir in die Lage, die unterschiedlichen Aspekte der Zeit in Bezug auf dynamische Strukturen herauszuarbeiten'."\n".
-                    'und damit die Vereinheitlichung der modernen Physik – ihrer beiden Haupttheorien, der Quantenfeldtheorie und der Allgemeinen Relativitätstheorie – zu ermöglichen.'."\n"))),
+                    'und damit die Vereinheitlichung der modernen Physik – ihrer beiden Haupttheorien, der Quantenfeldtheorie und der Allgemeinen Relativitätstheorie – zu ermöglichen.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Vortext:X', text =>
                                            
                 'Vorgehensweise', subline =>
@@ -74,7 +84,8 @@
                     'Zur Vereinheitlichung der beiden Haupttheorien, beschäftigen wir uns mit der detaillierten Beschreibung und Analyse der neuen naturphilosophischen Prinzipien der Physik – \jump{OM:FrQFT:FirstPrinciples}{First-Principles} oder Naturprinzipien –,'."\n".
                     'mit ihrer physikalischen Realisierung und deren Mechanismen.'."\n".
                     'Wir setzen unsere hierauf basierenden Einsichten und Erkenntnisse mit den Begriffen und Bildern der modernen Physik in Beziehung.'."\n",
-                      'So leiten wir den neuen Formalismus her, beschäftigen uns aber natürlich auch intensiv damit, wie sich aus all dem die heute gültigen Formeln und Erklärungen ergeben.'."\n"))),
+                      'So leiten wir den neuen Formalismus her, beschäftigen uns aber natürlich auch intensiv damit, wie sich aus all dem die heute gültigen Formeln und Erklärungen ergeben.'."\n".
+                    ''))),
                   array( 'text', array( text => array(
                     'Nachfolgend werfen wir erst einmal einen Blick auf die Ausgangssituation der modernen Physik.'."\n".
                     'Anschließend werden wir die Herleitung der neuen Physik beschreiten, in der Ansätze, Hypothesen und Analysen mit Schlussfolgerungen abwechseln und'."\n".
@@ -87,7 +98,8 @@
                       'Auf den darauf folgenden Seiten wird diese Entwicklung auf all dem aufbauend detaillierter nachvollzogen sowie feiner und konkreter ausformuliert,'."\n".
                     'wo uns dies möglich ist.'."\n".
                     'Zum Schluss wird eine Zusammenfassung, ein Fazit und ein Ausblick formuliert.'."\n".
-                    'Ergänzend werden verschiedene Ideen, die so nicht in die Arbeit passen und teilweise sehr spekulativ sind, diskutiert sowie Vergleiche mit anderen Theorien angestellt.'."\n"))),
+                    'Ergänzend werden verschiedene Ideen, die so nicht in die Arbeit passen und teilweise sehr spekulativ sind, diskutiert sowie Vergleiche mit anderen Theorien angestellt.'."\n".
+                    ''))),
                       
                   array( 'fade-in-area', array( Display => 'hideContent',
                     Title => '\color{*Bearb}{Notiz: Alte Einleitung}', ParagraphList => array(
@@ -146,7 +158,8 @@
                     'Mit Hilfe der gewonnenen Einsichten und Hypothesen entwickel ich anschließend die \italic{\jump{OM:FrQFT:NeuePhysik}{›\name{OM:FrQFT:NeuePhysik}‹}}.'."\n",
                       'Beim neuen Prinzip der Physik handelt es sich nicht um eine geschlossene „Weltformel“.'."\n".
                     'Vielmehr werden einige Formeln der heute gültigen Physik aus diesem Prinzip hergeleitet und es werden die Grenzen ihrer Gültigkeit aufgezeigt.'."\n".
-                    'Durch die Erkenntnis der grundlegenden Struktur ergeben sich neue Formeln, mit denen sich die Gültigkeitsgrenzen erweitern lassen und die so dabei helfen, bisher unerklärte Phänomene besser zu durchdringen und so eine Perspektive zu bekommen, diese zu beschreiben.'."\n"))),
+                    'Durch die Erkenntnis der grundlegenden Struktur ergeben sich neue Formeln, mit denen sich die Gültigkeitsgrenzen erweitern lassen und die so dabei helfen, bisher unerklärte Phänomene besser zu durchdringen und so eine Perspektive zu bekommen, diese zu beschreiben.'."\n".
+                    ''))),
                     ))),
                       
                   // #: Enthält kluge Aussagen über den Zusammenhang zwischen den Kausalitätskegeln der Wirkungsquanten, deren Graviradiation, und der Quantengravitation.
@@ -207,7 +220,8 @@
                     'Trotz dessen wir zwei experimentell extrem gut bestätigte Haupttheorien haben\footnote{Bezüglich der QFT: \\\\ \const{FrQFT_g_footnote_text_QFTPruef}}\footnote{Bezüglich der ART: \\\\ \const{FrQFT_g_footnote_text_ARTPruef}}'."\n".
                     '– für das ›Standardmodell der Teilchenphysik‹\footnote{\const{FrQFT_g_footnote_text_SMT}} die -Quantenfeldtheorie-\footnote{\const{FrQFT_g_footnote_text_QFT}} und für die Gravitation'."\n".
                     'sowie für das restliche ›Standardmodell der Kosmologie‹\footnote{\const{FrQFT_g_footnote_text_SMK}} die Allgemeine -Relativitätstheorie-\footnote{\const{FrQFT_g_footnote_text_ART}} –,'."\n".
-                    'wird es auch immer deutlicher, dass wir Beobachtungen machen, die durch die Haupttheorien nicht erklärt werden können.'."\n"))),
+                    'wird es auch immer deutlicher, dass wir Beobachtungen machen, die durch die Haupttheorien nicht erklärt werden können.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Ausgangssituation:X', text =>
                                            
                 'Unerklärliche Beobachtungen und theoretisch aufgeworfene Fragen', subline =>
@@ -216,7 +230,8 @@
                     'Zu \jump{OM:FrQFT:NotwenVereinheit}{diesen Beobachtungen} gehört das \jump{OM:FrQFT:NotwenVereinheit:Problem-der-Dunklen-Materie}{Phänomen der Dunklen Materie}\footnote[*Bearb]{\const{FrQFT_g_footnote_text_DunkleMat}}'."\n".
                     'und das \jump{OM:FrQFT:NotwenVereinheit:Problem-der-Dunklen-Energie}{Phänomen der Dunklen Energie}\footnote{\const{FrQFT_g_footnote_text_DunkleEnergie}},'."\n".
                     'die für die Entstehung unseres Kosmos und für seine Entwicklung von entscheidender Bedeutung sind.'."\n".
-                    'Auch sind Fragen offen wie:'."\n"))),
+                    'Auch sind Fragen offen wie:'."\n".
+                    ''))),
                   array( 'bulletlist', array( bullet_ary => array(
                         'Was geschah ganz direkt nach dem \jump{OM:FrQFT:NotwenVereinheit:Problem-der-Singularitaeten}{Urknall}?\color{*Bearb}{(Verweis)}',
                         'Oder wie kommt die \jump{OM:FrQFT:NotwenVereinheit:Problem-der-kosmologischen-Konstanten}{Hubble-Konstante} auf ihren gemessenen Wert?\color{*Bearb}{(Verweis)}',
@@ -224,14 +239,16 @@
                     ))),
                   array( 'text', array( text => array(
                     'Und so fort …'."\n",
-                      'Aber auch viele Beobachtungen in der Teilchenphysik sind bisher nicht zu erklären oder werfen theoretische Fragen auf:'."\n"))),
+                      'Aber auch viele Beobachtungen in der Teilchenphysik sind bisher nicht zu erklären oder werfen theoretische Fragen auf:'."\n".
+                    ''))),
                   array( 'bulletlist', array( bullet_ary => array(
                         'Warum ergeben sich die Massen der Elementarteilchen wie beobachtet?\color{*Bearb}{(Verweis)}',
                         'Wie groß ist die Vakuumenergiedichte?\color{*Bearb}{(Verweis)}',
                         'Warum haben wir mehr Materie als Antimaterie?\footnote{\const{FrQFT_g_footnote_text_AntimaterieProblem}}',
                     ))),
                   array( 'text', array( text => array(
-                    'Und viele Fragen mehr …'."\n"))),
+                    'Und viele Fragen mehr …'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Ausgangssituation:X', text =>
                                            
                 'Hoffnungsträger fallen aus', subline =>
@@ -246,7 +263,8 @@
                     'haben unterschiedliche ihrer Varianten neue Elementarteilchen vorhergesagt.'."\n".
                     'Von denen könnten einzelne mit dem Phänomen der Dunklen Materie in Verbindung stehen, die allerdings bisher nicht entdeckt wurden.\color{*Bearb}{(Verweis)}'."\n",
                       'Auch ist die Supersymmetrie in Form der Superstringtheorie zu einem wesentlichen und scheinbar unverzichtbaren Bestandteil der Stringtheorie geworden, ohne die sie kaum zu den Beobachtungen passt.\color{*Bearb}{(Verweis)}'."\n".
-                    'Ein Umstand, der die Möglichkeit einer Bestätigung der Gültigkeit der Stringtheorie doppelt bedroht.'."\n"))),
+                    'Ein Umstand, der die Möglichkeit einer Bestätigung der Gültigkeit der Stringtheorie doppelt bedroht.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Ausgangssituation:X', text =>
                                            
                 'Althergebrachtes bestätigt sich aufs Neue', subline =>
@@ -257,7 +275,8 @@
                     'Und die Allgemeine Relativitätstheorie erlebte jüngst einen erneuten Triumph durch den Nachweis der von ihr schon lange vorhergesagten Gravitationswellen.\color{*Bearb}{(Verweis)}'."\n",
                       'Das alt hergebrachte triumphiert, obwohl wir wissen, dass es nicht der Weisheit letzter Schluss sein kann.\color{*Bearb}{(Verweis)}'."\n".
                     'Und die neuen populären Ideen der theoretischen Physik entpuppen sich scheinbar zusehends als Hirngespinste.'."\n".
-                    'So driftet die theoretische Physik immer weiter in ein Dilemma, denn mögliche neue Theorien müssen die althergebrachten extrem genau wiedergeben.'."\n"))),
+                    'So driftet die theoretische Physik immer weiter in ein Dilemma, denn mögliche neue Theorien müssen die althergebrachten extrem genau wiedergeben.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Ausgangssituation:GesuchteVereinheitlichung', text =>
                                            
                 'Die gesuchte Vereinheitlichung der Physik bleibt bisher aus', subline =>
@@ -269,20 +288,24 @@
                     'Auch wenn sie viele gemeinsame physikalische Begrifflichkeiten teilen, so erscheinen sie in ihren mathematisch strukturellen Grundfesten doch unvereinbar.\footnote{\const{FrQFT_g_footnote_text_VereinhQMuARTProbl}}'."\n",
                       'Eine physikalisch wirklich zweigeteilte Welt ist jedoch schlechterdings nicht vorstellbar.'."\n".
                     'Wo genau sollte diese Trennlinie in unserer Welt denn auch verlaufen?'."\n".
-                    'Lee Smolin sagt dazu:'."\n"))),
+                    'Lee Smolin sagt dazu:'."\n".
+                    ''))),
                   array( 'text', array( Shape  => 'quote', text => array(
                         'Neben dem Argument, das sich auf die Einheit der Natur gründet, hat jede [dieser beiden] Theorie[n] noch ihre eigenen Probleme, die eine Vereinheitlichung mit der jeweils'."\n".
                         'anderen geboten erscheinen lassen.'."\n".
                         'In der Natur haben wir noch kein messbares Ergebnis entdeckt, das einen unendlichen Wert besitzt.'."\n".
                         'Doch sowohl in der Quantentheorie wie in der allgemeinen Relativitätstheorie stoßen wir auf Vorhersagen physikalisch vernünftiger Größen, die unendlich werden.'."\n".
-                        'Auf diese Weise straft die Natur vermutlich unverschämte Theoretiker, die ihre Einheit zu brechen wagen.'."\n"),
+                        'Auf diese Weise straft die Natur vermutlich unverschämte Theoretiker, die ihre Einheit zu brechen wagen.'."\n".
+                        ''),
                         addtext => '\footnote{\cite{Smolin:ZukunftPhysik2009}, Kap. 1 Die fünf großen Probleme der theoretischen Physik, S. 31-48, hier S. 33.}')),
                   array( 'text', array( text => array(
-                    'Ich würde ergänzend sagen:'."\n"))),
+                    'Ich würde ergänzend sagen:'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       '\quote{ Auf diese Weise straft die Natur […] unverschämte Theoretiker,} die im Laufe der Zeit sträflicher Weise vergessen haben,'."\n".
-                      'dass sie \quote{ihre Einheit zu brechen wag[t]en}, indem sie die Natur aus sehr guten Gründen erheblich vereinfachten.'."\n"))),
+                      'dass sie \quote{ihre Einheit zu brechen wag[t]en}, indem sie die Natur aus sehr guten Gründen erheblich vereinfachten.'."\n".
+                      ''))),
  
                   /*array( 'text', array( text => array(
                     'Auf die Details der Vereinfachungen und deren Folgen komme ich im Verlauf der Arbeit natürlich noch zu sprechen.'."\n"))),*/
@@ -296,7 +319,8 @@
                     'ihre Organisation transformieren und diese wieder auflösen.'."\n",
                       'Harald Lesch hat 2018 zu diesem Thema und zur aktuellen Situation der Physik einen anregenden, längeren Vortrag gehalten, den ich gerne empfehle: \\\\'."\n".
                     'Teil 1: \jump[https://www.youtube.com/watch?v=T0-8tzdHEo0]{}{Emergenz oder Evolution - Wie entsteht das Neue? (1/2) • Live im Hörsaal | Harald Lesch} \\\\'."\n".
-                    'Teil 2: \jump[https://www.youtube.com/watch?v=aDls12DdKpg]{}{Emergenz oder Evolution - Wie entsteht das Neue? (2/2) • Live im Hörsaal | Harald Lesch}'."\n"))),
+                    'Teil 2: \jump[https://www.youtube.com/watch?v=aDls12DdKpg]{}{Emergenz oder Evolution - Wie entsteht das Neue? (2/2) • Live im Hörsaal | Harald Lesch}'."\n".
+                    ''))),
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:FrQFT:Einleitung:Fundierung'),
@@ -330,7 +354,8 @@
                     'Denn gewisse, heute in meinen Augen zu dogmatisch interpretierte Erkenntnisse, die sich sicherlich auch aufgrund historischer Auseinandersetzungen so verfestigt haben,'."\n".
                     'sind durch Differenzierung und Konkretisierung der Lehrmeinung zu lockern, um damit eine Lösung unserer Schwierigkeit zu ermöglichen.'."\n",
                       'Jedoch verhindern in solchen Fällen oft die etwas zu dogmatischen Interpretationen unserer Erkenntnisse und die so'."\n".
-                    'verfestigten „Denktabus“, die richtigen Fragen zu stellen, deren Beantwortung uns weiter bringt.'."\n"))),
+                    'verfestigten „Denktabus“, die richtigen Fragen zu stellen, deren Beantwortung uns weiter bringt.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Ansatz: Lösung des ›Problems der Zeit‹')),
@@ -338,29 +363,35 @@
                     'Der grundlegende Ansatz der neuen Physik ergibt sich aus der hier vorgeschlagenen Lösung des sogenannten ›Problems der Zeit‹\footnote{\const{FrQFT_g_footnote_text_ProblemDerZeit}},'."\n".
                     'welches heute die Vereinheitlichung der Quantenphysik und der Allgemeinen Relativitätstheorie verhindert.'."\n".
                     'Denn die bei dieser Art von Problem aufgezeigten (scheinbaren) Widersprüche ergeben sich im Rahmen der Kombination von Beobachtungen aus der Quantenphysik und der Relativitätstheorie und deren heute üblichen Interpretationen.'."\n",
-                      'In einer kondensierten Form steckt hinter dem ›Problem der Zeit‹ aus meiner Sicht die einfache, aber grundlegende, physikalische Frage:'."\n"))),
+                      'In einer kondensierten Form steckt hinter dem ›Problem der Zeit‹ aus meiner Sicht die einfache, aber grundlegende, physikalische Frage:'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Wie kann es sein, dass es in einem Photon – einem Lichtteilchen – aufgrund seiner Lichtgeschwindigkeit, nach heutiger Interpretation der Relativitätstheorie,'."\n".
-                      'keinen Fortgang der Zeit gibt, die Zeit also still steht, aber sich sein elektromagnetisches Feld dennoch schwingend ändert?'."\n"))),
+                      'keinen Fortgang der Zeit gibt, die Zeit also still steht, aber sich sein elektromagnetisches Feld dennoch schwingend ändert?'."\n".
+                      ''))),
  
                   array( 'text', array( text => array(
                     'Auch dieser Frage liegen unausgesprochene Annahmen zugrunde, wie das eigentlich immer der Fall ist.'."\n".
-                    'Und mit diesen insgeheimen Annahmen, die wir nachfolgend näher beleuchten, werden dann auch bestimmte „Denktabus“ der heutigen Physik berührt.'."\n"))),
+                    'Und mit diesen insgeheimen Annahmen, die wir nachfolgend näher beleuchten, werden dann auch bestimmte „Denktabus“ der heutigen Physik berührt.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Hypothese: Eigenschaften der Dinge entspringen ihrer Struktur')),
                   array( 'text', array( text => array(
                     'Eine Annahme dieser Frage ist, dass die Ursache seines schwingenden elektromagnetischen Feldes in einer vermuteten sich ändernden Struktur des Photons zu finden sei.'."\n".
                     'Dahinter steckt im Grunde die generelle Hypothese, jede Eigenschaft eines Dings ergäbe sich aus seiner dynamischen Struktur.'."\n",
-                      'Diese Annahme entspringt unserer Alltagserfahrung und auch der Erwartungshaltung jeder „mikroskopierenden“ Wissenschaft, also jeder Naturwissenschaft:'."\n"))),
+                      'Diese Annahme entspringt unserer Alltagserfahrung und auch der Erwartungshaltung jeder „mikroskopierenden“ Wissenschaft, also jeder Naturwissenschaft:'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Wir untersuchen das Ding genauer, das wir verstehen möchten, mikroskopieren es oder wir zerlegen es notfalls sogar und konzentrieren uns auf seine Bestandteile.'."\n".
-                      'Und dann werden wir schon herausfinden, woher seine Eigenschaften kommen.'."\n"))),
+                      'Und dann werden wir schon herausfinden, woher seine Eigenschaften kommen.'."\n".
+                      ''))),
  
                   array( 'text', array( text => array(
-                    'Mit dieser Erwartung und deren Erfüllung werden wir uns auf der nachfolgenden Seite \italic{\jumpname{OM:FrQFT:WasIstPhysik} – \name[undertitle]{OM:FrQFT:WasIstPhysik}}, noch genauer beschäftigen.'."\n"))),
+                    'Mit dieser Erwartung und deren Erfüllung werden wir uns auf der nachfolgenden Seite \italic{\jumpname{OM:FrQFT:WasIstPhysik} – \name[undertitle]{OM:FrQFT:WasIstPhysik}}, noch genauer beschäftigen.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 //'Naturphilosophische Betrachtung: Vereinfachungen und deren Probleme')),
@@ -386,16 +417,19 @@
                     'dass die verbleibende strukturelle Aushöhlung noch mehr verborgen wird, geradezu in einem fest zusammengezogenen mathematischen Knoten versteckt ist.'."\n",
                       'Mit dem gerade Ausgeführten möchte ich einführend ein erstes Mal anreißen, welche Folgen es haben kann, wenn wir uns der sehr hilfreichen, vor langer Zeit vorgenommenen Vereinfachungen'."\n".
                     'nicht mehr bewusst sind und sie teils unreflektiert, und damit völlig unhinterfragt, als quasi naturgegeben hinnehmen.'."\n".
-                    'Später komme ich noch auf die Folgen von unbewussten Vereinfachungen zurück.'."\n"))),
+                    'Später komme ich noch auf die Folgen von unbewussten Vereinfachungen zurück.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Hypothese: Prinzip des Zusammenhangs – First Principle')),
                   array( 'text', array( text => array(
-                    'Was wäre also, wenn wir die Struktur der Elementarteilchen auf sinnvolle und mit den heutigen Beobachtungen verträgliche Weise herausfinden und deren Zusammenhang definieren könnten?'."\n"))),
+                    'Was wäre also, wenn wir die Struktur der Elementarteilchen auf sinnvolle und mit den heutigen Beobachtungen verträgliche Weise herausfinden und deren Zusammenhang definieren könnten?'."\n".
+                    ''))),
                     
                   array( 'text', array( Shape => 'italic', text => array(
                       'Ich sage, es lässt sich eine sinnvolle und mit den heutigen Beobachtungen verträgliche Struktur der Elementarteilchen finden,'."\n".
-                      'wenn wir die hierfür wichtigen Prinzipien – \jump{OM:FrQFT:FirstPrinciples}{First-Principles} – des grundsätzlichen Zusammenhangs in den dynamischen Strukturen der Dinge erkennen.'."\n"))),
+                      'wenn wir die hierfür wichtigen Prinzipien – \jump{OM:FrQFT:FirstPrinciples}{First-Principles} – des grundsätzlichen Zusammenhangs in den dynamischen Strukturen der Dinge erkennen.'."\n".
+                      ''))),
  
                   array( 'text', array( text => array(
                     'Das hierfür entscheidende naturphilosophische Prinzip ist der von mir entdeckte und so genannte fraktale Djet-Neheh-Dualismus, aus dem sich'."\n".
@@ -403,7 +437,8 @@
                       'Das Existenzprinzip der Elementarteilchen und die Erkenntnis, dass sich Elementarteilchen mit Ruhemasse\footnote{\const{FrQFT_g_footnote_text_Ruhemasse}} (mit Materieinhalt) im Grunde wie die Lichtuhr Einsteins verhalten,'."\n".
                     'verbunden mit der strukturellen Bedeutung von Photonen im Gedankenexperiment der Lichtuhr,'."\n".
                     'ermöglichen uns eine Idee von der Struktur der Elementarteilchen mit und ohne Ruhemasse.'."\n".
-                    'Wir bekommen so einen Einblick in zwei verschiedene Aspekte der Zeit, die sich in fraktalen Strukturebenen widerspiegeln und eine neue Interpretation der Relativitätstheorie und der Quantenphysik, und damit der modernen Physik insgesamt, ermöglichen.'."\n"))),
+                    'Wir bekommen so einen Einblick in zwei verschiedene Aspekte der Zeit, die sich in fraktalen Strukturebenen widerspiegeln und eine neue Interpretation der Relativitätstheorie und der Quantenphysik, und damit der modernen Physik insgesamt, ermöglichen.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Neuinterpretation benötigt Relativierung von Denktabus')),
@@ -413,7 +448,8 @@
                   array( 'text', array( text => array(
                     'Um dies abschließend zu erreichen, kommen wir nicht umhin, uns die ein oder andere Einsicht und Neuinterpretation zu erarbeiten und so liebgewonnene Denktabus zu relativieren.'."\n".
                     'Und hierbei müssen wir uns auch noch – mühevoller Weise – von mehreren voneinander abhängigen Denktabus nacheinander lösen.'."\n",
-                      'Die Mühe diesen Weg zu gehen lohnt sich und wird mit etlichen interessanten neuen Perspektiven und Erkenntnissen versüßt.'."\n"))),
+                      'Die Mühe diesen Weg zu gehen lohnt sich und wird mit etlichen interessanten neuen Perspektiven und Erkenntnissen versüßt.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:Ansatz-Unterscheidung-Zeit-Alterung', text =>
                                            
                 'Ansatz: Unterscheidung von Zeit und Alterung')),
@@ -617,24 +653,28 @@
                       'Verlieren wir die geniale Möglichkeit der Relativitätstheorie, praktische Physik zu betreiben, ohne um unsere Bewegung in einem Medium des Lichts zu wissen,'."\n".
                     'sind wir in mancher Beziehung ziemlich verloren.'."\n".
                     'Denn wir können bisher nicht herausfinden, wie wir uns im Medium des Lichts bewegen.'."\n".
-                    'So jedenfalls ist das Ergebnis des Michelson-Morley-Experiments\hidden{\color{*Bearb}{(Link)}} aus Perspektive der neuen Physik zu interpretieren.\footnote{\const{FrQFT_g_footnote_text_MichelsonExp}}'."\n"))),
+                    'So jedenfalls ist das Ergebnis des Michelson-Morley-Experiments\hidden{\color{*Bearb}{(Link)}} aus Perspektive der neuen Physik zu interpretieren.\footnote{\const{FrQFT_g_footnote_text_MichelsonExp}}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
  
                 'Analyse: Perspektiven mit und ohne Medium des Lichts sind kein unbedingter Widerspruch')),
                   array( 'text', array( text => array(
                     'Bei näherer Analyse der Relativitätstheorie stellt sich heraus, dass ihr Grundgedanke nicht bedeuten muss, dass es kein Medium gibt.'."\n".
-                    'Glücklicherweise können wir sie auch so interpretieren, dass wir nicht um ein Medium des Lichts wissen müssen, um in ihrem Rahmen Physik zu betreiben.'."\n"))),
+                    'Glücklicherweise können wir sie auch so interpretieren, dass wir nicht um ein Medium des Lichts wissen müssen, um in ihrem Rahmen Physik zu betreiben.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Und glücklicherweise gibt es eine mit der Speziellen Relativitätstheorie\footnote{\const{FrQFT_g_footnote_text_SRT}} mathematisch äquivalente Theorie, die von einem Medium ausgeht.\footnote{\const{FrQFT_g_footnote_text_SRTlorenzInter}}'."\n".
                       'Die Lorentzsche Äthertheorie\footnote{\const{FrQFT_g_footnote_text_LorentzAetherTh}} zeigt uns, dass es ein Medium des Lichts geben kann,'."\n".
-                      'ohne das Relativitätsprinzip grundsätzlich aufgeben zu müssen.'."\n"))),
+                      'ohne das Relativitätsprinzip grundsätzlich aufgeben zu müssen.'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'Es bleiben jedoch Fragen offen:'."\n".
                     'In welchem Verhältnis stehen die Spezielle Relativitätstheorie und die Lorentzsche Äthertheorie zueinander?'."\n".
                     'Wie kann auch die Allgemeine Relativitätstheorie mit einem Medium des Lichts in Einklang gebracht werden?'."\n".
-                    'Und führt uns dies vielleicht sogar zu einem Ansatz der gesuchten Quantengravitation?'."\n"))),
+                    'Und führt uns dies vielleicht sogar zu einem Ansatz der gesuchten Quantengravitation?'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Ansatz: Vereinheitlichung gegenwärtiger und zukünftiger Perspektiven durch Perspektivwechsel')),
@@ -642,14 +682,16 @@
                     'Der praktische Nutzen der Theorien der modernen Physik ist also teilweise nicht direkt durch die neue Physik zu ersetzen.'."\n".
                     'In diesen Fällen ist ihre Anwendbarkeit erst in die neue Physik zu integrieren, wenn wir im Detail verstehen, wie dafür wichtige Eigenschaften der modernen Physik mit der'."\n".
                     'neuen Physik durch Perspektivwechsel verbunden und so in der neuen Physik zu verstehen sind.'."\n",
-                      'Für die bedingte Erhaltung des Relativitätsprinzips leistet diese Aufgabe die \jump{OM:VRT:Home}{Vereinheitlichte Relativitätstheorie}.'."\n"))),
+                      'Für die bedingte Erhaltung des Relativitätsprinzips leistet diese Aufgabe die \jump{OM:VRT:Home}{Vereinheitlichte Relativitätstheorie}.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Analyse: Die Feinstruktur der Elementarteilchen strahlt kegelförmige Impulse ab')),
                   array( 'text', array( text => array(
                     'Eine Analyse der dynamischen und eben auch fraktalen Feinstruktur der Elementarteilchen und ihrer Wirkung in den Raum, ins Vakuum, zeigt,'."\n".
                     'dass ihre Fundamentalteilchen kegelförmige Impulse abstrahlen.'."\n",
-                      'Diese abgestrahlten Impulse sind in der neuen Physik für alle grundsätzlichen Beobachtungen in Bezug auf die Quantenphysik und die Allgemeine Relativitätstheorie verantwortlich.'."\n"))),
+                      'Diese abgestrahlten Impulse sind in der neuen Physik für alle grundsätzlichen Beobachtungen in Bezug auf die Quantenphysik und die Allgemeine Relativitätstheorie verantwortlich.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Folge: Bildung von geschlossenen Strings aus Fundamentalteilchen', subline =>
@@ -659,14 +701,16 @@
                     'siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson} und auch die Fundamentalteilchen der \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton} sind auf diese Weise verkettet.'."\n".
                     'Denn die innere und äußere Grenzfläche eines kegelförmigen Impulses enthält so die Wechselwirkungen der Spieler und Gegenspieler des Regelprozesses, der für die String-Spannung verantwortlich ist.'."\n",
                       'Aufgrund dessen, dass ein hinterherlaufendes Fundamentalteilchen sich auf diese Weise nur in der Kegeloberfläche des vorweglaufenden Fundamentalteilchens'."\n".
-                    'verfangen kann, sind nur begrenzt viele Strukturen von geschlossenen Elementarteilchen-Strings möglich.'."\n"))),
+                    'verfangen kann, sind nur begrenzt viele Strukturen von geschlossenen Elementarteilchen-Strings möglich.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Starke Farbpolarisation')),
                   array( 'text', array( text => array(
                     'Die Bildung von geschlossenen Strings aus Fundamentalteilchen, über die Kegeloberflächen ihrer Impulse, hat zur Folge,'."\n".
                     'dass die Fundamentalteilchen auf Rotationsbahnen gezwungen werden.'."\n",
                       'Das aus ihrer geradlinigen Bahn auf kreis- oder ellipsenförmige Bahnen zwingen ist ein Bruch ihrer Bewegungssymmetrie.'."\n".
-                    'Diese hat eine Polarisation zur Folge, die ich \italic{starke Farbpolarisation} nenne, in Anlehnung an die Farbladung der Quantenchromodynamik.'."\n"))),
+                    'Diese hat eine Polarisation zur Folge, die ich \italic{starke Farbpolarisation} nenne, in Anlehnung an die Farbladung der Quantenchromodynamik.'."\n".
+                    ''))),
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:FrQFT:Einleitung:PhysikNeuVerstehen'),
@@ -707,20 +751,23 @@
                     'Die mathematische Beschreibung dieses systematischen Fehlers führt direkt zur Heisenbergschen Unschärferelation.'."\n".
                     'Dadurch bekommt sie den realen Hintergrund der Wechselwirkung von körnigen oder diskreten Strukturen.'."\n",
                       'Die grundlegende Bedeutung der Heisenbergschen Unschärferelation und ihr mathematischer Zusammenhang machen deutlich, dass es sich bei den'."\n".
-                    'Fundamentalteilchen der Feinstruktur um reale Dinge handelt, die als Energieeinheiten und damit auch als Masseneinheiten erscheinen.'."\n"))),
+                    'Fundamentalteilchen der Feinstruktur um reale Dinge handelt, die als Energieeinheiten und damit auch als Masseneinheiten erscheinen.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Folge: Formulierung der Quantengravitation')),
                   array( 'text', array( text => array(
                     'Die \jump{OM:FrQFT:Quantengravitation}{Quantengravitation der Elementarteilchen} hat genau den gleichen Ursprung, wie die Heisenbergsche Unschärferelation und die Wellenfunktion:'."\n",
                       'Die abgestrahlten Impulse wirken auf die umgebenden Strukturen „störend“, sie erzeugen in diesen eine Undulation.'."\n".
-                    'Wenn wir den Einfluss der Undulation berechnen, so kommt eine Beugung der Bewegung der umgebenden Strukturen heraus, insbesondere eine Beugung des Lichts, der Bahnen der Photonen.'."\n"))),
+                    'Wenn wir den Einfluss der Undulation berechnen, so kommt eine Beugung der Bewegung der umgebenden Strukturen heraus, insbesondere eine Beugung des Lichts, der Bahnen der Photonen.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Für Licht, oder dem Licht ähnliche Strukturen, ergibt sich exakt die \jump{OM:FrQFT:Quantengravitation:Lichtverlangsamung}{Lichtablenkung} der Schwarzschildlösung\color{*Bearb}{(Verweis)} der Allgemeinen Relativitätstheorie.\footnote{\const{FrQFT_g_footnote_text_ARTLgFormel}}',
                         'Die Beugung der rotierenden, lichtähnlichen Strukturen der Elementarteilchen der Materie (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton}) erscheint dann als'."\n".
                       '\jump{OM:FrQFT:Quantengravitation:Mechanismus-der-Gravitation}{Beschleunigung} in Richtung der Quelle der Störung, als gravitative Anziehung.'."\n".
-                      'Dieses Phänomen können wir als \jump{OM:FrQFT:Gravitation}{emergente Gravitation} bezeichnen.'."\n"))),
+                      'Dieses Phänomen können wir als \jump{OM:FrQFT:Gravitation}{emergente Gravitation} bezeichnen.'."\n".
+                      ''))),
                       
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Gravitationspolarisation')),
@@ -732,13 +779,15 @@
                     'Dies führt zu einem Energiedichtegradienten – einer räumlichen Änderung der Energiedichte – im Vakuum.'."\n".
                     'Dieser Energiedichtegradient, der der Gravitationspolarisation entspringt, entspricht dem Gravitationspotential.'."\n",
                       'Die Pole der Gravitationspolarisation sind so bei den Maxima und Minima der lokalen und globalen Vakuumenergiedichte angesiedelt.'."\n".
-                    'Die positiven Pole befinden sich also bei den Elementarteilchen-Strings, während die negativen Pole im Vakuum zwischen den Massen zu finden sind.'."\n"))),
+                    'Die positiven Pole befinden sich also bei den Elementarteilchen-Strings, während die negativen Pole im Vakuum zwischen den Massen zu finden sind.'."\n".
+                    ''))),
                   array( 'text', array( text => array(
                     'Da sowohl die Quelle der Gravitation, die Elementarteilchen, als auch das Gravitationspotential enthaltende Vakuum, wie wir gleich anschließend sehen werden,'."\n".
                     'aus Fundamentalteilchen aufgebaut sind, vereinheitlicht die neue Physik die Quelle und das Feld der Gravitation in einem Prinzip.'."\n".
                     'Dies vermag die Allgemeine Relativitätstheorie nicht zu leisten.'."\n".
                     'In ihr sind die Quelle der Gravitation, das physikalische Phänomen der Masse, und das Feld, als geometrische Raumzeitkrümmung, prinzipiell voneinander getrennt.\footnote{Vgl. \cite{Ludwiger:DasNeueWeltbildDesPhysikersBurkhardHeim:2006}, Kap. 2. Anmerkungen zu klassischen Feldtheorien, 2.2 Einsteins Allgemeine Relativitätstheorie und seine einheitliche Feldtheorie, S. 12-15, hier S. 14.}'."\n",
-                      'Die Vereinheitlichung von beidem hat das Potenzial, bisher unerklärbare Phänomene zu erklären, wie wir gleich sehen werden.'."\n"))),
+                      'Die Vereinheitlichung von beidem hat das Potenzial, bisher unerklärbare Phänomene zu erklären, wie wir gleich sehen werden.'."\n".
+                    ''))),
                       
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_GravitationspotMulti, array( name => 'OM:FrQFT:Einleitung:Fundierung:Fig-GravitationspotMulti'))),
@@ -754,7 +803,8 @@
                     'Gravitation führt.'."\n".
                     'Die zusätzliche Gravitation tritt deshalb auf, weil zwischen den sehr großen Massenansammlungen weniger Energie im Vakuum steckt, die die vorgenannte'."\n".
                     'Gravitation ausgleichen könnte.'."\n",
-                      'Diese Form der zusätzlichen Gravitation ist an die im Kosmos sichtbare Masse gekoppelt, so wie es beobachtet wird.\color{*Bearb}{(Verweis, Hossenfelder)}'."\n"))),
+                      'Diese Form der zusätzlichen Gravitation ist an die im Kosmos sichtbare Masse gekoppelt, so wie es beobachtet wird.\color{*Bearb}{(Verweis, Hossenfelder)}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Hypothese: Struktur der Materie-Elementarteilchen, die aus Quarks bestehen – der Hadronen')),
@@ -770,16 +820,19 @@
                     'Fundamentalteilchen bilden.'."\n".
                     'In diesem Modell überbrücken die Gluonen den Schwingungs- oder Rotationsversatz zwischen den Quarks.'."\n".
                     'So haben sie die Form von Teilkreisen des Strings eines unpolarisierten Vakuum-Photons (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
-                      'Quarks und Gluonen erscheinen quasi als Organellen der Hadronen-Strings.'."\n"))),
+                      'Quarks und Gluonen erscheinen quasi als Organellen der Hadronen-Strings.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Dass Quarks nicht einfach aus dem String eines Hadrons herausgelöst werden können – das sogenannte Confinement\footnote{\const{FrQFT_g_footnote_text_Confinement}}, ihre Eingeschlossenheit –,'."\n".
-                      'erscheint deshalb ganz natürlich.'."\n"))),
+                      'erscheint deshalb ganz natürlich.'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'Um ein Quark aus einem String zu lösen, müssen wir diesen zerreißen.'."\n".
                     'Und dies ist nur dann möglich, wenn wir so viel Energie – also Fundamentalteilchen – in ihn hineinstecken, sodass ein neuer String entsteht.'."\n".
-                    'Denn offene Strings gibt es ja, wie eben erwähnt, in der neuen Physik nicht.'."\n"))),
+                    'Denn offene Strings gibt es ja, wie eben erwähnt, in der neuen Physik nicht.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Analyse: Folge der lokalen Asymmetrie der starken Farbpolarisation beziehungsweise der Quantenchromodynamik')),
@@ -791,18 +844,21 @@
                       'Weil jeder Elementarteilchen-String geschlossen ist, heben sich diese starken Farbpolarisationen in ihrer räumlichen Richtung gegenseitig immer auf.'."\n".
                     'Sie neutralisieren sich zu weiß, wie wir sagen.'."\n".
                     'Lokale Asymmetrien entfalten allerdings starke Wechselwirkungen, die räumlich sehr begrenzt bleiben.'."\n",
-                      'Im Fall von unpolarisierten Vakuum-Photonen, Photonen oder Leptonen ist diese starke Farbpolarisation innerhalb deren Strings sehr gut neutralisiert.'."\n"))),
+                      'Im Fall von unpolarisierten Vakuum-Photonen, Photonen oder Leptonen ist diese starke Farbpolarisation innerhalb deren Strings sehr gut neutralisiert.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Restwechselwirkung der starken Farbpolarisation')),
                   array( 'text', array( text => array(
                     'In Materie-Elementarteilchen, wie Protonen und Neutronen, den Kernteilchen des Atoms, die aus Quarks aufgebaut sind,'."\n".
                     'ist hingegen lokal keine gute Neutralisation der starken Farbpolarisation gegeben.'."\n",
                       'Dies ist der Grund dafür, dass die Protonen und Neutronen in den Atomkernen aneinander gebunden sind,'."\n".
-                    'obwohl die Protonen sich durch ihre positive elektrische Ladung elektromagnetisch abstoßen.'."\n"))),
+                    'obwohl die Protonen sich durch ihre positive elektrische Ladung elektromagnetisch abstoßen.'."\n".
+                    ''))),
             
                   array( 'text', array( Shape => 'italic', text => array(
                       'Aufgrund dieser lokalen Asymmetrien der starken Farbpolarisation eines Hadronen-Strings, wirkt zwischen Hadronen-Strings die Restwechselwirkung der starken Wechselwirkung.\footnote{\const{FrQFT_g_footnote_text_StarkeWWRestWW}}'."\n",
-                        'Deren Reichweite ist sehr begrenzt, weil die Pole der Farbpolarisation nahe beieinander liegen und sich so auf größere Distanz rasch neutralisieren.'."\n"))),
+                        'Deren Reichweite ist sehr begrenzt, weil die Pole der Farbpolarisation nahe beieinander liegen und sich so auf größere Distanz rasch neutralisieren.'."\n".
+                      ''))),
             
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_PhotonFT, array( name => 'OM:FrQFT:Einleitung:Fundierung:Fig-Photon',
@@ -821,14 +877,16 @@
                     'Diese schwingenden Dichteunterschiede der Fundamentalteilchen auf den Elementarteilchen-Strings induzieren ebensolche Dichteunterschiede in den Strings des Vakuums,'."\n".
                     'auf die ich im Anschluss zu sprechen komme, und verbreiten so das Feld der elektroschwachen Wechselwirkung im Raum.'."\n",
                       'Die elektroschwache Wechselwirkung kommt nun dadurch zustande, dass die im Vakuum induzierten dynamischen Dichteunterschiede, sogenannte virtuelle Wechselwirkungsteilchen,'."\n".
-                    'in den Strings benachbarter Elementarteilchen Veränderungen auslösen können, die deren Bewegung und deren Grundstruktur verändern.'."\n"))),
+                    'in den Strings benachbarter Elementarteilchen Veränderungen auslösen können, die deren Bewegung und deren Grundstruktur verändern.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Elektromagnetische Polarisation')),
                   array( 'text', array( text => array(
                     'Ein zirkulär polarisiertes Photon (siehe die elliptische Form der \jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon} mit der rotierenden Dynamik der \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon})'."\n".
                     'ist ein senkrecht zu seiner Bewegungsrichtung rotierender elliptischer Ring.'."\n".
                     'Auf seinem String sind die Fundamentalteilchen ungleichmäßig dicht verteilt.'."\n",
-                      'Dieser Dichteunterschied rotiert entgegengesetzt zu den Fundamentalteilchen durch den String und entspricht seiner elektromagnetischen Polarisation.'."\n"))),
+                      'Dieser Dichteunterschied rotiert entgegengesetzt zu den Fundamentalteilchen durch den String und entspricht seiner elektromagnetischen Polarisation.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Magnetischer Anteil der Polarisation')),
                   array( 'text', array( text => array(
@@ -847,7 +905,8 @@
                       'Das geladene Lepton hat also nicht nur eine elektromagnetische Polarisation, die schwingt.'."\n".
                     'Insgesamt schwingen in ihm die Dichteunterschiede der Fundamentalteilchen mit unterschiedlich im Raum orientierten Spins.'."\n".
                     'Dies macht so in etwa den Eindruck eines räumlichen Strudels.'."\n",
-                      'Daher rührt die elektroschwache Polarisation der Strings.'."\n"))),
+                      'Daher rührt die elektroschwache Polarisation der Strings.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:Vakuum', text =>
                                            
                 'Hypothese: Das Vakuum und wie es die Wechselwirkungen vermittelt')),
@@ -855,7 +914,8 @@
                     'Wenn das Feld der elektroschwachen Wechselwirkung durch virtuelle Wechselwirkungsteilchen im Vakuum vermittelt wird,'."\n".
                     'können wir daraus etwas über die Struktur des Vakuums schlussfolgern?'."\n",
                       'Was wir zum Beispiel sagen können ist, dass das Vakuum in seiner Grundstruktur idealisierter Weise keine elektromagnetische oder elektroschwache Polarisation aufweisen sollte.'."\n".
-                    'Es sollte idealisierter Weise aber auch keine starke Farbpolarisation und kein Gravitationspotenzial, also keine \italic{Gravitationspolarisation}, aufweisen:'."\n"))),
+                    'Es sollte idealisierter Weise aber auch keine starke Farbpolarisation und kein Gravitationspotenzial, also keine \italic{Gravitationspolarisation}, aufweisen:'."\n".
+                    ''))),
                   array( 'bulletlist', array( bullet_ary => array(
                         'Demnach sollte das Vakuum aus Fundamentalteilchen-Strings bestehen, die nach außen keine starke Farbpolarisation tragen.',
                         'Die Fundamentalteilchen sollten nach der obigen Erklärung der Quantengravitation gleichmäßig im Raum verteilt sein, damit es im Grunde'."\n".
@@ -863,7 +923,8 @@
                         'Und auf den Strings des Vakuums sollten die Fundamentalteilchen gleichmäßig verteilt sein, damit es nicht elektroschwach Polarisiert ist.'))),
                   array( 'text', array( text => array(
                     'Am besten scheinen mir diese Bedingungen erfüllt, wenn das Vakuum aus den oben eingeführten unpolarisierten Vakuum-Photonen besteht (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
-                      'Ich möchte hierfür nachfolgend etwas differenzieren, damit wir nicht unnötig kompliziert werden müssen:'."\n"))),
+                      'Ich möchte hierfür nachfolgend etwas differenzieren, damit wir nicht unnötig kompliziert werden müssen:'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Starke Wechselwirkung')),
                   array( 'text', array( text => array(
@@ -880,7 +941,8 @@
                     'Diese wird ein Stück weit mitgeführt.'."\n",
                       'Das pulsierende „Herz“ eines Materie-Elementarteilchens (siehe gleich oder vergleichbar \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton})'."\n".
                     'gibt der Gesamtheit der Impulskegel eine Form, die sich möglicherweise zu Mustern ausprägt, die als virtuelle Gravitonen bezeichnet werden könnten.'."\n".
-                    '\color{*Entwick}{Ob diese Muster der virtuellen Gravitonen wirklich in der neuen Physik exisitieren, muss noch untersucht werden.}'."\n"))),
+                    '\color{*Entwick}{Ob diese Muster der virtuellen Gravitonen wirklich in der neuen Physik exisitieren, muss noch untersucht werden.}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Elektromagnetische Wechselwirkung')),
                   array( 'text', array( text => array(
@@ -898,7 +960,8 @@
                     'Zu vermuten ist, dass diese unpolarisierten Photonen des Vakuums unterschiedlicher Frequenz sind, deren Frequenzverteilung sich an der der Schwarzkörperstrahlung\color{*Bearb}{(Verweis)} orientiert.'."\n",
                       'Wird ein elektromagnetisches Feld Im Vakuum induziert, werden seine unpolarisierten Photonen vorübergehend polarisiert, und bilden auf diese Weise'."\n".
                     'virtuelle Photonen im Vakuum.'."\n".
-                    'Auch andere virtuelle Elementarteilchen werden auf ähnliche Weise im Vakuum gebildet.'."\n"))),
+                    'Auch andere virtuelle Elementarteilchen werden auf ähnliche Weise im Vakuum gebildet.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Schwache Wechselwirkung')),
                   array( 'text', array( text => array(
@@ -906,7 +969,8 @@
                     'In den \term{W^^{±}}- und \term{Z^^{0}}-Bosonen rotieren die Dichteunterschiede der Fundamentalteilchen sehr wahrscheinlich auf zwei geschachtelten Spiralen, ähnlich den Leptonen (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton}).'."\n".
                     '\color{*Entwick}{Ihre genaue Struktur ist noch herauszufinden.}'."\n",
                       'Wir können uns dies vereinfacht vermutlich so vorstellen, dass die unpolarisierten Photonen des Vakuums sich vorübergehend in einem Muster polarisieren,'."\n".
-                    'das die dynamische Polarisationsstruktur der \term{W^^{±}}- und \term{Z^^{0}}-Bosonen nachempfindet.'."\n"))),
+                    'das die dynamische Polarisationsstruktur der \term{W^^{±}}- und \term{Z^^{0}}-Bosonen nachempfindet.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                     'Vakuumfluktuation')),
                   array( 'text', array( text => array(
@@ -914,7 +978,8 @@
                     'im Grunde unpolarisierten Photonen gestört.'."\n".
                     'Dieses beständige Durcheinander erzeugt Fluktuationen – Schwankungen – der räumlichen Fundamentalteilchen-Dichte, die auch zu vorübergehenden Dichteveränderungen'."\n".
                     'der im Grunde unpolarisierten Photonen führen.'."\n",
-                      'Da die Fundamentalteilchen Energieeinheiten sind, kommt es so zu vorübergehenden Energiedichten, die kurzzeitig Teilchen-Antiteilchen-Paare\color{*Bearb}{(Verweis)} entstehen lassen.'."\n"))),
+                      'Da die Fundamentalteilchen Energieeinheiten sind, kommt es so zu vorübergehenden Energiedichten, die kurzzeitig Teilchen-Antiteilchen-Paare\color{*Bearb}{(Verweis)} entstehen lassen.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Analyse: Die quantenmechanische Wellenfunktion bekommt eine reale Grundlage')),
@@ -923,13 +988,15 @@
                     'Ein Elementarteilchen strahlt damit eine Form von Wellenfunktion in den Raum ab, die all seine Wechselwirkungseigenschaften verkörpert und vermittelt,'."\n".
                     'inklusive seiner Gravitation.'."\n",
                       'In Bezug auf die Wechselwirkungen der Quantenmechanik, genauer des Standardmodells der Teilchenphysik, funktioniert die neue Physik nach dem Prinzip'."\n".
-                    'der \jump{OM:FrQFT:De-Broglie-Bohm-Theorie}{De-Broglie-Bohm-Theorie}\footnote{\const{FrQFT_g_footnote_text_DeBroglieBohmTheorie}} – der Bohmschen Mechanik oder Pilotwellentheorie.'."\n"))),
+                    'der \jump{OM:FrQFT:De-Broglie-Bohm-Theorie}{De-Broglie-Bohm-Theorie}\footnote{\const{FrQFT_g_footnote_text_DeBroglieBohmTheorie}} – der Bohmschen Mechanik oder Pilotwellentheorie.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Die De-Broglie-Bohm-Theorie ist nicht, wie teilweise immer noch geglaubt wird, von von Neumann wiederlegt worden.'."\n".
                       'Dies hat Grete Hermann 1935 gezeigt.\color{*Bearb}{(Verweis)}'."\n",
                         'Die De-Broglie-Bohm-Theorie entspringt einer deterministischen Interpretation der Quantenmechanik.'."\n".
-                      'Damit ist sie eine heute immer noch aktuelle Alternative zur Kopenhagener Deutung\color{*Bearb}{(Verweis)} der Quantenmechanik.\footnote{\const{FrQFT_g_footnote_text_DeBroglieBohmTheorieKonsQM}}'."\n"))),
+                      'Damit ist sie eine heute immer noch aktuelle Alternative zur Kopenhagener Deutung\color{*Bearb}{(Verweis)} der Quantenmechanik.\footnote{\const{FrQFT_g_footnote_text_DeBroglieBohmTheorieKonsQM}}'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'So entspricht die Wellenfunktion der neuen Physik im Prinzip dem Quantenpotenzial der De-Broglie-Bohm-Theorie.'."\n".
@@ -939,45 +1006,52 @@
                     'weshalb die Aufenthaltsorte der Elementarteilchen nachwievor prinzipiell nicht vorhergesagt werden können.'."\n",
                       'Die Rechenmethoden der modernen Quantenphysik ändern sich damit nicht unbedingt.'."\n".
                     'Denn die De-Broglie-Bohm-Theorie ergibt die gleiche Wahrscheinlichkeitsstatistik.'."\n".
-                    'Es ändert sich die Interpretation der Quantenmechanik, auch, damit diese zur Struktur unserer neuen Physik passt und wir die Quantengravitation formulieren können.'."\n"))),
+                    'Es ändert sich die Interpretation der Quantenmechanik, auch, damit diese zur Struktur unserer neuen Physik passt und wir die Quantengravitation formulieren können.'."\n".
+                    ''))),
                     
                   array( 'text', array( Shape => 'italic', text => array(
                       'Die neue Physik verschafft der Wellenfunktion beziehungsweise dem Quantenpotenzial eine physikalische Realisierung.'."\n".
-                      'Und sie verleiht der De-Broglie-Bohm-Theorie relativistische Eigenschaften, durch die Perspektive der \jump{OM:VRT:Home}{Vereinheitlichten Relativitätstheorie}.'."\n"))),
+                      'Und sie verleiht der De-Broglie-Bohm-Theorie relativistische Eigenschaften, durch die Perspektive der \jump{OM:VRT:Home}{Vereinheitlichten Relativitätstheorie}.'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'Das Quantenpotenzial des Doppelspaltexperiments\color{*Bearb}{(Link, Verweis)} ergibt sich aus der in der neuen Physik sichtbar werdenden Struktur des Vakuums.'."\n".
                     'Denn jeder Versuchsaufbau prägt so gesehen dem Vakuum eine Struktur auf, die das Quantenpotenzial widerspiegelt.'."\n",
                       'Das Quantenpotenzial für die Quantengravitation werden wir im Laufe der Arbeit herleiten, wie schon erwähnt.'."\n".
-                    '\color{*Entwick}{Wie im Detail das Quantenpotenzial für die übrigen Wechselwirkungen aussieht, muss noch abstrahiert und formuliert werden.}'."\n"))),
+                    '\color{*Entwick}{Wie im Detail das Quantenpotenzial für die übrigen Wechselwirkungen aussieht, muss noch abstrahiert und formuliert werden.}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Folge: Elementarteilchen können entstehen und vergehen')),
                     
                   array( 'text', array( Shape => 'italic', text => array(
                       'In der so gewonnenen Quantenmechanik der neuen Physik ist es nun möglich, dass Elementarteilchen entstehen, transformiert werden und vergehen können.'."\n".
-                      'Dies war in der Quantenmechanik der bisherigen modernen Physik nicht möglich.\color{*Bearb}{(Verweis auf Joseph Gaßner)}'."\n"))),
+                      'Dies war in der Quantenmechanik der bisherigen modernen Physik nicht möglich.\color{*Bearb}{(Verweis auf Joseph Gaßner)}'."\n".
+                      ''))),
                       
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Folge: Vereinheitlichung der Physik')),
                   array( 'text', array( text => array(
                     'In der neuen Physik stellen sich die kegelförmigen Störungsimpulse der Fundamentalteilchen der Feinstruktur der Elementarteilchen als'."\n".
-                    'Ursache der starken Wechselwirkung (Quantenchromodynamik) – also der Elementarteilchen-String-Stabilität –, der Heisenbergschen Unschärferelation, der elektroschwachen Wechselwirkung und der Quantengravitation heraus.'."\n"))),
+                    'Ursache der starken Wechselwirkung (Quantenchromodynamik) – also der Elementarteilchen-String-Stabilität –, der Heisenbergschen Unschärferelation, der elektroschwachen Wechselwirkung und der Quantengravitation heraus.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Die Quantenphysik und die Allgemeine Relativitätstheorie, als Haupttheorien der modernen Physik, sind demnach qualitativ in der neuen Physik der'."\n".
                       'fraktalen Quanten-Fluss-Theorie vereinheitlicht.'."\n",
                         'In Bezug auf die Heisenbergsche Unschärferelation und die Quantengravitation können wir schon quantitativ zeigen, dass sie sich aus dem String-Ansatz'."\n".
                       'der Feinstruktur der neuen Physik ergeben.'."\n".
-                      'Dies ist etwas sehr besonderes und zeigt schon einen sehr wichtigen Teil – weil anders bisher nicht gelungen – der quantitativen Vereinheitlichung in der neuen Physik.'."\n"))),
+                      'Dies ist etwas sehr besonderes und zeigt schon einen sehr wichtigen Teil – weil anders bisher nicht gelungen – der quantitativen Vereinheitlichung in der neuen Physik.'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'Wir müssen zukünftig nun noch zeigen, dass die neue Physik auch in Bezug auf die starke Wechselwirkung (Quantenchromodynamik)'."\n".
                     'und die elektroschwache Wechselwirkung die quantitative Vereinheitlichung leistet.'."\n",
                       '\color{*Entwick}{Ich animiere den interessierten Leser, dieses Ziel mit mir gemeinsam zu verwirklichen.'."\n".
                     'Oder biete Ihnen alternativ meine Mithilfe dabei an.'."\n".
-                    '\jump{OM:FrQFT:Impressum:Beteiligung}{Melden Sie sich gerne bei mir.}}'."\n"))),
+                    '\jump{OM:FrQFT:Impressum:Beteiligung}{Melden Sie sich gerne bei mir.}}'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Analyse: Die Zusammenhänge von Zeit, Alterung und Energie des Vakuums ermöglichen Einsichten in das Innere Schwarzer Löcher')),
@@ -989,17 +1063,20 @@
                     'ihrer String-Energiedichte.'."\n".
                     'Eine Analyse der zugehörigen Formeln der Lichtbahndichte und der Energiedichte im Vakuum sowie der Energie- und Teilchenanzahlerhaltung zeigt,'."\n".
                     'dass es einen Übergangshorizont geben sollte, an dem die Strings der Elementarteilchen zerfallen.'."\n".
-                    'Dieser Übergangshorizont entspricht demnach dem Ereignishorizont eines Schwarzen Lochs, hinter dem die Feinstruktur der Elementarteilchen zerfallen ist.'."\n"))),
+                    'Dieser Übergangshorizont entspricht demnach dem Ereignishorizont eines Schwarzen Lochs, hinter dem die Feinstruktur der Elementarteilchen zerfallen ist.'."\n".
+                    ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'Folge: Universum aus fraktal verschachtelten Kosmoi')),
                   array( 'text', array( text => array(
                     'Aufgrund der fraktalen Struktur eines Elementarteilchen-Strings spielen seine nun frei gewordenen Fundamentalteilchen innerhalb des Ereignishorizonts'."\n".
                     'die Rolle von dortigen, sehr viel kleineren Elementarteilchen-Strings.'."\n".
-                    'Es ist bei der Entstehung des Schwarzen Lochs in ihm ein neuer Kosmos in seinem Urknall entstanden.'."\n"))),
+                    'Es ist bei der Entstehung des Schwarzen Lochs in ihm ein neuer Kosmos in seinem Urknall entstanden.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
-                      'Das Universum besteht demnach aus fraktal verschachtelten Kosmoi, von denen jeder in einem Schwarzen Loch steckt.'."\n"))),
+                      'Das Universum besteht demnach aus fraktal verschachtelten Kosmoi, von denen jeder in einem Schwarzen Loch steckt.'."\n".
+                      ''))),
                       
                   array( 'text', array( text => array(
                     'Diese Perspektive der neuen Physik auf den Urknall unseres Kosmos erklärt beobachtete Phänomene viel unspektakulärer:'."\n",
@@ -1010,7 +1087,8 @@
                     'als im Urknallmodell der modernen Physik.'."\n",
                       'Auf diese Weise ist nun auch klar, welche physikalische Realität hinter den Quantenfluktuationen steckt, die die kosmische Massenverteilung'."\n".
                     'vorgegeben hat.'."\n",
-                      '\color{*Entwick}{Dazu, wie in dieses Szenario das Phänomen der Dunklen Energie passt, gibt es schon Ideen, die allerdings noch weiter zu entwickeln sind.}'."\n"))),
+                      '\color{*Entwick}{Dazu, wie in dieses Szenario das Phänomen der Dunklen Energie passt, gibt es schon Ideen, die allerdings noch weiter zu entwickeln sind.}'."\n".
+                    ''))),
                   /*array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                    
                 'Offene Fragen')),
@@ -1052,11 +1130,13 @@
                       'Ein Lebewesen beruht auf einem Elementarprozess, dem höheres Bewusstsein inne wohnt:'."\n".
                     'Er nimmt nicht nur sich selber und andere (ähnliche) Elementarprozesse wahr, sondern kann die aus seiner Wahrnehmung gewonnenen Informationen auch speichern'."\n".
                     'und komplexer verarbeiten.'."\n",
-                      'Die spannende Frage wird so aufgeworfen, welcher Elementarprozess die Stabilität und Entwicklung der Lebewesen regelt.'."\n"))),
+                      'Die spannende Frage wird so aufgeworfen, welcher Elementarprozess die Stabilität und Entwicklung der Lebewesen regelt.'."\n".
+                    ''))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Ich nenne den zentralen Regelprozess der Lebewesen den \jump{OM:SpaLeb:Care-Prozess}{Care-Prozess}.'."\n".
-                      'Er steht mit im Zentrum meiner Natur- und Lebensphilosophie vom \jump{OM:SpaLeb:Home}{›Spannungsspiel des Lebens‹}.'."\n"))),
+                      'Er steht mit im Zentrum meiner Natur- und Lebensphilosophie vom \jump{OM:SpaLeb:Home}{›Spannungsspiel des Lebens‹}.'."\n".
+                      ''))),
  
                   /*array( 'text', array( text => array(
                     'XXX'."\n".
@@ -1078,7 +1158,8 @@
                       'Die Vorgehnsweise, etwas unterschiedliche Perspektiven zur Herleitung der neuen Physik zu betrachten, hat den Vorteil, dass wir eine facettenreichere und'."\n".
                     'vertiefte Vorstellung davon erhalten, warum die hier entwickelten Zusammenhänge gut begründet und realistisch sind.'."\n".
                     'Dazu bekommen wir ein umfangreicheres Begriffsgebäude, mit dem wir uns besser ausdrücken und argumentieren können.'."\n".
-                    'Und wir erhalten mehr Bilder für unsere Vorstellung, die uns sogar teilweise eine Beziehung zu unserem Lebensalltag erkennen lassen.'."\n"))),
+                    'Und wir erhalten mehr Bilder für unsere Vorstellung, die uns sogar teilweise eine Beziehung zu unserem Lebensalltag erkennen lassen.'."\n".
+                    ''))),
                   /*array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            
                 'XXX')),
