@@ -465,9 +465,9 @@
                     ''))),
                       
                   // array( 'youtube',
-                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson'))),
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson',
+                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson',
                                                          text => 'Die Animation zeigt eine wesentliche Grundstruktur der Elementarteilchen und des Vakuums.'."\n".
                                                                  'Die roten Punkte stehen hier für die Fundamentalteilchen.'."\n".
                                                                  'Das Nach-Vorne-Schrauben – der Gang oder die Translation der Helixspirale – steht für die Lichtgeschwindigkeit, die Alterung als Zeitbegriff der Relativitätstheorie.'."\n".
@@ -483,7 +483,7 @@
                     'elektromagnetisches Feld, nach einem bestimmten Zeitinterval, wieder in den selben Zustand zurückführen wie zuvor.'."\n",
                       'Die absolute Bewegung der Fundamentalteilchen, aus denen das Photon besteht, trägt also zwei Bewegungskomponenten in sich:'."\n".
                     'Eine Bewegungskomponente in Größe der Lichtgeschwindigkeit, linear und der Alterung des Kosmos entsprechend, und eine weitere Bewegungskomponente,'."\n".
-                    'die sein elektromagnetisches Feld im Raum induziert, zirkular rotierend, seiner Schwingung entsprechend (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
+                    'die sein elektromagnetisches Feld im Raum induziert, zirkular rotierend, seiner Schwingung entsprechend (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson}).'."\n",
                       'Die Alterung ist so gesehen der Zeitbegriff der Relativitätstheorie.'."\n".
                     'Beide Bewegungskomponenten kombiniert ergeben mehr als die Alterung.'."\n".
                     'Zusammen stehen beide Bewegungskomponenten nämlich für die Zeit, die jeder Art von Veränderung zugrunde liegt, von der die Alterung nur ein Teil ist.'."\n".
@@ -698,7 +698,7 @@
                   'Die starke Farbpolarisation und die String-Spannung')),
                   array( 'text', array( text => array(
                     'Diese kegelförmigen Impulse sorgen für die Verkettung der Fundamentalteilchen zu den immer geschlossenen Strings der Elementarteilchen der neuen Physik,'."\n".
-                    'siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson} und auch die Fundamentalteilchen der \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton} sind auf diese Weise verkettet.'."\n".
+                    'siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson} und auch die Fundamentalteilchen der \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton} sind auf diese Weise verkettet.'."\n".
                     'Denn die innere und äußere Grenzfläche eines kegelförmigen Impulses enthält so die Wechselwirkungen der Spieler und Gegenspieler des Regelprozesses, der für die String-Spannung verantwortlich ist.'."\n",
                       'Aufgrund dessen, dass ein hinterherlaufendes Fundamentalteilchen sich auf diese Weise nur in der Kegeloberfläche des vorweglaufenden Fundamentalteilchens'."\n".
                     'verfangen kann, sind nur begrenzt viele Strukturen von geschlossenen Elementarteilchen-Strings möglich.'."\n".
@@ -819,7 +819,7 @@
                     'Die drei Quarks \term{uud}, im Proton, und \term{udd}, im Neutron, sind dabei durch Gluonen so miteinander verbunden, dass sich geschlossene Strings aus'."\n".
                     'Fundamentalteilchen bilden.'."\n".
                     'In diesem Modell überbrücken die Gluonen den Schwingungs- oder Rotationsversatz zwischen den Quarks.'."\n".
-                    'So haben sie die Form von Teilkreisen des Strings eines unpolarisierten Vakuum-Photons (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
+                    'So haben sie die Form von Teilkreisen des Strings eines unpolarisierten Vakuum-Photons (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson}).'."\n",
                       'Quarks und Gluonen erscheinen quasi als Organellen der Hadronen-Strings.'."\n".
                     ''))),
                       
@@ -839,7 +839,7 @@
                   array( 'text', array( text => array(
                     'In einem String aus Fundamentalteilchen ist deren Dichte erhöht gegenüber dem durchschnittlichen Rest des Vakuums.'."\n".
                     'Auch ist diese „Verdichtung“, wie oben beschrieben, aus ihrem Rotationszentrum heraus auf eine Umlaufbaum um dieses verschoben'."\n".
-                    '(Rotationszentrum: siehe grüne Lichtbahn in \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson} und \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton}).'."\n".
+                    '(Rotationszentrum: siehe grüne Lichtbahn in \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson} und \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-Lepton}).'."\n".
                     'In dieser Hinsicht stellen Abschnitte eines Strings eine rotierende starke Farbpolarisation dar.'."\n",
                       'Weil jeder Elementarteilchen-String geschlossen ist, heben sich diese starken Farbpolarisationen in ihrer räumlichen Richtung gegenseitig immer auf.'."\n".
                     'Sie neutralisieren sich zu weiß, wie wir sagen.'."\n".
@@ -922,7 +922,7 @@
                           'kein Gravitationspotenzial gibt, also keine weiträumige Gravitationspolarisation existiert.',
                         'Und auf den Strings des Vakuums sollten die Fundamentalteilchen gleichmäßig verteilt sein, damit es nicht elektroschwach Polarisiert ist.'))),
                   array( 'text', array( text => array(
-                    'Am besten scheinen mir diese Bedingungen erfüllt, wenn das Vakuum aus den oben eingeführten unpolarisierten Vakuum-Photonen besteht (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
+                    'Am besten scheinen mir diese Bedingungen erfüllt, wenn das Vakuum aus den oben eingeführten unpolarisierten Vakuum-Photonen besteht (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson}).'."\n",
                       'Ich möchte hierfür nachfolgend etwas differenzieren, damit wir nicht unnötig kompliziert werden müssen:'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
@@ -949,11 +949,11 @@
                     'Ein Photon ist ein Elementarteilchen, das nach unseren Beobachtungen nur eine schwingende elektromagnetische Polarisation trägt, also keine schwache Polarisation besitzt.'."\n",
                       'Dies bedeutet nach unserer vorhergehenden Hypothese, dass auf seinem rotierenden String die Fundamentalteilchen unterschiedlich dicht verteilt sein müssen,'."\n".
                     'um sein elektromagnetisches Feld zu erzeugen.'."\n".
-                    'Sein String sieht also dem Teilchen in \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson} sehr ähnlich, nur dass es elliptisch ist und'."\n".
+                    'Sein String sieht also dem Teilchen in \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson} sehr ähnlich, nur dass es elliptisch ist und'."\n".
                     'seine Fundamentalteilchen auf einer Seite dichter sind als auf der anderen, wie es \jumpname{OM:FrQFT:Einleitung:Fundierung:Fig-Photon} zeigt.'."\n",
                       'Das Photon induziert so ein elektromagnetisches Feld im umgebenden Vakuum, polarisiert es also vorübergehend.'."\n".
                     'Das Vakuum ist folglich in seinem Grundzustand nicht elektromagnetisch polarisiert.'."\n".
-                    'Es sollte demnach idealisierter Weise aus String-Strukturen bestehen, die eine gleichmäßige Verteilung der Fundamentalteilchen besitzen (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson}).'."\n",
+                    'Es sollte demnach idealisierter Weise aus String-Strukturen bestehen, die eine gleichmäßige Verteilung der Fundamentalteilchen besitzen (siehe \jumpname{OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson}).'."\n",
                       'Im Gegensatz zum Photon sind die String-Strukturen des Vakuums kreisrunde Ringe.'."\n".
                     'Weil sie unpolarisiert sind, sind auf ihren Strings die Fundamentalteilchen dann gleichmäßig verteilt.'."\n".
                     'Wie bei Photonen ist ihre ringförmige Struktur senkrecht zu ihrer Bewegungsrichtung orientiert und rotiert auch senkrecht zu dieser.'."\n".

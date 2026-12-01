@@ -3,11 +3,12 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 01.12.2026, 05:00h
+  // #: Stand: 01.12.2026, 11:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
-  //           20261201:  +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
+  //           20261201:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Der Eintrag 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' (GIF-Animation) heißt jetzt 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' (3D-Animation "Dark-Photon-3D").
+  //                      +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
   //                      +:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Neuer Eintrag 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' (3D-Animation) und 'LiveAni_init' im Eintrag '<init>'.
 
   //           20261104:  +:  "$SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm":  Neue Einbindung der Animation "Zwei-Konstruktionen-von-s-3D" im dritten Modus "?konstruktion=primturm" (Die Lücken der Primzahltürme: Halbieren bis 2^ω lässt 1/3 aus, Dritteln bis 3^ω lässt 1/5 aus, selbst beider Vereinigung lässt 1/6 aus, erst das Produkt 2^ω · 3^ω trifft sie). Druckbild "Zwei-Konstruktionen-von-s-3D-Primturm-print.png" (Schritt 3, "1/6 fehlt").
@@ -1394,7 +1395,7 @@
                   'OM:FrQFT:Einleitung:Ausgangssituation' => array( headline_text => 'Ausgangssituation der modernen Physik'/* , headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Ausgangssituation:GesuchteVereinheitlichung' => array( headline_text => 'Die gesuchte Vereinheitlichung der Physik bleibt bisher aus'/* , headline_text_short => 'X' */),
                   'OM:FrQFT:Einleitung:Fundierung' => array( headline_text => 'Fundierung der neuen Physik', headline_text_short => 'Fundierung der neuen Physik'),
-                    'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Ansatz-Unterscheidung-Zeit-Alterung' => array( headline_text => 'Ansatz: Unterscheidung von Zeit und Alterung', /* headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Fundierung:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Folge-LichtUhr-Mat' => array( headline_text => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie', headline_text_short => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie'),
