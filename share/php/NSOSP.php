@@ -7,6 +7,7 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
   //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
   //           20261201:  >:  "$FrQFT_g_iframe_ary_VakuumElapson":  Nutzt jetzt "Light-Photon-3D.html?polarisation=0" mit dem Druckbild "Light-Photon-3D-unpolarisiert-print.png" statt "Dark-Photon-3D.html".
   //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen', 'OM:FrQFT:Quantenchromodynamik', 'OM:FrQFT:WasIstPhysik', 'OM:FrQFT:ZeitAlterungFrequenz', 'OM:VRT:Vereinheitlichung-RT-LET':  Eintrag '...:Ani-VakuumElapson' (GIF-Animation) heißt jetzt '...:LiveAni-VakuumElapson' (3D-Animation), 'LiveAni_init' im Eintrag '<init>' ergänzt.
@@ -640,7 +641,7 @@
                                                          text => 'Geladenes Lepton mit hypothetischen sechs wellenförmigen Phasen als Näherungsdarstellung. (In Bezug auf die festgelegte Konvention versehentlich ein Antiteilchen in Up-Orientierung.)'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');
   
-  $FrQFT_g_figure_ary_LeptonELadung             = array( fig_file_name => 'Lepton_geladen_v09', fig_alt_description => 'Elektrisch geladenes Lepton', width => '700px', height => '374px', name => 'set local!',
+  $FrQFT_g_figure_ary_LeptonELadung             = array( fig_file_name => 'Lepton_geladen_v09', fig_alt_description => 'Elektrisch geladenes Lepton', width => '660px', height => '353px', name => 'set local!',
                                                          text => '\color{*Bearb}{(Die Grafik enthält einen Rechenfehler und muss korrigiert werden! \lm{ r_{gr} } muss in \lm{ r_{wq} } umbenannt werden.)} Die Grafik zeigt die Struktur eines elektrisch geladenen Leptons mit hypothetischer Phasenzahl \lm{ n_{phase} = \frac{ n_{wel} }{ n_{polwel} } = \frac{ 6 }{ 1 } = 6 }.'."\n".
                                                                  'Die Wirkungsquanten eines Wirkungsquanten-Strings mit wechselnder Wirkungsquanten-Dichte bewegen sich auf einer doppelt geschachtelten, helixförmigen'."\n".
                                                                  'Spiralbahn um ein gemeinsames Rotationszentrum.'."\n".
@@ -650,7 +651,7 @@
                                                                  'Polarisation in ihrer zeitlichen Dynamik die elektroschwache Wechselwirkung erzeugt.'."\n".
                                                                  'Der Normradius \lm{ r_{0} } ist dabei die Bezugseinheit mit \lm{ r_{0} = \frac{ \hbar }{ m_{lep} \cdot c_{0} } }.');
   
-  $FrQFT_g_figure_ary_LeptonENeutral            = array( fig_file_name => 'Lepton_neutral_v09', fig_alt_description => 'Elektrisch neutrales Lepton', width => '700px', height => '292px', name => 'set local!',
+  $FrQFT_g_figure_ary_LeptonENeutral            = array( fig_file_name => 'Lepton_neutral_v09', fig_alt_description => 'Elektrisch neutrales Lepton', width => '660px', height => '275px', name => 'set local!',
                                                          text => 'Die Grafik zeigt die Struktur eines elektrisch geladenen Leptons mit hypothetischer Phasenzahl \lm{ n_{phase} = \frac{ n_{wel} }{ n_{polwel} } = \frac{ 12 }{ 2 } = 6 }.'."\n".
                                                                  'Die Wirkungsquanten eines Wirkungsquanten-Strings mit wechselnder Wirkungsquanten-Dichte bewegen sich auf einer doppelt geschachtelten, helixförmigen'."\n".
                                                                  'Spiralbahn um ein gemeinsames Rotationszentrum.'."\n".
