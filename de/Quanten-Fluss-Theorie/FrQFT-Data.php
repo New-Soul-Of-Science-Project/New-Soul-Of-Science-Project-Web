@@ -79,10 +79,11 @@
       text_undertitel_h2 => 'Ein prinzipielles Abzählproblem als neuer Zugang zur Vereinheitlichung der Physik',
       text_titel_discr_h3 => 'Eine neue körnige Struktur von dynamischen Energieeinheiten und Masseneinheiten ist Grundlage der Quantenmechanik und Quantengravitation',
       jump_ary => array(
-        'OM:FrQFT:HeisenbergUnschaerfe:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+        'OM:FrQFT:HeisenbergUnschaerfe:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
 
           'OM:FrQFT:HeisenbergUnschaerfe:Fig-Elapson' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
           'OM:FrQFT:HeisenbergUnschaerfe:Fig-Photon' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
+          'OM:FrQFT:HeisenbergUnschaerfe:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx), headline_text_short => '3D-Animation '.($FrQFT_g_LiveAni_idx)),
           'OM:FrQFT:HeisenbergUnschaerfe:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
 
         'OM:FrQFT:HeisenbergUnschaerfe:Energie-und-Zeit' => array( headline_text => 'Energie und Zeit', headline_text_short => 'Energie und Zeit'),

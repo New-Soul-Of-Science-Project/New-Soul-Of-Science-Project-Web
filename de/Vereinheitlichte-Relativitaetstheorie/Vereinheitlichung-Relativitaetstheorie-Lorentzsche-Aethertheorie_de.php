@@ -355,9 +355,9 @@
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_Elapson, array( name => 'OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson'))),
                   // array( 'youtube',
-                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson'))),
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson'))),
+                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson'))),
                   /*%!array( 'headline', array( jump_name => 'OM:VRT:Vereinheitlichung-RT-LET:LoesPDZ', text =>
                                            
                 'Lösung des ›Problems der Zeit‹ in der Quanten-Fluss-Theorie')),*/
@@ -409,7 +409,7 @@
                     'Sie stehen für die räumlich absolute Zeit der Quantenphysik, für die innere Schwingung der Photonen und für die räumlich variable Zeit der Relativitätstheorie.'."\n",
                       'Es wird eine neue Struktur des Vakuums und der Elementarteilchen vorgeschlagen, die aus von mir'."\n".
                     '\\jump{*Wirkungsquanten-Herlei}{Wirkungsquanten} genannten Fundamentalteilchen besteht.'."\n".
-                    'Diese bewegen sich mit konstanter, \\jump{*LG-erhoete-LoesAnsatz}{erhöhter Lichtgeschwindigkeit}\\footnote{\\const{FrQFT_g_footnote_text_LGUeberLG}} auf sehr klein gewundenen Helixspiralbahnen durch den Raum (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson})'."\n".
+                    'Diese bewegen sich mit konstanter, \\jump{*LG-erhoete-LoesAnsatz}{erhöhter Lichtgeschwindigkeit}\\footnote{\\const{FrQFT_g_footnote_text_LGUeberLG}} auf sehr klein gewundenen Helixspiralbahnen durch den Raum (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson})'."\n".
                     'und bilden String ähnliche Strukturen aus, sogenannte \\jump{*Wirkungsquanten-Strings-Herlei}{Wirkungsquanten-Strings}.'."\n".
                     'Auch wenn sich die Wirkungsquanten auf ihren Helixspiralbahnen mit Überlichtgeschwindigkeit bewegen, so können sie Informationen nur mit der Translation der Spiralbahn'."\n".
                     'transportieren und diese ist effektiv die variable Lichtgeschwindigkeit im dreidimensionalen Raum, wie sie aus der Allgemeinen Relativitätstheorie bekannt ist.'."\n".
@@ -544,7 +544,7 @@
                     'Denn er kann nur die Zweiweg-Lichtgeschwindigkeit messen.\\footnote{\\const{FrQFT_g_footnote_text_LGEinZweiWeg}}'."\n".
                     '\\hidden{Es sei denn es gibt ein übergeordnetes \\jump{OM:VRT:Vereinheitlichung-RT-LET:Kosmologisches-Prinzip-und-flacher-Kosmos}{absolutes Bezugssystem}, dass dem Medium entspricht und welches er außerhalb seiner direkten Umgebung messen kann, wie später noch erläutert wird.}'."\n",
                       'Die relativistischen Eigenschaften des hier eingeführten Mediums kommen daher, dass sich die strukturbildenden Wirkungsquanten entlang des Rotationszentrums der Helix'."\n".
-                    'mit der bekannten Lichtgeschwindigkeit im dreidimensionalen Raum bewegen (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Relativistisches-Licht-Materie-Medium:Ani-Lepton}, jeweils die grüne Lichtbahn).'."\n".
+                    'mit der bekannten Lichtgeschwindigkeit im dreidimensionalen Raum bewegen (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Relativistisches-Licht-Materie-Medium:Ani-Lepton}, jeweils die grüne Lichtbahn).'."\n".
                     'Dabei sieht man von der Rotation auf ihrer Helixspiralbahn ab und betrachtet nur ihre Translation.'."\n".
                     'Und auch nur(!) mit Lichtgeschwindigkeit, eben der Translationsgeschwindigkeit entlang ihres Helix, können die Wirkungsquanten Informationen übertragen.\\footnote{\\const{FrQFT_g_footnote_text_LGUeberLG}}'."\n".
                     'In \\jump{*Elementarteilchen-Materie-Herlei}{Materie-Elementarteilchen} sind die Wirkungsquanten so zu speziellen Wirkungsquanten-Strings verbunden,'."\n".

@@ -79,8 +79,8 @@
                     '• Wie Farbladung durch einen String-Versatz aus dem Rotationszentrum der Wirkungsquanten heraus funktioniert sollte das rotationspolarisierte Photon verdeutlichen, denn es trägt nach außen hin keine Farbladung. Die sich durch die variablen Abstände der einzelnen Wirkungsquanten vom Rotationszentrum ergebenden Farbladung müssen in sich ausgeglichen sein.',
                     ))),
                       
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Ani-VakuumElapson',
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:LiveAni-VakuumElapson',
                                                          text => '\const{FrQFT_g_text_VakuumElapson}'))),
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_WqUngebroch, array( name => 'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-Wirkungsquant-ungebrochen'))),

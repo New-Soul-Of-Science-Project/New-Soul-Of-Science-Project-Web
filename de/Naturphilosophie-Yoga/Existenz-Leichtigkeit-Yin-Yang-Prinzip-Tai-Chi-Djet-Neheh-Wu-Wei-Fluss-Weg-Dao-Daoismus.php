@@ -151,8 +151,8 @@
                   array( 'fade-in-area', array( Display => 'hideContent',
                     Title => 'Animiert …', TitleVis => 'Animiert:', ParagraphList => array(
                                                                                              
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:NPYo:ExistenzLeichtigkeit:Vortext:Ani-VakuumElapson',
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:NPYo:ExistenzLeichtigkeit:Vortext:LiveAni-VakuumElapson',
                                                          text => '\\const{FrQFT_g_text_VakuumElapson}'))),
                       
                     ))),
@@ -177,7 +177,7 @@
                       
                   array( 'notice', array( Display => 'hideContent', text => array(
                     '\\bold{Circumpunct-Symbol}',
-                    '• Das Circumpunct-Symbol, das altägyptische Zeichen für „Sonne“ oder „Ra“ 𓇳, sehr ähnlich dem heutigen astronomischen und astrologischen Symbol der Sonne ☉, (siehe \\jump[https://de.wikipedia.org/wiki/Sonnensymbol]{}{Wikipedia: Sonnensymbol, Kreis-Symmetrie, Kreis mit einem Punkt in der Mitte}) kann mit den Wirkungsquanten-Kegeln der Quanten-Fluss-Theorie und hierin letztlich auch mit der dynamischen Geometrie der Photonen des Lichts und der dunklen Photonen des Vakuums in Verbindung gebracht werden (siehe in \\jumpname{OM:NPYo:ExistenzLeichtigkeit:Vortext:Ani-VakuumElapson} die einzelnen Hütchen und die gesamte Struktur).',
+                    '• Das Circumpunct-Symbol, das altägyptische Zeichen für „Sonne“ oder „Ra“ 𓇳, sehr ähnlich dem heutigen astronomischen und astrologischen Symbol der Sonne ☉, (siehe \\jump[https://de.wikipedia.org/wiki/Sonnensymbol]{}{Wikipedia: Sonnensymbol, Kreis-Symmetrie, Kreis mit einem Punkt in der Mitte}) kann mit den Wirkungsquanten-Kegeln der Quanten-Fluss-Theorie und hierin letztlich auch mit der dynamischen Geometrie der Photonen des Lichts und der dunklen Photonen des Vakuums in Verbindung gebracht werden (siehe in \\jumpname{OM:NPYo:ExistenzLeichtigkeit:Vortext:LiveAni-VakuumElapson} die einzelnen Hütchen und die gesamte Struktur).',
                     '– Das Zeichen symbolisiert so Existenz und (elementares) Bewusstsein; im Achtsamkeitsprozess auch höheres Bewusstsein.',
                     '– Das altägyptische Zeichen 𓇳, das zwei Kreise ineinander zeigt, könnte sogar so gedeutet werden, dass es auf die fraktale Struktur der Quanten-Fluss-Theorie hinweist.',
                     '– Auch könnten wir es als Hinweis auf die generelle Existenz durch Ausdehnung, wie nachfolgend beschrieben, verstehen, als flächige Richtungspolarisation oder Farbpolarisation.',

@@ -94,9 +94,9 @@
                     'wellenförmige Erscheinungen im dem Vakuum eingeprägten Gravitationspotenzial; Energiedichtegradient als Gradient der De-Broglie-Frequenz\\footnote{\\const{FrQFT_g_footnote_text_DeBroglieFrequenzWellen}} oder De-Broglie-Wellenlänge).'."\n"))),
 
                   // array( 'youtube',
-                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson'))),
+                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson'))),
                   // array( 'figure',
-                  //   array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson',
+                  //   array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson',
                   //                                        text => '\\const{FrQFT_g_text_VakuumElapson}'))),
 
                   array( 'iframe',
@@ -108,7 +108,7 @@
                     'Die gravitativ anziehende Masse besteht aus Elementarteilchen.'."\n".
                     'Die Feinstruktur dieser Elementarteilchen besteht aus Wirkungsquanten (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton}).'."\n".
                     'Auch deren Wirkungsquanten strahlen Impulskegel in den Raum ab (siehe \\jumpname{OM:FrQFT:Quantengravitation:Fig-GraviLeptonWirkung}),'."\n".
-                    'wie sie in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson} dargestellt sind.'."\n",
+                    'wie sie in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson} dargestellt sind.'."\n",
                       'Die Impulskegel treffen auf Licht oder dem Licht ähnliche Strukturen in ihrer Umgebung und stören deren Bahn wellenförmig (siehe \\jumpname{OM:FrQFT:Quantengravitation:Fig-GraviLeptonLichtbahn}),'."\n".
                     'was deren Verlangsamung zur Folge hat.'."\n"))),
                   array( 'text', array( text => array(
@@ -129,7 +129,7 @@
                       'Die zuvor eingeführte \\jump{OM:FrQFT:NeuePhysik:Heisenbergsche-Unschaerferelation}{›Abzählinterpretation der Heisenbergschen Unschärferelation‹}'."\n".
                       'bedeutet in meinen Augen,'."\n".
                       'dass die Elementarteilchen Wirkungsimpulse \\bold{\\term{h}} (Plancksches Wirkungsquantum) als Impulskegel abstrahlen'."\n".
-                      '(siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson}), die wir bei ihrer Energie- oder Impulsmessung beobachten und pro Zeit- oder Längeninterval zählen.'."\n",
+                      '(siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson}), die wir bei ihrer Energie- oder Impulsmessung beobachten und pro Zeit- oder Längeninterval zählen.'."\n",
                         'Genau diese Impulse sind jedoch auch, wie bereits erwähnt und nachfolgend detailliert beschrieben,'."\n".
                       'die Ursache der gravitativen Lichtverlangsamung (gravitative Zeitdilatation\\footnote{\\const{FrQFT_g_footnote_text_ZeitdilatationGrav}}) und Lichtbeugung,'."\n".
                       'die schließlich, aufgrund der neuen Elementarteilchen-String-Struktur, zur Gravitation führen (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Fig-Gravitation-Masse}).'."\n"))),
@@ -139,9 +139,9 @@
                     'haben sie aber bisher nicht als solche erkannt.'."\n".
                     'Hieran wird wunderbar sichtbar, wie entscheidend Interpretationen und ihre Perspektivwechsel dafür sein können zu beurteilen, was wir schon längst in Händen halten.'."\n",
                       'Durch die ›Abzählinterpretation der Heisenbergschen Unschärferelation‹ wird das Plancksche Wirkungsquantum zum neuen Fundamentalteilchen,'."\n".
-                    'zum \\jump{*Wirkungsquanten-Herlei}{Wirkungsquant} \\term{wq} (siehe rote Kugeln in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton} und \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson}).'."\n".
+                    'zum \\jump{*Wirkungsquanten-Herlei}{Wirkungsquant} \\term{wq} (siehe rote Kugeln in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton} und \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson}).'."\n".
                     'Diese Wirkungsquanten fügen sich zu den \\jump{OM:FrQFT:Elementarteilchen}{Elementarteilchen-Strings} der Quanten-Fluss-Theorie zusammen.'."\n",
-                      'Die von den Wirkungsquanten abgestrahlten Impulskegel in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson},'."\n".
+                      'Die von den Wirkungsquanten abgestrahlten Impulskegel in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson},'."\n".
                     'die entsprechend auch die Wirkungsquanten in \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton} verbinden (nicht eingezeichnet),'."\n".
                     'lösen in benachbarten Elementarteilchen-Strukturen die gravitative Anziehung aus, wie auf dieser Seite gezeigt wird.'."\n"))),
                   array( 'headline', array( jump_name => 'OM:FrQFT:Quantengravitation:Vortext:Graviradiation', text =>
@@ -166,7 +166,7 @@
                     'wie ihre Abzählinterpretation deutlich macht.'."\n"))),
                   array( 'text', array( text => array(
                   '\\condb{Vakuum- und Elementarteilchen-Struktur} \\\\'."\n".
-                    'Sie ist dafür verantwortlich, dass sich die Bahnen der Wirkungsquanten zu Helixspiralen aufwickeln und zu Elementarteilchen-Strings verbinden  (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson} und \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton}).'."\n".
+                    'Sie ist dafür verantwortlich, dass sich die Bahnen der Wirkungsquanten zu Helixspiralen aufwickeln und zu Elementarteilchen-Strings verbinden  (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson} und \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton}).'."\n".
                     'So zeigt sich dann auch die Struktur des \\jump{OM:FrQFT:Vakuum}{Vakuums} idealisierter Weise als aus \\jump{OM:FrQFT:NeuePhysik:Strings-aus-Wirkungsquanten:WQS-VE}{unpolarisierten Photonen} bestehend.'."\n",
                       'Auch führt sie über seine innere Wechselwirkung dazu, dass das Vakuum – der Raum und die Zeit – seine stabile Dimensionierung erhält.'."\n".
                     'Dies wird näher auf der Seite \\italic{\\jumpname{OM:FrQFT:Gravitation}} ergründet.'."\n"))),
@@ -278,7 +278,7 @@
                   '')),
                   array( 'notice', array( Display => 'hideContent', text => array(
                     '• Die gute Beschreibung, die an anderer Stelle entfernt wurde, hier einbauen:',
-                    '– Ungewöhnlicherweise nimmt die Impulsintensität \\term{__{r}ii} der störenden Wirkung der Wirkungsquanten-Impulskegel bei größerem Abstand umgekehrtproportional zum Abstand \\term{r} vom String ab. Dieses Phänomen entsteht, weil die Impulskegel der Wirkungsquanten ringförmig abgestrahlt werden und sich im Verlauf der Zeit zu einem Impulskegel formen (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson}).',
+                    '– Ungewöhnlicherweise nimmt die Impulsintensität \\term{__{r}ii} der störenden Wirkung der Wirkungsquanten-Impulskegel bei größerem Abstand umgekehrtproportional zum Abstand \\term{r} vom String ab. Dieses Phänomen entsteht, weil die Impulskegel der Wirkungsquanten ringförmig abgestrahlt werden und sich im Verlauf der Zeit zu einem Impulskegel formen (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson}).',
                     ))),
                       
                   array( 'text', array( text => array(
@@ -373,7 +373,7 @@
                       
                   array( 'text', array( Shape => 'italic', text => array(
                       'Der durch die Störung welligere, stärker ondulierte Pfad des Lichts, des hier erörterten Bassisteilchenmodells Gieses, stellt sich in der Quanten-Fluss-Theorie'."\n".
-                      'bei mehr Detail als engere Wicklung der \\jump{OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson}{Helixspiralbahn der Wirkungsquanten} des Photons dar (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson}).'."\n"))),
+                      'bei mehr Detail als engere Wicklung der \\jump{OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson}{Helixspiralbahn der Wirkungsquanten} des Photons dar (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson}).'."\n"))),
                       
                   array( 'headline', array( jump_name => 'OM:FrQFT:Quantengravitation:Lichtverlangsamung:XXX', text =>
                                            
@@ -1667,7 +1667,7 @@
                       
                   array( 'text', array( text => array(
                     'Die Beugung des Lichts oder der Bahn der Lichtteilchen, also der \\jump{*Photonen-Herlei}{Photonen}, kommt auf eine recht einfache Weise zustande:'."\n",
-                      'In der Quanten-Fluss-Theorie haben Photonen eine Ausdehnung quer zu ihrer Bewegungsrichtung, eine innere Struktur (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson} und Seite \\italic{\\jumpname{OM:FrQFT:NeuePhysik}}, Abschnitt \\jumpname{*Elektromagnetische-Polar-Herlei}, \\jumpname{OM:FrQFT:NeuePhysik:Fig-Photon}).'."\n".
+                      'In der Quanten-Fluss-Theorie haben Photonen eine Ausdehnung quer zu ihrer Bewegungsrichtung, eine innere Struktur (siehe \\jumpname{OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson} und Seite \\italic{\\jumpname{OM:FrQFT:NeuePhysik}}, Abschnitt \\jumpname{*Elektromagnetische-Polar-Herlei}, \\jumpname{OM:FrQFT:NeuePhysik:Fig-Photon}).'."\n".
                     'Fliegt ein Photon an einer Masse vorbei, dann führt seine Ausdehnung radial zur Masse dazu, dass seine eine Seite der Masse näher ist als seine andere Seite (siehe \\jumpname{OM:FrQFT:Quantengravitation:Lichtbeugung:Fig-GravitationPhotonBeugung}).'."\n",
                       'Durch diesen Effekt ist die der Masse zugewandte Seite einer größeren \\jump{OM:FrQFT:Quantengravitation:Lichtverlangsamung}{Lichtverlangsamung} ausgesetzt, wie im vorhergehenden Abschnitt beschrieben, als seine abgewandte Seite.'."\n".
                     'So wird ein Photon, und jede andere dem Photon ähnliche Struktur – jede lichtähnliche Struktur –, auf eine gebeugte Bahn gezwungen.'."\n",

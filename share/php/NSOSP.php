@@ -3,11 +3,15 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 01.12.2026, 11:00h
+  // #: Stand: 02.12.2026, 18:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
-  //           20261201:  +:  "$FrQFT_g_iframe_ary_VakuumElapsonFT":  Neue Einbindung der Animation "Light-Photon-3D" im Startzustand "?polarisation=0" (dunkles Photon) für 'OM:FrQFT:Einleitung', mit der bisher in "Einleitung_de.php" stehenden Bildunterschrift und eigenem Druckbild "Light-Photon-3D-unpolarisiert-print.png".
+  //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
+  //           20261201:  >:  "$FrQFT_g_iframe_ary_VakuumElapson":  Nutzt jetzt "Light-Photon-3D.html?polarisation=0" mit dem Druckbild "Light-Photon-3D-unpolarisiert-print.png" statt "Dark-Photon-3D.html".
+  //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen', 'OM:FrQFT:Quantenchromodynamik', 'OM:FrQFT:WasIstPhysik', 'OM:FrQFT:ZeitAlterungFrequenz', 'OM:VRT:Vereinheitlichung-RT-LET':  Eintrag '...:Ani-VakuumElapson' (GIF-Animation) heißt jetzt '...:LiveAni-VakuumElapson' (3D-Animation), 'LiveAni_init' im Eintrag '<init>' ergänzt.
+  //                      *:  "$Glo_g_Site_ary", 'OM:FrQFT:Quantengravitation':  Verwaisten Eintrag '...:Vortext:Ani-VakuumElapson' entfernt, die Verweise zeigen jetzt auf '...:Vortext:LiveAni-VakuumElapson'.
+  //                     +:  "$FrQFT_g_iframe_ary_VakuumElapsonFT":  Neue Einbindung der Animation "Light-Photon-3D" im Startzustand "?polarisation=0" (dunkles Photon) für 'OM:FrQFT:Einleitung', mit der bisher in "Einleitung_de.php" stehenden Bildunterschrift und eigenem Druckbild "Light-Photon-3D-unpolarisiert-print.png".
   //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Der Eintrag 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' (GIF-Animation) heißt jetzt 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' (3D-Animation "Dark-Photon-3D").
   //                      +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
   //                      +:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Neuer Eintrag 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' (3D-Animation) und 'LiveAni_init' im Eintrag '<init>'.
@@ -739,11 +743,11 @@
                                                                   'Ein unbebrochenes Wirkungsquant bewegt sich auf einer symmetrisch geradlinigen Bahn.'."\n".
                                                                   'Es ist nicht abgelenkt durch Wechselwirkungen.');
 
-  $FrQFT_g_iframe_ary_VakuumElapson             = array( source => $Glo_PathRel_back.'../share/animations/Dark-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
+  $FrQFT_g_iframe_ary_VakuumElapson             = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html?polarisation=0', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt, wie alle Wirkungsquanten eines Strings miteinander in Wechselwirkung stehen.'."\n".
                                                                   'Die Wechselwirkung zwischen allen Wirkungsquanten ist nur bei einer helixförmigen Spiralgeometrie ihrer Bahn möglich, wenn der String geschlossen ist.'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}'."\n",
-                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Dark-Photon-3D-print.png',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-unpolarisiert-print.png',
                                                          print_image_alt => 'Vakuum-Elapson, interaktive 3D-Animation');
 
   $FrQFT_g_iframe_ary_VakuumElapsonFT           = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html?polarisation=0', width => '660px', height => '450px', name => 'set local',
@@ -1363,10 +1367,10 @@
            text_undertitel_h2 => 'Schwärme von Wirkungsquanten fügen sich zu Wirkungsquanten-Strings zusammen',
            text_titel_discr_h3 => 'Eingebettet in einem Vakuum aus Wirkungsquanten sind die Wirkungsquanten-Strings der Elementarteilchen von einer Wolke aus virtuellen Teilchen umgeben. Die geometrische Struktur ihres Strings verleiht ihnen ihre Eigenschaften.',
            jump_ary => array(
-                  'OM:FrQFT:Elementarteilchen:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Elementarteilchen:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
-                    'OM:FrQFT:Elementarteilchen:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Elementarteilchen:Vortext:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                              
                   'OM:FrQFT:Elementarteilchen:Elementarteilchen-mit-Ruhemasse' => array( headline_text => 'Elementarteilchen mit Ruhemasse', headline_text_short => 'Elementarteilchen mit Ruhemasse'),
@@ -1405,13 +1409,13 @@
                   'OM:FrQFT:Einleitung:Ausgangssituation' => array( headline_text => 'Ausgangssituation der modernen Physik'/* , headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Ausgangssituation:GesuchteVereinheitlichung' => array( headline_text => 'Die gesuchte Vereinheitlichung der Physik bleibt bisher aus'/* , headline_text_short => 'X' */),
                   'OM:FrQFT:Einleitung:Fundierung' => array( headline_text => 'Fundierung der neuen Physik', headline_text_short => 'Fundierung der neuen Physik'),
-                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Ansatz-Unterscheidung-Zeit-Alterung' => array( headline_text => 'Ansatz: Unterscheidung von Zeit und Alterung', /* headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Fundierung:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Folge-LichtUhr-Mat' => array( headline_text => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie', headline_text_short => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie'),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-GravitationspotMulti' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-Photon' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
-                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Vakuum' => array( headline_text => 'Hypothese: Das Vakuum und wie es die Wechselwirkungen vermittelt'/*, headline_text_short => 'X'*/),
                   'OM:FrQFT:Einleitung:PhysikNeuVerstehen' => array( headline_text => 'Physik neu verstehen'/*, headline_text_short => 'X'*/),
                 ),
@@ -1599,10 +1603,10 @@
            text_undertitel_h2 => 'Ein Symmetriebruch der Farbpolarisation des Leptonen-Wirkungsquanten-Strings bringt Quarks und Gluonen hervor',
            text_titel_discr_h3 => '',
            jump_ary => array(
-                  'OM:FrQFT:Quantenchromodynamik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Quantenchromodynamik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                   'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung' => array( headline_text => 'Farbpolarisation und Farbladung', headline_text_short => 'Farbpolarisation und Farbladung'),
-                    'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-Wirkungsquant-ungebrochen' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-Elapson-Farbpolarisation' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-UnpolPhotFarbpol6pol' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
@@ -1635,7 +1639,6 @@
                     // #!: Wiederholt in "Mechanismus der Gravitation"! Dort mit fester Nummer !!!!
                     'OM:FrQFT:Quantengravitation:Vortext:Fig-Gravitation-Masse' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
-                    'OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:Graviradiation' => array( headline_text => 'Graviradiation – eine neue Wechselwirkung', headline_text_short => 'Graviradiation'),
                              
@@ -1767,7 +1770,7 @@
            text_undertitel_h2 => 'Was wir tun, wenn wir Naturwissenschaft betreiben',
            text_titel_discr_h3 => 'Wissenschaftsphilosophische, erkenntnistheoretische und naturphilosophische Überlegungen und Hypothesen zur Grundstruktur der realen Dinge führen zu ›Neuer Physik‹',
            jump_ary => array(
-                  'OM:FrQFT:WasIstPhysik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:WasIstPhysik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                     'OM:FrQFT:WasIstPhysik:Vortext:WarumDynamStrukt' => array( headline_text => 'Warum müssen es dynamische Strukturen sein?', headline_text_short => 'Warum müssen es dynamische Strukturen sein?'),
@@ -1780,7 +1783,7 @@
                     'OM:FrQFT:WasIstPhysik:Vortext:Symmetriebrueche-Pole-und-Wechselwirkungen' => array( headline_text => 'Symmetriebrüche, Pole und Wechselwirkungen', headline_text_short => 'Symmetriebrüche, Pole und Wechselwirkungen'),
                     'OM:FrQFT:WasIstPhysik:Vortext:Fraktales-Existenzprinzip' => array( headline_text => 'Das Existenzprinzip ist ein fraktales Prinzip', headline_text_short => 'Fraktales Existenzprinzip'),
                     'OM:FrQFT:WasIstPhysik:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
-                    'OM:FrQFT:WasIstPhysik:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:WasIstPhysik:Vortext:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                 ),
          ),
   'OM:FrQFT:WieMessenWirInDerPhysik' =>
@@ -1810,7 +1813,7 @@
            text_undertitel_h2 => 'Das strukturelle und prozessuale Verständnis von Raum und Zeit im Pound-Rebka-Snider-Experiment – die formale Lösung des ›Problems der Zeit‹',
            text_titel_discr_h3 => '',
            jump_ary => array(
-                  'OM:FrQFT:ZeitAlterungFrequenz:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:ZeitAlterungFrequenz:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
 
                              
                     'OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
@@ -1829,7 +1832,7 @@
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-KosWQGeschw' => array( headline_text => 'ZAF.Zt.4'),
                              
                   'OM:FrQFT:ZeitAlterungFrequenz:Alterung' => array( headline_text => 'Alterung und strukturierter Raum', headline_text_short => 'Alterung und strukturierter Raum'),
-                    'OM:FrQFT:ZeitAlterungFrequenz:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:ZeitAlterungFrequenz:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:ZeitAlterungFrequenz:Fig-Gekruemmter-Licht-Bewegungsraum' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-AltProZeit' => array( headline_text => 'ZAF.Alt.2'),
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-AlphaAusAltUndZeit' => array( headline_text => 'ZAF.Alt.3'),
@@ -2974,14 +2977,14 @@
            text_undertitel_h2 => 'Vereinheitlichung der Speziellen und Allgemeinen Relativitätstheorie mit der Lorentzschen Äthertheorie. Ein Schritt zu Vereinheitlichung der Physik im Rahmen der Quanten-Fluss-Theorie',
            //text_titel_discr_h3 => 'X',
            jump_ary => array(
-                  'OM:VRT:Vereinheitlichung-RT-LET:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:VRT:Vereinheitlichung-RT-LET:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Philosophie-der-Lichtuhr' => array( headline_text => 'Philosophie der Lichtuhr', headline_text_short => 'Philosophie der Lichtuhr'),
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Loesung-des-Problems-der-Zeit' => array( headline_text => 'Lösung des ›Problems der Zeit‹', headline_text_short => 'Lösung des ›Problems der Zeit‹'),
                     'OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
-                    'OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:VRT:Vereinheitlichung-RT-LET:Loesung-des-Problems-der-Zeit:GedankExpErwLichtuhr' => array( headline_text => 'Gedankenexperiment der erweiterten Lichtuhr \\\\ \color{*TitleAdd}{– in der Quanten-Fluss-Theorie}', headline_text_short => 'Gedankenexperiment der erweiterten Lichtuhr‹'),
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Relativistisches-Licht-Materie-Medium' => array( headline_text => 'Relativistisches Licht-Materie-Medium', headline_text_short => 'Relativistisches Licht-Materie-Medium'),

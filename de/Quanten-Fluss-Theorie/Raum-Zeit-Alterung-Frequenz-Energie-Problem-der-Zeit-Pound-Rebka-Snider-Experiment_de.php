@@ -355,9 +355,9 @@
                     '\\const{FrQFT_g_text_HinwKosBeob}'."\n"))),
                       
                   // array( 'youtube',
-                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:ZeitAlterungFrequenz:Ani-VakuumElapson'))),
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:ZeitAlterungFrequenz:Ani-VakuumElapson'))),
+                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:ZeitAlterungFrequenz:LiveAni-VakuumElapson'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapson, array( name => 'OM:FrQFT:ZeitAlterungFrequenz:LiveAni-VakuumElapson'))),
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_LichtBewRaum, array( name => 'OM:FrQFT:ZeitAlterungFrequenz:Fig-Gekruemmter-Licht-Bewegungsraum'))),
                       
@@ -365,7 +365,7 @@
                     'Anders als die räumlich absolute \\jump{OM:FrQFT:ZeitAlterungFrequenz:Zeit}{Zeit} der relativistischen Quantenfeldtheorie entsteht die Alterung – die Zeit der Allgemeinen Relativitätstheorie – aus der Bewegung des Lichts; der \\jump{*Photonen-Herlei}{Photonen (\\term{ph})}, der \\jump{*Elapsonen-Herlei}{Vakuum-Elapsonen (\\term{ep})} und vergleichbarer'."\n".
                     '\\jump{OM:FrQFT:NeuePhysik:Strings-aus-Wirkungsquanten}{Wirkungsquanten-String-Strukturen} der \\jump{OM:FrQFT:NeuePhysik:Elementarteilchen-der-Materie}{Elementarteilchen der Materie}.'."\n".
                     'Allgemeiner ist zu sagen, der Weg \\term{w__{ph}}, den das Licht im Verhältnis zur Lichtstruktur des strukturierten Raums zurück legt, ist proportional zur seit Beginn dieses Wegs fortgeschrittenen Alterung \\term{a}.'."\n".
-                    'In \\jumpname{OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson} und \\jumpname{OM:FrQFT:ZeitAlterungFrequenz:Ani-VakuumElapson} entspricht dieser Weg dem Vorwärtsschrauben der Helixspiralbahn – ihrer Translation:'."\n"))),
+                    'In \\jumpname{OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson} und \\jumpname{OM:FrQFT:ZeitAlterungFrequenz:LiveAni-VakuumElapson} entspricht dieser Weg dem Vorwärtsschrauben der Helixspiralbahn – ihrer Translation:'."\n"))),
                   array( 'equations',
                     array( equ_text_std => 'ZAF.Alt', equ_autonum_reset => true, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => '{  {_{x}a}  \sim  \frac{ {_{x}w_{ph}} }{ {_{x,p}k} }  }'),
