@@ -333,7 +333,7 @@
                     'bestehend, aufgelistet. Die hochgestellten Zahlen geben die \\jump{OM:FrQFT:ElektroschwacheWW:Elektromagnetische-WW}{elektrische Ladung}'."\n".
                     'an:\\footnote{Vgl. \\cite{wiki:Baryon2013}, Baryon-Multipletts, Das Baryon-Oktett.}'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => true, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  | \mathrm{\uparrow}\overset{\rightarrow}{p}^{+1} \rangle  =  | \mathrm{\uparrow}\overset{\rightarrow}{u}^{+\frac{2}{3}} \rangle  }',
                                                                '{  + | \mathrm{\uparrow}\overset{\rightarrow}{u}^{+\frac{2}{3}} \rangle + | \mathrm{\downarrow}\overset{\leftarrow}{d}^{-\frac{1}{3}} \rangle  }')),
                       array( display => 'on',  latex => array( '{  | \mathrm{\downarrow}\overset{\leftarrow}{n}^{0} \rangle  =  | \mathrm{\uparrow}\overset{\rightarrow}{u}^{+\frac{2}{3}} \rangle  }',
@@ -349,7 +349,7 @@
                     'Zwischenprodukt eines elektrisch negativ geladenen \\term{W^^{−}}-Bosons sowie der möglichen Erzeugung eines linear polarisierten Photons \\term{γ},'."\n".
                     'wie folgt dar:\\footnote{Vgl. \\cite{wiki:WeakInteraction2013}, Interaction types, Charged current interaction.}'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow\downarrow}\overset{\overset{\leftarrow}{\leftarrow}}{W}^{-1}  \rightarrow  }',
                                                                '{  \mathrm{\downarrow}\overset{\leftarrow}{e}^{-1} + \mathrm{\downarrow}\overset{\leftarrow}{\overline{\nu}}_{e}^{0}  }'),
                                                label_name => 'OM:FrQFT:ElektroschwacheWW:Equ-W-minus-Boson-Zerfall'),
@@ -368,7 +368,7 @@
                     'Die Umwandlung eines Neutrons \\term{n} in ein Proton \\term{p^^{+}} wird im Quark-Modell auch als die'."\n".
                     'Umwandlung eines Down-Quarks \\term{d} in ein Up-Quark \\term{u} verstanden:\\footnote{Vgl. \\cite{wiki:WeakInteraction2013}, Interaction types, Charged current interaction.}'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow}\overset{\leftarrow}{d}^{-\frac{1}{3}}  \rightarrow  \mathrm{\uparrow}\overset{\rightarrow}{u}^{+\frac{2}{3}}  }',
                                                                '{  + \mathrm{\downarrow\downarrow}\overset{\overset{\leftarrow}{\leftarrow}}{W}^{-1} + \mathrm{\uparrow\downarrow}\gamma  }')),
                       array( display => 'on',  latex => array( '{  \Leftrightarrow  \mathrm{\downarrow}\overset{\leftarrow}{d}^{-\frac{1}{3}}  \rightarrow  \mathrm{\uparrow}\overset{\rightarrow}{u}^{+\frac{2}{3}}  }',
@@ -380,7 +380,7 @@
                         'Alle Fermionen, wie Leptonen, Quarks und Hadronen, besitzen vom Betrag her den gleichen inneren Spin \\term{s__{fer,innen}}.'."\n".
                         'Sein Betrag ist nach der folgenden Formel von der bisher nicht bekannten \\jump[][000AC4]{OM:FrQFT:Lepton}{Leptonen-Phasenzahl} abhängig \\color{*Bearb}{(Diese Formel gibt aus schon auf der Leptonen-Seite. Deren Nummer hier benutzen und mit einem Link versehen.)}:'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  s_{fer,innen}  =  s_{lep,innen}  =  \left( 1 - \frac{ 1 }{ 2 \cdot n_{phase} } \right) \cdot \hbar  }')),
                     ))),
                   array( 'conclusion',
@@ -394,7 +394,7 @@
                     'Denkbar wäre ein \\jump{OM:FrQFT:ElektroschwacheWW:Symbolismus}{gedrehtes}'."\n".
                     'Elektron und dazu ein gedrehtes Anti-Neutrino, ein Neutrino oder gedrehtes Neutrino anstatt des Anti-Neutrinos:'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow\downarrow}\overset{\overset{\leftarrow}{\leftarrow}}{W}^{-1}  \not\rightarrow  \mathrm{\uparrow}\overset{\rightarrow}{e}^{-1}  }',
                                                                '{  + \mathrm{\downarrow}\overset{\leftarrow}{\overline{\nu}}_{e}^{0}  }')),
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow\downarrow}\overset{\overset{\leftarrow}{\leftarrow}}{W}^{-1}  \not\rightarrow  \mathrm{\downarrow}\overset{\leftarrow}{e}^{-1}  }',
@@ -434,7 +434,7 @@
                     'Daher kann dieses nur in die Anti-Leptonen des \\term{W^^{−}}-Zerfalls \\jump{OM:FrQFT:ElektroschwacheWW:Equ-W-minus-Boson-Zerfall}{\\name{OM:FrQFT:ElektroschwacheWW:Equ-W-minus-Boson-Zerfall}}'."\n".
                     'oder deren 180° Drehungen zerfallen:'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow\downarrow}\overset{\overset{\rightarrow}{\rightarrow}}{W}^{+1}  \rightarrow  }',
                                                                '{  \mathrm{\downarrow}\overset{\rightarrow}{e}^{+1} + \mathrm{\downarrow}\overset{\rightarrow}{\nu}_{e}^{0}  }')),
                     ))),
@@ -443,7 +443,7 @@
                     'Das Photon zerfällt gar nicht und das \\term{Z^^{0}}-Boson zerfällt nur in Teilchen-Antitielchen-Paare.'."\n".
                     'Das können sowohl elektrisch neutrale oder elektrisch geladene Teilchen sein, wie beispielsweise:\\footnote{Vgl. \\cite{Beringer:ParticlePhysicsBooklet2012}, Z, S.9-10, hier S. 9.}'."\n"),
                   array( 'equations',
-                    array( equ_text_std => 'Esw', equ_list => array(
+                    array( equ_text_std => 'Esw', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => array( '{  \mathrm{\downarrow\downarrow}\overset{\overset{\rightarrow}{\leftarrow}}{Z}^{0}  \rightarrow  }',
                                                                '{  \mathrm{\downarrow}\overset{\rightarrow}{e}^{+1} \;+\; \mathrm{\downarrow}\overset{\leftarrow}{e}^{-1} + \mathrm{\uparrow\downarrow}\gamma  }')),
                     ))),
