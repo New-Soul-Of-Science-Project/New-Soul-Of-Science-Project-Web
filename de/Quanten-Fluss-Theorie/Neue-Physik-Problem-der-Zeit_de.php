@@ -950,7 +950,7 @@
                     'Sie stehen für die räumlich absolute Zeit der Quantenphysik, für die innere Schwingung der Photonen und für die räumlich variable Zeit der Relativitätstheorie.'."\n",
                       'Es wird eine neue Struktur des Vakuums und der Elementarteilchen vorgeschlagen, die aus von mir'."\n".
                     '\\jump{*Wirkungsquanten-Herlei}{Wirkungsquanten} genannten Fundamentalteilchen besteht.'."\n".
-                    'Diese bewegen sich mit konstanter, \\jump{*LG-erhoete-LoesAnsatz}{erhöhter Lichtgeschwindigkeit}\\footnote{\\const{FrQFT_g_footnote_text_LGUeberLG}} auf sehr klein gewundenen Helixspiralbahnen durch den Raum (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson})'."\n".
+                    'Diese bewegen sich mit konstanter, \\jump{*LG-erhoete-LoesAnsatz}{erhöhter Lichtgeschwindigkeit}\\footnote{\\const{FrQFT_g_footnote_text_LGUeberLG}} auf sehr klein gewundenen Helixspiralbahnen durch den Raum (siehe \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson} und \\jumpname{OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson})'."\n".
                     'und bilden String ähnliche Strukturen aus, sogenannte \\jump{*Wirkungsquanten-Strings-Herlei}{Wirkungsquanten-Strings}.'."\n".
                     'Auch wenn sich die Wirkungsquanten auf ihren Helixspiralbahnen mit Überlichtgeschwindigkeit bewegen, so können sie Informationen nur mit der Translation der Spiralbahn'."\n".
                     'transportieren und diese ist effektiv die variable Lichtgeschwindigkeit im dreidimensionalen Raum, wie sie aus der Allgemeinen Relativitätstheorie bekannt ist.'."\n".

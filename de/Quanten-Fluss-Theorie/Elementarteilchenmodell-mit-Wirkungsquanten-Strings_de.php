@@ -67,9 +67,8 @@
                     'auf Elementarteilchen-Strings in seiner Umgebung aus, die sehr klein ist und der \jump{OM:FrQFT:Elementarteilchen:Gravitation}{Gravitation} der Allgemeinen Relativitätstheorie entspricht.'."\n".
                     ''))),
 
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:Elementarteilchen:Vortext:Ani-VakuumElapson',
-                                                         text => '\const{FrQFT_g_text_VakuumElapson}'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_PhotonWQ, array( name => 'OM:FrQFT:Elementarteilchen:Vortext:LiveAni-Photon'))),
 
                   // array( 'youtube',
                   //   array_merge( $FrQFT_g_youtube_ary_Lepton, array( name => 'OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton'))),
@@ -77,7 +76,7 @@
                     array_merge( $FrQFT_g_figure_ary_Lepton_highRes, array( name => 'OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton'))),
 
                   array( 'text', array( text => array(
-                    'In der \jumpname{OM:FrQFT:Elementarteilchen:Vortext:Ani-VakuumElapson} und der \jumpname{OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton} ist nachfolgend'."\n".
+                    'In der \jumpname{OM:FrQFT:Elementarteilchen:Vortext:LiveAni-Photon} und der \jumpname{OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton} ist nachfolgend'."\n".
                     'dargestellt, wie die Struktur der verschiedenen Elementarteilchen im Prinzip aussehen.'."\n".
                     '\color{*Entwick}{Die Darstellung eines \jump{OM:FrQFT:Elementarteilchen:Hadronen}{Hadrons oder Mesons mit mehreren Quarks} fehlt noch und muss erstellt werden.'."\n".
                     'Dazu existieren aber schon recht weitgehende Vorstellungen.}'."\n".

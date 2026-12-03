@@ -122,9 +122,9 @@
       render.spotLight.shadow.radius = 8
 
       // controls.update() must be called after any manual changes to the camera's transform
-      // Etwas seitlicher als eine reine Frontalansicht, damit der Zusammenhang zwischen den wq-Kugeln
-      // und den Kegelflächen der jeweils vorlaufenden Einheit von Anfang an besser erkennbar ist.
-      render.camera.position.set( 3.45, 0, 6.3 ) // etwas weiter weg (gleiches Verhältnis/gleicher Blickwinkel wie zuvor), damit die Szene kleiner wirkt
+      // Startansicht, abgefragt aus der Szene: Der Zusammenhang zwischen den wq-Kugeln und den
+      // Kegelflächen der jeweils vorlaufenden Einheit soll von Anfang an gut erkennbar sein.
+      render.camera.position.set( 0.518, 1.062, 7.582 ) // fast frontal, leicht von rechts oben (per "getCameraInfo()" eingestellt)
       // Kamera-Roll: kippt die gesamte Ansicht, damit der (an sich horizontale) Flug des dunklen
       // Photons diagonal (oben rechts nach unten links) wirkt. Robuster als eine Szenen-Rotation, die
       // bei der 8-fachen Symmetrie der wq-Einheiten in die Nähe von 45° geraten und dadurch praktisch
@@ -216,7 +216,11 @@
       // Alle wq-Einheiten teilen dieselbe Uhr; die scheinbare Rotation der Gesamtfigur entsteht rein
       // daraus, dass dieselbe Uhr durch 8 unterschiedlich fest gedrehte (nicht kreisförmige) Ellipsen
       // "betrachtet" wird - keine zusätzliche Präzession nötig.
-      let polarization = 1 // Standardmäßig hell/polarisiert, nicht dunkel
+      // Startwert per URL-Parameter wählbar, z.B. "?polarisation=0" für das dunkle Photon (Werte außerhalb
+      // des Regler-Bereichs 0 bis 1.5 werden begrenzt, ohne oder mit ungültigem Parameter gilt 1).
+      const polarizationParam = parseFloat( new URLSearchParams( window.location.search ).get( 'polarisation' ) )
+      // Standardmäßig hell/polarisiert, nicht dunkel
+      let polarization = Number.isFinite( polarizationParam ) ? Math.min( 1.5, Math.max( 0, polarizationParam ) ) : 1
       updateTitleForPolarization()
       const maxEllipseStretch = 0.5 // bei polarization=1: a = radius*1.5, b = radius*0.5; bei 2: a=2·radius, b→0
       let ellipseA, ellipseB // aktuelle Halbachsen (a: in ursprünglicher +X-Richtung der eigenen Ellipse)

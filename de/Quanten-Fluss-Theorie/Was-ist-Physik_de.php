@@ -454,14 +454,9 @@
                     //'Aus diesem Grund habe ich die Bestandteile der Elementarteilchen auch Wirkungsquanten getauft.'."\n",
                       
                   // array( 'youtube',
-                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:WasIstPhysik:Vortext:Ani-VakuumElapson'))),
-                  array( 'figure',
-                    array_merge( $FrQFT_g_figure_ary_VakuumElapson, array( name => 'OM:FrQFT:WasIstPhysik:Vortext:Ani-VakuumElapson',
-                                                         text => 'Die Animation zeigt eine wesentliche Grundstruktur der Elementarteilchen und des Vakuums.'."\n".
-                                                                 'Die roten Punkte stehen hier für die Fundamentalteilchen.'."\n".
-                                                                 'Das Nach-Vorne-Schrauben – der Gang oder die Translation der Helixspirale – steht für die Lichtgeschwindigkeit, die Alterung als Zeitbegriff der Relativitätstheorie.'."\n".
-                                                                 'Die Gesamtbewegung der Fundamentalteilchen steht für die „neue“ Zeit, die jeder Veränderung zugrunde liegt.'."\n".
-                                                                 'Diese Struktur kann als unpolarisiertes Vakuum-Photon verstanden werden.'))),
+                  //   array_merge( $FrQFT_g_youtube_ary_VakuumElapson, array( name => 'OM:FrQFT:WasIstPhysik:Vortext:LiveAni-VakuumElapson'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_VakuumElapsonFT, array( name => 'OM:FrQFT:WasIstPhysik:Vortext:LiveAni-VakuumElapson'))),
                       
                   array( 'text', array( TextColor => '*CloserDesc', text => array(
                     'Das \\jump{OM:FrQFT:Vakuum}{Vakuum} besteht demnach im Grunde aus einer großen Menge an einfach strukturierten, nicht elektromagnetisch polarisierten, lichtähnlichen Fundamentalteilchen-Strings.'."\n".

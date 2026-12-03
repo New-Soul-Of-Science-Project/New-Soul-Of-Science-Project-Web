@@ -99,7 +99,7 @@
                     '\\jump{*Wirkungsquanten-Herlei}{Wirkungsquanten} genannt werden, von denen jedes die Wirkung \\latexmath{h} hat.'."\n".
                     'Im Verlauf der Entwicklung der \\jump{OM:FrQFT:NeuePhysik}{neuen Physik der Quanten-Fluss-Theorie} wird deutlich, dass die Elementarteilchen aus zu Fäden zusammengesetzen Wirkungsquanten bestehen.'."\n".
                     'Sie werden folglich als \\jump{*Wirkungsquanten-Strings-Herlei}{Wirkungsquanten-Strings} bezeichnet, weil sie den Strings der Stringtheorie wage ähneln'."\n".
-                    '(siehe \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:Fig-Elapson}, \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:Fig-Photon}'."\n".
+                    '(siehe \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:Fig-Elapson}, \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:Fig-Photon}, \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:LiveAni-Photon}'."\n".
                     'und \\jumpname{OM:FrQFT:HeisenbergUnschaerfe:Vortext:Ani-Lepton}).'."\n",
                       'XXX Die Energie der Elementarteilchen ergibt sich aus der Summe der Energien der Wirkungsquanten ihrer Strings wie in Formel \\jumpname{OM:FrQFT:ZeitAlterungFrequenz:Equ-EnergieSumWQEnergie}, wie man daraus herleiten kann.'."\n".
                     'Weil Elementarteilchen immer rotieren – einen sogenannten Spin besitzen – kann man die Wirkungsquanten zählen,'."\n".
@@ -152,6 +152,8 @@
                     array_merge( $FrQFT_g_figure_ary_Elapson, array( name => 'OM:FrQFT:HeisenbergUnschaerfe:Fig-Elapson'))),
                   array( 'figure',
                     array_merge( $FrQFT_g_figure_ary_PhotonWQ, array( name => 'OM:FrQFT:HeisenbergUnschaerfe:Fig-Photon'))),
+                  array( 'iframe',
+                    array_merge( $FrQFT_g_iframe_ary_PhotonWQ, array( name => 'OM:FrQFT:HeisenbergUnschaerfe:LiveAni-Photon'))),
                   // array( 'youtube',
                   //   array_merge( $FrQFT_g_youtube_ary_Lepton, array( name => 'OM:FrQFT:HeisenbergUnschaerfe:Vortext:Ani-Lepton'))),
                   array( 'figure',

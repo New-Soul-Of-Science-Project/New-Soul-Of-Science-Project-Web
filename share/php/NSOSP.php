@@ -3,10 +3,42 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 25.09.2026, 19:00h
+  // #: Stand: 02.12.2026, 18:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
+  //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
+  //           20261201:  >:  "$FrQFT_g_iframe_ary_VakuumElapson":  Nutzt jetzt "Light-Photon-3D.html?polarisation=0" mit dem Druckbild "Light-Photon-3D-unpolarisiert-print.png" statt "Dark-Photon-3D.html".
+  //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen', 'OM:FrQFT:Quantenchromodynamik', 'OM:FrQFT:WasIstPhysik', 'OM:FrQFT:ZeitAlterungFrequenz', 'OM:VRT:Vereinheitlichung-RT-LET':  Eintrag '...:Ani-VakuumElapson' (GIF-Animation) heißt jetzt '...:LiveAni-VakuumElapson' (3D-Animation), 'LiveAni_init' im Eintrag '<init>' ergänzt.
+  //                      *:  "$Glo_g_Site_ary", 'OM:FrQFT:Quantengravitation':  Verwaisten Eintrag '...:Vortext:Ani-VakuumElapson' entfernt, die Verweise zeigen jetzt auf '...:Vortext:LiveAni-VakuumElapson'.
+  //                     +:  "$FrQFT_g_iframe_ary_VakuumElapsonFT":  Neue Einbindung der Animation "Light-Photon-3D" im Startzustand "?polarisation=0" (dunkles Photon) für 'OM:FrQFT:Einleitung', mit der bisher in "Einleitung_de.php" stehenden Bildunterschrift und eigenem Druckbild "Light-Photon-3D-unpolarisiert-print.png".
+  //                      >:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Der Eintrag 'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' (GIF-Animation) heißt jetzt 'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' (3D-Animation "Dark-Photon-3D").
+  //                      +:  "$FrQFT_g_iframe_ary_PhotonFT":  Neue Einbindung der Animation "Light-Photon-3D" mit Bildunterschrift in der Begrifflichkeit "Fundamentalteilchen" (entsprechend "$FrQFT_g_figure_ary_PhotonFT").
+  //                      +:  "$Glo_g_Site_ary", 'OM:FrQFT:Einleitung':  Neuer Eintrag 'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' (3D-Animation) und 'LiveAni_init' im Eintrag '<init>'.
+
+  //           20261104:  +:  "$SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm":  Neue Einbindung der Animation "Zwei-Konstruktionen-von-s-3D" im dritten Modus "?konstruktion=primturm" (Die Lücken der Primzahltürme: Halbieren bis 2^ω lässt 1/3 aus, Dritteln bis 3^ω lässt 1/5 aus, selbst beider Vereinigung lässt 1/6 aus, erst das Produkt 2^ω · 3^ω trifft sie). Druckbild "Zwei-Konstruktionen-von-s-3D-Primturm-print.png" (Schritt 3, "1/6 fehlt").
+
+  //           20261101:  +:  "$SupNum_g_footnote_text_Infinitesimalzahl", "$SupNum_g_footnote_text_DiffernetialNichtInfinitesimal":  Primärliteratur ergänzt (Leibniz 1684, Cauchy 1885 Kapitel 2, Robinson 1966 bzw. Cauchy 1823), der Platzhalter "(Primärliteratur einfügen!)" entfällt. Neue Einträge "Leibniz:NovaMethodus:1684" und "Cauchy:ResumeDesLecons:1823" in der BibTeX-Datei und in "Literatur_de.php", mit "url" (Internet-Archive-Scans, Seiten aufgerufen und Titel geprüft am 01.11.2026; bei Cauchy direkter PDF-Link, 11 MB, Aufruf per HEAD-Anfrage geprüft).
+
+  //           20261021:  >:  "$nSOSp_g_info_wolfgangHuss" (author_image_URL, author_image_alt, author_image_height):  Neues Autorenfoto "Wolfgang_Huss-2023.jpg" (Hochformat, 180x280 statt 180x192 px) in der Seitenleiste.
+  //                          >:  "$NSOSP_g_figure_ary_WolfgangHuss":  Ebenfalls das neue Foto "Wolfgang_Huss-2023.jpg" (270x420 statt 270x288 px) für die Abbildung auf der Seite "New-Soul-Of-Science-Project".
+  //                          >:  Autorenfoto-"img" (3 Stellen in den Seitenleisten-/Menü-Varianten):  "height" kam bisher aus "author_image_width" (Quadrat), jetzt aus "author_image_height" - sonst wäre das Hochformat gestaucht worden.
+
+  //           20261021:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Neue Einbindung der Animation "Flaeche-Streifen-3D" (Fläche unter einer Parabel entsteht aus immer mehr, immer schmaleren Streifen)
+  //                          als iframe im Kapitel "Die Integration" der Superial-Zahlen, analog zu "$SupNum_g_iframe_ary_SekanteTangente" im Kapitel zur Ableitung. Das Bild für den Druck fehlt noch.
+
+  //           20261021:  +:  "FrQFT_f_HTML_EndDivsNavExtrFootContainerBody":  Der Lizenz-Link im Fuß ("© 1986–2026 … CC BY-ND 4.0") und der Versions-Link ("v9.46.1") haben jetzt ein Tooltip ("To_f_hint_attr_html"): Lizenz mit dem ausgeschriebenen Namen der Lizenz und Hinweis aufs Impressum, Version mit dem Hinweis, dass das Release auf GitHub in neuem Fenster geöffnet wird. Beide hatten bisher keinen Hinweis.
+
+  //           20261019:  >:  "$SupNum_g_figure_ary_SchrittweiteSchrittanzahl":  Der vorherige Versuch (10px oben/unten gleichmäßig ergänzt) verschob auch Überschrift/Untertitel nach unten, obwohl deren Abstand zum oberen Rand bereits korrekt der Referenzseite "Zwei-Konstruktionen-von-s-3D.html" entsprach ("Deren innere Abstände stimmen"). Zu klein war stattdessen nur der Abstand zwischen Untertitel und Diagrammanfang. Jetzt: Überschrift (Basislinie 44px) und Untertitel (76,6px) wieder exakt auf die ursprünglichen, von der Referenzseite abgeleiteten Positionen zurückgesetzt, stattdessen nur das Diagramm selbst (Zahlenstrahl mit allem Drum und Dran) um 20px nach unten verschoben.
+  //
+  //           20261019:  >:  "$SupNum_g_figure_ary_SchrittweiteSchrittanzahl":  Etwas mehr Freiraum oben/unten gewünscht - Wolfgang wollte dafür weder den Inhalt verkleinert noch links/rechts mehr Rand (ein erster Versuch mit beidem war "zuviel"). Jetzt einfach alle y-Koordinaten der SVG um 10px nach unten verschoben und die Höhe um 20px (10px oben, 10px unten) vergrößert - Breite, Inhalt und alle Schriftgrößen unverändert gegenüber dem vorherigen Stand.
+  //           20261019:  >:  "$SupNum_g_figure_ary_SchrittweiteSchrittanzahl":  Die Abbildungsmaße erneut korrigiert - zwei Fehlversuche zuvor: (1) Die SVG-Geometrie auf echte 600px-Anzeigebreite herunterskaliert, die Schriftgrößen der Achsenbeschriftung/"h"/"s Schritte" dabei aber unverändert bei 20 gelassen, wodurch diese relativ zur jetzt kleineren Geometrie zu groß wirkten ("jetzt hast du die groß gemacht"). (2) Versucht, Überschrift/Untertitel per Zeichen-Schätzung auf die 600px-Breite einzupassen (19px/12px) - Wolfgang verwies stattdessen auf die tatsächlichen Maße der Animationsseite "Zwei-Konstruktionen-von-s-3D.html" ("animation.css": "h1" 24px fett, "#headline"/"h2" 18px normal, "line-height: 1.4", "margin: 10px 0 5px 0" bzw. "0 0 10px 0", "#info" "padding: 10px" aus "main.css"). Jetzt: Abbildungsbreite auf die dort übliche 660px umgestellt (statt der hier willkürlich gewählten 600px), Überschrift/Untertitel auf die dortigen echten Pixelwerte (24px fett / 18px normal) samt daraus abgeleiteten Abständen (Basislinie Überschrift bei 44px, Untertitel bei 76,6px, Diagrammbeginn bei 94px) gesetzt, und die ursprüngliche Diagramm-Geometrie (Zahlenstrahl-Design, Schriftgröße 20 bei 900 Einheiten Breite) proportional auf 660px (Faktor 660/900) herunterskaliert, statt sie unverändert zu lassen - Überschrift und Diagramm behalten so beide ihr jeweils eigenes, stimmiges Größenverhältnis.
+  //
+  //           20261019:  +:  "$SupNum_g_figure_ary_SchrittweiteSchrittanzahl":  Neu - Zahlenstrahl-Diagramm, ursprünglich als statisches SVG für den Vortrag "Suche nach dem sinnvoll normierten Infinitesimal der Analysis" gezeichnet, jetzt auch als Abbildung auf der normalen Theorie-Seite eingebunden (Vorschlags-Abschnitt "Warum s^-1 die Standardnormierung ist"). Erst per Rastergrafik (PNG) gezeigt und in der Bildunterschrift aufs Original-SVG verlinkt (neues "figSVG_is" in "Tools.php") - auf Nachfrage ("warum ist im Rahmen immer noch ein PNG?") vereinfacht: Das SVG wird direkt inline angezeigt ("figFileType => 'svg'"), der Klick auf Bild/Bildunterschrift öffnet es per bereits bestehendem "figBigger_is" einfach standalone - "figSVG_is" damit wieder entfernt, ungenutzter Code. Der SVG selbst eine Überschrift samt Untertitel hinzugefügt, wie bei den Animationen üblich (fett/normal, Open Sans, schwarz - wie z. B. bei "Die Konstruktion von s"); "font-family" dafür einmal am "svg"-Wurzelelement gesetzt (vererbt sich auf alle "text"-Elemente), statt es nur an der neuen Überschrift zu setzen - vorher hatten Achsenbeschriftung/"h"/"s Schritte" dadurch sichtbar eine andere (Browser-Default-Serifen-)Schrift als die Überschrift. Für Überschrift+Untertitel sowie mehr Freiraum ringsum die viewBox vergrößert - Abbildungsmaße ("width"/"height") entsprechend auf das neue Seitenverhältnis angepasst.
+  //
+  //           20261018:  >:  WayBack-Machine-/archive.today-Links:  Zeigen jetzt ebenfalls das neue Tooltip ("To_f_hint_attr_html") statt eines reinen "title=" - rein fürs einheitliche Erscheinungsbild, dieselbe Umstellung wie bei den Einblenden/Ausblenden-Schaltern in Tools.php; Wolfgang merkte an, dass diese beiden Links als Letztes noch nach dem alten Muster aussahen.
+  //           20261018:  *:  Meta-"description"/"keywords", Druckkopf-Bild-"alt", Autorenfoto-"alt" (3 Stellen):  Schrieben bisher dynamisch gerenderten Text (kann durch "\jump{...}{...}"/"\color{...}{...}" echtes HTML enthalten) ungeschützt in ein Attribut - dieselbe Fehlerklasse, die schon bei den Link-Hinweisen und Fußnoten gefunden und behoben wurde (siehe Tools.php, 20261018-Einträge), hier nur eben in "<meta content>"/"alt" statt "title". Jetzt per "htmlspecialchars( strip_tags( ...))" (Meta/Bild-"alt" sind reiner Text, kein Markup sinnvoll) bzw. "htmlspecialchars()" (Autorenfoto, bisher komplett ungeschützt) abgesichert.
   //           20260925:  +:  "$SupNum_g_footnote_text_Disjunkt":  Primärliteratur ergänzt.
   //           20260903:  +:  "$SupNum_g_footnote_text_RiemannschesIntegral":  Neu; Primärliteratur ergänzt.
   //                      +:  "$SupNum_g_footnote_text_RiemannschenVermutung":  Zu "SupNum_g_footnote_text_RiemannscheVermutung" umbenannt.
@@ -132,10 +164,10 @@
                    'Telefon: +49. 40. 38 03 77 37 \\\\'."\n".
                    'Mobil: +49. 173. 622 60 91',
     author_name => 'Wolfgang Huß',
-    author_image_URL => 'Wolfgang_Huss-2016-IMG_3683-clip.jpg',
-    author_image_alt => 'Wolfgang Huß ©2016 by Wolfgang Huß',
+    author_image_URL => 'Wolfgang_Huss-2023.jpg',
+    author_image_alt => 'Wolfgang Huß ©2023 by Wolfgang Huß',
     author_image_width => '180px',
-    author_image_height => '192px',
+    author_image_height => '280px',
   );
                            
   include $Glo_PathRel_back.'../de/Biordinalzahlen/BiOrd-Data.php';
@@ -444,6 +476,7 @@
   $SupNum_g_footnote_text_Differentialrechnung  = 'Vgl. \cite{Cauchy:AlgebraischeAnalysis:1885} (formale Grundlage der Infinitesimalrechnung). \\\\ Internet: \\\\ Vgl. \cite{wiki:Differentialrechnung:2024}.';
   $SupNum_g_footnote_text_Disjunkt              = 'Vgl. \cite{Cantor:BeitraegeZurBegruendungDerTransfinitenMengenlehre:1895}, § 1. Mächtigkeit oder Cardinalzahl, Gl. (2) (Vereinigungsmenge zweier Mengen \lm{ M } und \lm{ N }, die kein gemeinsames Element haben). \\\\ Internet: \\\\ Vgl. \cite{wiki:Disjunkt:2025}. \\\\ Vgl. \cite{wiki:DisjunkteVereinigung:2025}.';
   $SupNum_g_footnote_text_DurchRadikaleDarAlgZ  = 'Vgl. \cite{Abel:UnmoeglichkeitAlgebraischerGleichungen:1826}. \\\\ Internet: \\\\ Vgl. \cite{wiki:RadikalMathematik:2022}, Auflösung eines Polynoms durch Radikale.';
+  $SupNum_g_footnote_text_DiffernetialNichtInfinitesimal = 'Vgl. \cite{Cauchy:ResumeDesLecons:1823} (das Differential \lm{ \mathrm{d} x } als beliebig gewählter endlicher Zuwachs \lm{ h }, nicht als infinitesimale Zahl). \\\\ Internet: \\\\ Vgl. \cite{wiki:Infinitesimalzahl:2026}, Infinitesimalrechnung.';
   $SupNum_g_footnote_text_ElliptischeKurve      = 'Vgl. \cite{Abel:RecherchesSurLesFonctionsElliptiques:1827} (Grundlegung der Theorie der elliptischen Funktionen). \\\\ Internet: \\\\ Vgl. \cite{wiki:ElliptischeKurve:2024}.';
   $SupNum_g_footnote_text_EulerscheZahl         = 'Vgl. \cite{Euler:EinleitungInDieAnalysisDesUnendlichen:1788}. \\\\ Vgl. \cite{Hilbert:UeberDieTranszendenzDerZahlenEUndPi:1893} (Beweis der Transzendenz von \lm{ \e }). \\\\ Sekundärliteratur: \\\\ Vgl. \cite{Bischoff:WieWurdeDieEulerscheZahlEntdeckt:2024}. \\\\ Internet: \\\\ Vgl. \cite{wiki:EulerscheZahl:2023}.';
   $SupNum_g_footnote_text_Exponentialfunktion    = 'Vgl. \cite{Euler:EinleitungInDieAnalysisDesUnendlichen:1788} (Grundlegung der Exponentialfunktion und der Eulerschen Zahl \lm{ \e }; Limes-Definition \lm{ \e = \lim_{n \to \infty} *( 1 + \frac{1}{n} *)^{n} }). \\\\ Internet: \\\\ Vgl. \cite{wiki:Exponentialfunktion:2022}.';
@@ -459,6 +492,7 @@
   $SupNum_g_footnote_text_GrosserFermatscherSatz = 'Vgl. \cite{Wiles:ModularEllipticCurvesAndFermatsLastTheorem:1995} (vollständiger Beweis des Großen Fermatschen Satzes). \\\\ Internet: \\\\ Vgl. \cite{wiki:GrosserFermatscherSatz:2025}.';
   $SupNum_g_footnote_text_HahnSeries            = 'Vgl. \cite{Hahn:UeberDieNichtarchimedischenGroessensysteme:1907}. \\\\ Internet: \\\\ Vgl. \cite{wiki:HahnSeries:2025}.';
   $SupNum_g_footnote_text_HyperreelleZahl       = 'Vgl. \cite{Robinson:NonStandardAnalysis:1966} (Begründung der Nichtstandard-Analysis mit hyperreellen Zahlen als rigorosem Fundament für Infinitesimalrechnung). \\\\ Internet: \\\\ Vgl. \cite{wiki:HyperreelleZahl:2025}.';
+  $SupNum_g_footnote_text_Infinitesimalzahl     = 'Vgl. \cite{Leibniz:NovaMethodus:1684} (Einführung der Differentiale \lm{ \mathrm{d} x } als infinitesimale Größen). \\\\ Vgl. \cite{Cauchy:AlgebraischeAnalysis:1885}, Kapitel 2 (unendlich kleine Größen als Veränderliche mit dem Grenzwert Null). \\\\ Vgl. \cite{Robinson:NonStandardAnalysis:1966} (von null verschiedene infinitesimale Zahlen in den hyperreellen Zahlen). \\\\ Internet: \\\\ Vgl. \cite{wiki:Infinitesimalzahl:2026}.';
   $SupNum_g_footnote_text_IntegralityAndValuationRings = 'Vgl. \cite{Krull:AllgemeineBewertungstheorie:1932}. \\\\ Internet: \\\\ Vgl. \cite{wiki:IntegralityAndValuationRings:2011}.';
   $SupNum_g_footnote_text_Integralrechnung      = 'Vgl. \cite{Cauchy:AlgebraischeAnalysis:1885} (formale Grundlage der Infinitesimalrechnung). \\\\ Internet: \\\\ Vgl. \cite{wiki:Integralrechnung:2023}.';
   $SupNum_g_footnote_text_Primorial             = 'Vgl. \cite{Dubner:FactorialAndPrimorialPrimes:1987}. \\\\ Internet: \\\\ Vgl. \cite{wiki:Primorial:2015}.';
@@ -607,7 +641,7 @@
                                                          text => 'Geladenes Lepton mit hypothetischen sechs wellenförmigen Phasen als Näherungsdarstellung. (In Bezug auf die festgelegte Konvention versehentlich ein Antiteilchen in Up-Orientierung.)'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');
   
-  $FrQFT_g_figure_ary_LeptonELadung             = array( fig_file_name => 'Lepton_geladen_v09', fig_alt_description => 'Elektrisch geladenes Lepton', width => '700px', height => '374px', name => 'set local!',
+  $FrQFT_g_figure_ary_LeptonELadung             = array( fig_file_name => 'Lepton_geladen_v09', fig_alt_description => 'Elektrisch geladenes Lepton', width => '660px', height => '353px', name => 'set local!',
                                                          text => '\color{*Bearb}{(Die Grafik enthält einen Rechenfehler und muss korrigiert werden! \lm{ r_{gr} } muss in \lm{ r_{wq} } umbenannt werden.)} Die Grafik zeigt die Struktur eines elektrisch geladenen Leptons mit hypothetischer Phasenzahl \lm{ n_{phase} = \frac{ n_{wel} }{ n_{polwel} } = \frac{ 6 }{ 1 } = 6 }.'."\n".
                                                                  'Die Wirkungsquanten eines Wirkungsquanten-Strings mit wechselnder Wirkungsquanten-Dichte bewegen sich auf einer doppelt geschachtelten, helixförmigen'."\n".
                                                                  'Spiralbahn um ein gemeinsames Rotationszentrum.'."\n".
@@ -617,7 +651,7 @@
                                                                  'Polarisation in ihrer zeitlichen Dynamik die elektroschwache Wechselwirkung erzeugt.'."\n".
                                                                  'Der Normradius \lm{ r_{0} } ist dabei die Bezugseinheit mit \lm{ r_{0} = \frac{ \hbar }{ m_{lep} \cdot c_{0} } }.');
   
-  $FrQFT_g_figure_ary_LeptonENeutral            = array( fig_file_name => 'Lepton_neutral_v09', fig_alt_description => 'Elektrisch neutrales Lepton', width => '700px', height => '292px', name => 'set local!',
+  $FrQFT_g_figure_ary_LeptonENeutral            = array( fig_file_name => 'Lepton_neutral_v09', fig_alt_description => 'Elektrisch neutrales Lepton', width => '660px', height => '275px', name => 'set local!',
                                                          text => 'Die Grafik zeigt die Struktur eines elektrisch geladenen Leptons mit hypothetischer Phasenzahl \lm{ n_{phase} = \frac{ n_{wel} }{ n_{polwel} } = \frac{ 12 }{ 2 } = 6 }.'."\n".
                                                                  'Die Wirkungsquanten eines Wirkungsquanten-Strings mit wechselnder Wirkungsquanten-Dichte bewegen sich auf einer doppelt geschachtelten, helixförmigen'."\n".
                                                                  'Spiralbahn um ein gemeinsames Rotationszentrum.'."\n".
@@ -710,17 +744,33 @@
                                                                   'Ein unbebrochenes Wirkungsquant bewegt sich auf einer symmetrisch geradlinigen Bahn.'."\n".
                                                                   'Es ist nicht abgelenkt durch Wechselwirkungen.');
 
-  $FrQFT_g_iframe_ary_VakuumElapson             = array( source => $Glo_PathRel_back.'../share/animations/Dark-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
+  $FrQFT_g_iframe_ary_VakuumElapson             = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html?polarisation=0', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt, wie alle Wirkungsquanten eines Strings miteinander in Wechselwirkung stehen.'."\n".
                                                                   'Die Wechselwirkung zwischen allen Wirkungsquanten ist nur bei einer helixförmigen Spiralgeometrie ihrer Bahn möglich, wenn der String geschlossen ist.'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}'."\n",
-                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Dark-Photon-3D-print.png',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-unpolarisiert-print.png',
+                                                         print_image_alt => 'Vakuum-Elapson, interaktive 3D-Animation');
+
+  $FrQFT_g_iframe_ary_VakuumElapsonFT           = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html?polarisation=0', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt eine wesentliche Grundstruktur der Elementarteilchen und des Vakuums.'."\n".
+                                                                 'Die roten Punkte stehen hier für die Fundamentalteilchen.'."\n".
+                                                                 'Das Nach-Vorne-Schrauben – der Gang oder die Translation der Helixspirale – steht für die Lichtgeschwindigkeit, die Alterung als Zeitbegriff der Relativitätstheorie.'."\n".
+                                                                 'Die Gesamtbewegung der Fundamentalteilchen steht für die „neue“ Zeit, die jeder Veränderung zugrunde liegt.'."\n".
+                                                                 'Diese Struktur kann als unpolarisiertes Vakuum-Photon verstanden werden.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-unpolarisiert-print.png',
                                                          print_image_alt => 'Vakuum-Elapson, interaktive 3D-Animation');
 
   $FrQFT_g_iframe_ary_PhotonWQ                  = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt, wie jedes Wirkungsquant auf einer eigenen, fest orientierten elliptischen Bahn um das Zentrum kreist.'."\n".
                                                                   'Da die Ellipsen der einzelnen Wirkungsquanten gegeneinander verdreht sind, ergibt ihre gemeinsame Bewegung die zirkulare Polarisation des Photons.'."\n".
                                                                   'Der Regler "Polarisation" erlaubt den stufenlosen Übergang zwischen einem unpolarisierten (kreisförmigen) und einem zirkular polarisierten (elliptischen) Wirkungsquanten-String.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-print.png',
+                                                         print_image_alt => 'Helles Photon, interaktive 3D-Animation');
+
+  $FrQFT_g_iframe_ary_PhotonFT                  = array( source => $Glo_PathRel_back.'../share/animations/Light-Photon-3D.html', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt, wie jedes Fundamentalteilchen auf einer eigenen, fest orientierten elliptischen Bahn um das Zentrum kreist.'."\n".
+                                                                  'Da die Ellipsen der einzelnen Fundamentalteilchen gegeneinander verdreht sind, ergibt ihre gemeinsame Bewegung die zirkulare Polarisation des Photons.'."\n".
+                                                                  'Der Regler "Polarisation" erlaubt den stufenlosen Übergang zwischen einem unpolarisierten (kreisförmigen) und einem zirkular polarisierten (elliptischen) Fundamentalteilchen-String.',
                                                          print_image => $Glo_PathRel_back.'../share/images/FrQFT/Light-Photon-3D-print.png',
                                                          print_image_alt => 'Helles Photon, interaktive 3D-Animation');
 
@@ -846,7 +896,7 @@
   
   
   
-  $NSOSP_g_figure_ary_WolfgangHuss              = array( fig_file_name => 'Wolfgang_Huss-2016-IMG_3683-clip', fig_alt_description => 'Wolfgang Huß ©2016 by Wolfgang Huß', figFileType => 'jpg', figPDF_is => false, width => '270px', height => '288px', name => 'set local!',
+  $NSOSP_g_figure_ary_WolfgangHuss              = array( fig_file_name => 'Wolfgang_Huss-2023', fig_alt_description => 'Wolfgang Huß ©2023 by Wolfgang Huß', figFileType => 'jpg', figPDF_is => false, width => '270px', height => '420px', name => 'set local!',
                                                          text => 'Yoga-Lehrer/-Coach, Forscher, Programmierer');
   
 
@@ -958,6 +1008,9 @@
                                                          text => 'Die Grafik zeigt, wie durch den Zusammenfall aller Rhythmen der natürlichen Zahlen,'."\n".
                                                                  'von der Eins an bis ins Unendliche, die superiale Basis \lm{ \s } konstruiert wird.'."\n");
 
+  $SupNum_g_figure_ary_SchrittweiteSchrittanzahl = array( fig_file_name => 'SN/Schrittweite-Schrittanzahl-v01', figFileType => 'svg', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Zahlenstrahl von 0 bis 1, unterteilt in s gleich große Schritte der Breite h', width => '660px', height => '235px', border => '1px', name => 'set local!',
+                                                         text => 'Die Einheit \lm{ 1 } setzt sich aus \lm{ \s } gleich großen Schritten der Breite \lm{ h } zusammen.');
+
   $SupNum_g_iframe_ary_sGeomKonstrukt3D_Wiederholung = array( source => $Glo_PathRel_back.'../share/animations/Zwei-Konstruktionen-von-s-3D.html?konstruktion=wiederholung', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt die Konstruktion der rhythmischen Wiederholung:'."\n".
                                                                  'jede natürliche Zahl fällt der Reihe nach in Königsblau herab und wird zur neuen Bodenlinie, deren Länge sich zuvor auf den Anteil verkürzt, den die bisherige Gesamtzahl an der neuen, feineren Gesamtzahl ausmacht.'."\n".
@@ -971,6 +1024,25 @@
                                                                  'Die jadegrün markierten Zwischenpunkte zeigen jeweils, welche weiteren Punkte für eine wirklich gleichmäßige Teilung an dieser Stelle noch fehlen würden.',
                                                          print_image => $Glo_PathRel_back.'../share/images/SN/Zwei-Konstruktionen-von-s-3D-print.png',
                                                          print_image_alt => 'Die Konstruktion der Teilung von s, interaktive 3D-Animation');
+
+  $SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm = array( source => $Glo_PathRel_back.'../share/animations/Zwei-Konstruktionen-von-s-3D.html?konstruktion=primturm', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt die Lücken der reinen Primzahltürme:'."\n".
+                                                                 'Die Zweierteilung bis \lm{ 2^{ω} } trifft den Punkt \lm{ \frac{ 1 }{ 3 } } nie, die Dreierteilung bis \lm{ 3^{ω} } den Punkt \lm{ \frac{ 1 }{ 5 } } nicht,'."\n".
+                                                                 'und selbst die Vereinigung beider Teilungen lässt \lm{ \frac{ 1 }{ 6 } } aus.'."\n".
+                                                                 'Erst die Rhythmen \lm{ 6 }, \lm{ 12 }, \lm{ 18 } und \lm{ 36 } des Produkts \lm{ 2^{ω} \cdot 3^{ω} } treffen \lm{ \frac{ 1 }{ 6 } }.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/SN/Zwei-Konstruktionen-von-s-3D-Primturm-print.png',
+                                                         print_image_alt => 'Die Lücken der Primzahltürme: 1/6 fehlt in der Vereinigung der Zweier- und Dreierteilung, interaktive 3D-Animation');
+
+  $SupNum_g_iframe_ary_SekanteTangente           = array( source => $Glo_PathRel_back.'../share/animations/Sekante-Tangente-3D.html', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt den Graphen von \lm{ f(x) = x^{2} } sowie die Sekante, die bei schrumpfendem Schritt \lm{ h } sichtbar gegen die Tangente läuft;'."\n".
+                                                                 'die Punkte P und Q lassen sich über ein Kontrollkästchen zusätzlich einblenden.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/SN/Sekante-Tangente-3D-print.png',
+                                                         print_image_alt => 'Sekante und Tangente am Graphen von f(x) = x², interaktive 3D-Animation');
+
+
+  $SupNum_g_iframe_ary_FlaecheStreifen           = array( source => $Glo_PathRel_back.'../share/animations/Flaeche-Streifen-3D.html', width => '660px', height => '450px', name => 'set local',
+                                                         text => 'Die Animation zeigt die Fläche unter dem Graphen von \lm{ f(x) = x^{2} } zwischen \lm{ 0 } und \lm{ 1 }, die aus immer mehr und immer schmaleren Streifen aufgebaut wird;'."\n".
+                                                                 'der Regler stellt die Anzahl der Streifen von Hand ein, und ein Kontrollkästchen blendet die Treppenkurve entlang der Streifenoberkanten ein.');
 
 
   $ZS_g_figure_ary_GraviLeptonWirkung        = array( fig_file_name => 'Zahlensemantik/Gravi_Lepton-Wirkung_v12', fig_alt_description => 'Graviradiation ei­nes sim­pli­fi­zier­ten Lep­to­nen-­Strings', width => '660px', height => '825px', name => 'set local',
@@ -1296,10 +1368,10 @@
            text_undertitel_h2 => 'Schwärme von Wirkungsquanten fügen sich zu Wirkungsquanten-Strings zusammen',
            text_titel_discr_h3 => 'Eingebettet in einem Vakuum aus Wirkungsquanten sind die Wirkungsquanten-Strings der Elementarteilchen von einer Wolke aus virtuellen Teilchen umgeben. Die geometrische Struktur ihres Strings verleiht ihnen ihre Eigenschaften.',
            jump_ary => array(
-                  'OM:FrQFT:Elementarteilchen:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Elementarteilchen:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
-                    'OM:FrQFT:Elementarteilchen:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Elementarteilchen:Vortext:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Elementarteilchen:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                              
                   'OM:FrQFT:Elementarteilchen:Elementarteilchen-mit-Ruhemasse' => array( headline_text => 'Elementarteilchen mit Ruhemasse', headline_text_short => 'Elementarteilchen mit Ruhemasse'),
@@ -1330,7 +1402,7 @@
            text_undertitel_h2 => 'Vereinheitlichung der Physik in einer neuen Physik',
            //text_titel_discr_h3 => 'Ein tiefes Verständnis von Raum, Zeit und Existenz ist notwendig, um die grundlegenden Probleme der heutigen Physik zu lösen; die Physik zu vereinheitlichen.',
            jump_ary => array(
-                  'OM:FrQFT:Einleitung:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Einleitung:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                     // 'OM:FrQFT:Einleitung:Vortext:X' => array( headline_text => 'X', headline_text_short => 'X'),
@@ -1338,12 +1410,13 @@
                   'OM:FrQFT:Einleitung:Ausgangssituation' => array( headline_text => 'Ausgangssituation der modernen Physik'/* , headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Ausgangssituation:GesuchteVereinheitlichung' => array( headline_text => 'Die gesuchte Vereinheitlichung der Physik bleibt bisher aus'/* , headline_text_short => 'X' */),
                   'OM:FrQFT:Einleitung:Fundierung' => array( headline_text => 'Fundierung der neuen Physik', headline_text_short => 'Fundierung der neuen Physik'),
-                    'OM:FrQFT:Einleitung:Fundierung:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Ansatz-Unterscheidung-Zeit-Alterung' => array( headline_text => 'Ansatz: Unterscheidung von Zeit und Alterung', /* headline_text_short => 'X' */),
                     'OM:FrQFT:Einleitung:Fundierung:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Folge-LichtUhr-Mat' => array( headline_text => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie', headline_text_short => 'Folge: Die Lichtuhr ist realer Bestandteil der Materie'),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-GravitationspotMulti' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Fig-Photon' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
+                    'OM:FrQFT:Einleitung:Fundierung:LiveAni-Photon' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Einleitung:Fundierung:Vakuum' => array( headline_text => 'Hypothese: Das Vakuum und wie es die Wechselwirkungen vermittelt'/*, headline_text_short => 'X'*/),
                   'OM:FrQFT:Einleitung:PhysikNeuVerstehen' => array( headline_text => 'Physik neu verstehen'/*, headline_text_short => 'X'*/),
                 ),
@@ -1531,10 +1604,10 @@
            text_undertitel_h2 => 'Ein Symmetriebruch der Farbpolarisation des Leptonen-Wirkungsquanten-Strings bringt Quarks und Gluonen hervor',
            text_titel_discr_h3 => '',
            jump_ary => array(
-                  'OM:FrQFT:Quantenchromodynamik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:Quantenchromodynamik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                   'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung' => array( headline_text => 'Farbpolarisation und Farbladung', headline_text_short => 'Farbpolarisation und Farbladung'),
-                    'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-Wirkungsquant-ungebrochen' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-Elapson-Farbpolarisation' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantenchromodynamik:FarbPolUndLadung:Fig-UnpolPhotFarbpol6pol' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
@@ -1567,7 +1640,6 @@
                     // #!: Wiederholt in "Mechanismus der Gravitation"! Dort mit fester Nummer !!!!
                     'OM:FrQFT:Quantengravitation:Vortext:Fig-Gravitation-Masse' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
-                    'OM:FrQFT:Quantengravitation:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:Quantengravitation:Vortext:Graviradiation' => array( headline_text => 'Graviradiation – eine neue Wechselwirkung', headline_text_short => 'Graviradiation'),
                              
@@ -1699,7 +1771,7 @@
            text_undertitel_h2 => 'Was wir tun, wenn wir Naturwissenschaft betreiben',
            text_titel_discr_h3 => 'Wissenschaftsphilosophische, erkenntnistheoretische und naturphilosophische Überlegungen und Hypothesen zur Grundstruktur der realen Dinge führen zu ›Neuer Physik‹',
            jump_ary => array(
-                  'OM:FrQFT:WasIstPhysik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:WasIstPhysik:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                     'OM:FrQFT:WasIstPhysik:Vortext:WarumDynamStrukt' => array( headline_text => 'Warum müssen es dynamische Strukturen sein?', headline_text_short => 'Warum müssen es dynamische Strukturen sein?'),
@@ -1712,7 +1784,7 @@
                     'OM:FrQFT:WasIstPhysik:Vortext:Symmetriebrueche-Pole-und-Wechselwirkungen' => array( headline_text => 'Symmetriebrüche, Pole und Wechselwirkungen', headline_text_short => 'Symmetriebrüche, Pole und Wechselwirkungen'),
                     'OM:FrQFT:WasIstPhysik:Vortext:Fraktales-Existenzprinzip' => array( headline_text => 'Das Existenzprinzip ist ein fraktales Prinzip', headline_text_short => 'Fraktales Existenzprinzip'),
                     'OM:FrQFT:WasIstPhysik:Vortext:Ani-Lepton' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
-                    'OM:FrQFT:WasIstPhysik:Vortext:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:WasIstPhysik:Vortext:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                 ),
          ),
   'OM:FrQFT:WieMessenWirInDerPhysik' =>
@@ -1742,7 +1814,7 @@
            text_undertitel_h2 => 'Das strukturelle und prozessuale Verständnis von Raum und Zeit im Pound-Rebka-Snider-Experiment – die formale Lösung des ›Problems der Zeit‹',
            text_titel_discr_h3 => '',
            jump_ary => array(
-                  'OM:FrQFT:ZeitAlterungFrequenz:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:FrQFT:ZeitAlterungFrequenz:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
 
                              
                     'OM:FrQFT:ZeitAlterungFrequenz:Fig-Elapson' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
@@ -1761,7 +1833,7 @@
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-KosWQGeschw' => array( headline_text => 'ZAF.Zt.4'),
                              
                   'OM:FrQFT:ZeitAlterungFrequenz:Alterung' => array( headline_text => 'Alterung und strukturierter Raum', headline_text_short => 'Alterung und strukturierter Raum'),
-                    'OM:FrQFT:ZeitAlterungFrequenz:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:FrQFT:ZeitAlterungFrequenz:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:FrQFT:ZeitAlterungFrequenz:Fig-Gekruemmter-Licht-Bewegungsraum' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-AltProZeit' => array( headline_text => 'ZAF.Alt.2'),
                     'OM:FrQFT:ZeitAlterungFrequenz:Equ-AlphaAusAltUndZeit' => array( headline_text => 'ZAF.Alt.3'),
@@ -2906,14 +2978,14 @@
            text_undertitel_h2 => 'Vereinheitlichung der Speziellen und Allgemeinen Relativitätstheorie mit der Lorentzschen Äthertheorie. Ein Schritt zu Vereinheitlichung der Physik im Rahmen der Quanten-Fluss-Theorie',
            //text_titel_discr_h3 => 'X',
            jump_ary => array(
-                  'OM:VRT:Vereinheitlichung-RT-LET:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+                  'OM:VRT:Vereinheitlichung-RT-LET:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), LiveAni_init => ($FrQFT_g_LiveAni_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
                              
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Philosophie-der-Lichtuhr' => array( headline_text => 'Philosophie der Lichtuhr', headline_text_short => 'Philosophie der Lichtuhr'),
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Loesung-des-Problems-der-Zeit' => array( headline_text => 'Lösung des ›Problems der Zeit‹', headline_text_short => 'Lösung des ›Problems der Zeit‹'),
                     'OM:VRT:Vereinheitlichung-RT-LET:Fig-Elapson' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx), headline_text_short => 'Abbildung '.($FrQFT_g_Fig_idx)),
-                    'OM:VRT:Vereinheitlichung-RT-LET:Ani-VakuumElapson' => array( headline_text => 'Animation '.(++$FrQFT_g_Ani_idx), headline_text_short => 'Animation '.($FrQFT_g_Ani_idx)),
+                    'OM:VRT:Vereinheitlichung-RT-LET:LiveAni-VakuumElapson' => array( headline_text => '3D-Animation '.(++$FrQFT_g_LiveAni_idx)),
                     'OM:VRT:Vereinheitlichung-RT-LET:Loesung-des-Problems-der-Zeit:GedankExpErwLichtuhr' => array( headline_text => 'Gedankenexperiment der erweiterten Lichtuhr \\\\ \color{*TitleAdd}{– in der Quanten-Fluss-Theorie}', headline_text_short => 'Gedankenexperiment der erweiterten Lichtuhr‹'),
                              
                   'OM:VRT:Vereinheitlichung-RT-LET:Relativistisches-Licht-Materie-Medium' => array( headline_text => 'Relativistisches Licht-Materie-Medium', headline_text_short => 'Relativistisches Licht-Materie-Medium'),
@@ -3142,11 +3214,17 @@
     echo '    <title>'.(To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][titel])).'</title>'."\n";
     echo ''."\n";
     echo '    <meta http-equiv="content-type" content="text/html; charset=UTF-8">'."\n";
-    echo '    <meta name="description"        content="'.(To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][description])).'">'."\n";
-    echo '    <meta name="keywords"           content="'.(To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][keywords])).'">'."\n";
+    // #: "htmlspecialchars( strip_tags( ...))" - "description"/"keywords" are plain-text meta
+    // attributes (no HTML markup makes sense in a search-result snippet), but "To_f_Text_replace_html"
+    // can return real markup here (e.g. "\jump{...}{...}" -> "<a href=\"...\">", "\color{...}{...}"
+    // -> "<span style=\"...\">") - without stripping/escaping, a quote in that markup (or in the raw
+    // authored text) would end the "content" attribute early and spill the rest into the page head,
+    // the same bug class already found and fixed for link hints/footnotes ("To_f_hint_attr_html").
+    echo '    <meta name="description"        content="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][description])), ENT_QUOTES, 'UTF-8').'">'."\n";
+    echo '    <meta name="keywords"           content="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][keywords])), ENT_QUOTES, 'UTF-8').'">'."\n";
     echo '    <meta name="author"             content="Wolfgang Huss, info@nsosp.org">'."\n";
     echo '    <meta name="DC.Publisher"       content="MEDIA LINE DIGITAL e.K., info@media-line-digital.de">'."\n";
-    echo '    <meta name="DC.Date"            content="2026-10-04T15:00+01:00"><!-- Zeitstempel Beispiel: 01.08.2001, 12:00 Uhr, +1 Std. zu Greenwich -->'."\n";
+    echo '    <meta name="DC.Date"            content="2026-12-03T10:00+01:00"><!-- Zeitstempel Beispiel: 01.08.2001, 12:00 Uhr, +1 Std. zu Greenwich -->'."\n";
     echo '    <meta name="DC.Identifier"      content="'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" scheme="DCTERMS.URI">'."\n";
     echo '    <meta rel="canonical"           href="'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" />'."\n";
     echo '    <meta name="DC.Language"        content="de">'."\n";
@@ -3222,7 +3300,7 @@
     //echo '        </p>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '        <p align="left" style="margin-bottom: 4px;">'."\n";
-      echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" border="0" alt="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt]).'"> </a>'."\n";
+      echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '        </p>'."\n";
       echo '        <p class="navigation-extra-text" align="left">'."\n";
       echo '          '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3291,7 +3369,7 @@
     echo '            <td>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '              <p align="left" style="margin-top: 16px; margin-bottom: -4px;">'."\n";
-      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" border="0" alt="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt]).'"> </a>'."\n";
+      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '              </p>'."\n";
       echo '              <p class="footer-extra-text">'."\n";
       echo '                '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3316,7 +3394,7 @@
     echo '          <li>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '              <p class="footer-extra-text" style="margin-top: 16px; margin-bottom: -4px;">'."\n";
-      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" border="0" alt="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt]).'"> </a>'."\n";
+      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '              </p>'."\n";
       echo '              <p class="footer-extra-text">'."\n";
       echo '                '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3337,11 +3415,11 @@
     echo '        </ul>'."\n";
     echo '        </div>'."\n";
     echo '        <p align="center">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:CopyrightLizenz:Inhalt">© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0</a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:CopyrightLizenz:Inhalt"'.To_f_hint_attr_html( 'Lizenz des Inhalts: Creative Commons Namensnennung – Keine Bearbeitungen 4.0 International. Details im Impressum.').'>© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
     echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten">Impressum</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
-    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases/tag/v9.46.1-d20261004-t1600" target="_blank">v9.46.1</a>'."\n";
+    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases/tag/v9.47-d20261203-t1000" target="_blank"'.To_f_hint_attr_html( 'Version 9.47 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47</a>'."\n";
     echo '        </p>'."\n";
     echo '      </div>'."\n";
     echo ''."\n";
@@ -3373,7 +3451,7 @@
     echo $offset.'    </colgroup>'."\n";
     echo $offset.'    <tr'.((array_key_exists( header_pict_bgcolor, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) ? ' bgcolor="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_bgcolor]).'"' : '').'>'."\n";
     echo $offset.'      <td align="center" valign="middle">'."\n";
-    echo $offset.'        <img class="print-header-image" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_name]).'" width="'.((array_key_exists( header_pict_width, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) ? $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_width] : '930').'" height="'.((array_key_exists( header_pict_height, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) ? $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_height] : '134').'" border="0" alt="'.(To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_alt])).'"><br>'."\n";
+    echo $offset.'        <img class="print-header-image" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_name]).'" width="'.((array_key_exists( header_pict_width, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) ? $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_width] : '930').'" height="'.((array_key_exists( header_pict_height, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) ? $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_height] : '134').'" border="0" alt="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][header_pict_alt])), ENT_QUOTES, 'UTF-8').'"><br>'."\n";
     echo $offset.'      </td>'."\n";
     echo $offset.'    </tr>'."\n";
     echo $offset.'    <tr class="header-links">'."\n";
@@ -3497,7 +3575,7 @@
     echo $offset.''."\n";
     echo $offset.'    <br>'."\n";
     echo $offset.'    <p>'."\n";
-    echo $offset.'      Stand 04. Oktober 2026, 15:00 CET.'."\n";
+    echo $offset.'      Stand 03. Dezember 2026, 10:00 CET.'."\n";
     echo $offset.'    </p>'."\n";
     echo $offset.'    <br>'."\n";
     echo $offset.'    <ul class="content-archive-list">'."\n";
@@ -3508,12 +3586,12 @@
     echo $offset.'        </p>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'      <li>'."\n";
-    echo $offset.'        <a target="_blank" href="http://web.archive.org/save/'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" title="WayBack Machine – permanenten Link auf Webseiten-Kopie erstellen" style="display: inline-block;">'."\n";
+    echo $offset.'        <a target="_blank" href="http://web.archive.org/save/'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'"'.To_f_hint_attr_html( 'WayBack Machine – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
     echo $offset.'          <img src="'.$Glo_PathRel_back.'../share/images/Archive/logo_wayback_210x77.png" width="120" height="44" border="0" alt="Logo Wayback Machine">'."\n";
     echo $offset.'        </a>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'      <li>'."\n";
-    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'?openAll" title="archive.today – permanenten Link auf Webseiten-Kopie erstellen" style="display: inline-block;">'."\n";
+    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'?openAll"'.To_f_hint_attr_html( 'archive.today – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
     echo $offset.'          <div>'."\n";
     echo $offset.'            <table style="margin: 0;">'."\n";
     echo $offset.'              <tr><td><div class="main-archive-today" style="text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.1em;">archive.today</div></td></tr>'."\n";

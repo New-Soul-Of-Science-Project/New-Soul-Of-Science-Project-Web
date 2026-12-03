@@ -206,7 +206,7 @@
                     ''))),
                   array( 'equations',
                     array( equ_text_std => 'OT.KonO.NE', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
-                      array( display => 'on',  latex => '{  *( \forall a \in \mathbb{R}  *) *( \forall c_{1},c_{2},\cdots \in \mathbb{R} *) *[  a  =  \cdots \, *o( -2 *o) a *o( -2 *o) a \\\ \qquad\qquad\qquad\qquad\qquad\;\;\;\, *o( -2 *o) {*a*} \\\ \qquad\qquad\qquad\qquad\qquad\;\;\;\, *o( -2 *o) {c_{1}} *o( -2 *o) {c_{2}} *o( -2 *o) \cdots  *]  }'),
+                      array( display => 'on',  latex => '{  \, *( \forall a \in \mathbb{R}  *) *( \forall c_{1},c_{2},\cdots \in \mathbb{R} *) \\\ *[  a  =  \cdots \, *o( -2 *o) a *o( -2 *o) a *o( -2 *o) \boldsymbol{a} *o( -2 *o) {c_{1}} *o( -2 *o) {c_{2}} *o( -2 *o) \cdots  *]  }'),
                     ))),
                   array( 'text', array( text => array(
                     'Auf der rechten Seite von \lm{ a } existiert immer das gleiche neutrales Element \lm{ a }'."\n".

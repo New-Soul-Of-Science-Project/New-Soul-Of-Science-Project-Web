@@ -444,9 +444,9 @@
                       ''))),
                   array( 'equations',
                     array( equ_text_std => 'BO.Ein.IM', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
-                      array( display => 'off', latex => '{  *( \forall a \in \mathbb{U}^{i} *) *[ -a  =  \begin{cases}  a^{-}  &  \text{ falls } a \in \mathbb{U} \setminus *\{ \varnothing *\}  \\\\  a  &  \text{ falls } a = \varnothing  \\\\  \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{-}  \end{cases} *]  }'),
-                      array( display => 'on',  latex => '{  *( \forall a \in \mathbb{U}^{i} *) *[ -a  =  \begin{cases}  a  &  \text{ falls } a = \varnothing \\\\ \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{i} \setminus *\{ \varnothing *\}  \end{cases} *]  }',
-                                    latex_if_visible => '{  \Leftrightarrow  *( \forall a \in \mathbb{U}^{i} *) *[ -a  =  \begin{cases}  a  &  \text{ falls } a = \varnothing \\\\ \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{i} \setminus *\{ \varnothing *\}  \end{cases} *]  }'),
+                      array( display => 'off', latex => '{  *( \forall a \in \mathbb{U}^{i} *) *[  -a  =  \begin{cases}  a^{-}  &  \text{ falls } a \in \mathbb{U} \setminus *\{ \varnothing *\}  \\\\  a  &  \text{ falls } a = \varnothing  \\\\  \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{-}  \end{cases}  *]  }'),
+                      array( display => 'on',  latex => '{  *( \forall a \in \mathbb{U}^{i} *) *[  -a  =  \begin{cases}  a  &  \text{ falls } a = \varnothing \\\\ \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{i} \setminus *\{ \varnothing *\}  \end{cases}  *]  }',
+                                    latex_if_visible => '{  \Leftrightarrow  *( \forall a \in \mathbb{U}^{i} *) *[  -a  =  \begin{cases}  a  &  \text{ falls } a = \varnothing \\\\ \mathbb{U} \setminus a  &  \text{ falls } a \in \mathbb{U}^{i} \setminus *\{ \varnothing *\}  \end{cases}  *]  }'),
                     ))),
                   array( 'text', array( Shape  => 'derivation', text => array(
                       'Alle negierten integrierten Mengen sind wieder integrierte Mengen:'."\n".
@@ -866,9 +866,9 @@
                   array( 'equations',
                     array( equ_text_std => 'BO.Ein.FA', equ_autonum_reset => true, latex_tech => 'MathJax', equ_list => array(
                       array( display => 'on',  latex => '{  -n  :=  \mathbb{U} \setminus n  =  \mathbb{U} \setminus *\{ 0, 1, \cdots , n - 1 *\}  }',
-                                          /* label_name => 'OM:BiOrd:Einleitung:Vortext:Equ-ninus-n', */label_text => '\jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-n}', label_incr => false),
-                      array( display => 'on',  latex => '{  -ω  :=  \mathbb{U} \setminus ω  =  \mathbb{U} \setminus \mathbb{N} \\\ \qquad\qquad\qquad\;  =  \mathbb{U} \setminus *\{ 0, 1, 2, 3, \cdots *\}  }',
-                                          /* label_name => 'OM:BiOrd:Einleitung:Vortext:Equ-minus-Omega', */label_text => '\jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-Omega}', label_incr => false),
+                                          label_text => '\jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-n}', label_incr => false),
+                      array( display => 'on',  latex => '{  -ω  :=  \mathbb{U} \setminus ω  =  \mathbb{U} \setminus \mathbb{N} \\\ \qquad\qquad\qquad\;\;\;  =  \mathbb{U} \setminus *\{ 0, 1, 2, 3, \cdots *\}  }',
+                                          label_text => '\jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-Omega}', label_incr => false),
                     ))),
                   array( 'text', array( text => array(
                     'Wir können am Übergang von \jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-n} zu \jumpname{OM:BiOrd:Einleitung:Vortext:Equ-minus-Omega}'."\n".

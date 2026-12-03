@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Wie lang ist der Moment in Zenons Pfeilflug? – Superial-Zahlen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="stylesheet" href="../../../share/js/reveal/dist/reset.css">
+<link rel="stylesheet" href="../../../share/js/reveal/dist/reveal.css">
+<!-- #: Gleiche Google-Fonts-Einbindung wie die Hauptseite (share/php/NSOSP.php) - ohne das fehlten
+     die kursiven/fetten Schriftschnitte von Open Sans komplett, der Browser fiel auf eine
+     System-Schrift ohne echtes Kursiv zurück. -->
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="Superial-Zahlen-Theme-v1.css?v=5">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Folie 1: Titelblatt -->
+    <section class="cover cover-title" data-title="Titelblatt">
+      <div class="mw-cover-header">
+        <div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div>
+      </div>
+      <div class="mw-cover-sub">Menschlich Wirtschaften eG</div>
+      <h1 class="mw-cover-maintitle">Akademie</h1>
+      <div class="mw-cover-eyebrow">Mathematik</div>
+      <div class="mw-cover-talk">
+        <p class="mw-cover-kicker"><em>Vortragsreihe</em></p>
+        <p class="mw-cover-series">Superial-Zahlen – Einführung</p>
+        <p class="mw-cover-desc">Die Zahlentheorie der Analysis – mit Primzahlen ins Unendliche</p>
+      </div>
+    </section>
+
+    <!-- Folie 2: Vortragstitel -->
+    <section class="cover cover-talk" data-title="Vortragstitel">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Mathematik</div></div></div>
+      <h1 style="margin-top: -1.8em;">Wie lang ist der Moment in Zenons Pfeilflug?</h1>
+      <p style="font-weight: 300; font-size: 1.3475em;">
+        Eine Reise vom Gedankenexperiment zur Struktur des Raums und
+        <br>
+        zur Mathematik des Aktual-Unendlichen
+      </p>
+      <div class="mw-talk-title">
+        <p class="mw-talk-kicker"><em>Vortragsreihe</em></p>
+        <p class="mw-talk-series">Superial-Zahlen – Einführung</p>
+        <p class="mw-talk-desc">Die Zahlentheorie der Analysis – mit Primzahlen ins Unendliche
+          <br>
+          <em>Teil 2 – Philosophischer Einstieg</em>
+        </p>
+      </div>
+      <p class="mw-byline" style="margin-top: 100px;">Vortrag und Dialog – <em>Wolfgang Huß, November 2026</em></p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Ein Pfeil fliegt durch die Luft. Wir sehen ihn, wir können ihn messen, wir können seine Flugbahn berechnen. Und doch steckt in dieser alltäglichen Bewegung eine Frage, an der Philosophen und Mathematiker seit zweieinhalbtausend Jahren arbeiten: Wie lang ist ein einzelner Augenblick seines Fluges?
+        <span class="notes-gap"></span>
+        Heute begeben wir uns auf eine Reise: von einem Gedankenexperiment der Antike über die Frage, woraus Raum und Zeit im Innersten bestehen, bis zu einer Mathematik, in der das Unendliche tatsächlich eine Rechengröße wird.“</div>
+    </section>
+
+    <!-- Folie 3: Warum mich diese Frage interessiert -->
+    <section data-title="Warum mich diese Frage interessiert">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Warum mich diese Frage interessiert</h2>
+      <p style="margin: 2em 0 0.3em 0;">Ein Moment kann nicht die Länge null haben.</p>
+      <p style="margin: 0.3em 0 0 0;">Wie ist es dann?</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Woraus ist unsere Welt im Innersten gebaut?</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Auf Zenons Gedanken bin ich durch das Buch von David Foster Wallace über das Unendliche gestoßen, „Die Entdeckung des Unendlichen“. Solche Fragen faszinieren mich, ebenso wie ihre klaren Antworten: Ein Moment kann nicht eine Länge von null haben, denn das ergibt keinen Sinn.
+        <span class="notes-gap"></span>
+        Daraus entspringt die Folgefrage: Wie ist es denn dann? Oder: Wie kann es denn sein?
+        <span class="notes-gap"></span>
+        Diese Frage führt von einem Pfeil in der Luft bis zur Grundstruktur unserer Geometrie, und damit zu der Frage, woraus unsere Welt im Innersten gebaut ist.“</div>
+    </section>
+
+    <!-- Folie 4: Der fliegende Pfeil des Zenon -->
+    <section data-title="Der fliegende Pfeil des Zenon">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Der fliegende Pfeil des Zenon von Elea</h2>
+      <p style="margin: 2em 0 0.3em 0;">Ein Pfeil fliegt.</p>
+      <p style="margin: 0.3em 0;">In jedem einzelnen Augenblick nimmt er genau einen Ort ein.</p>
+      <p style="margin: 0.3em 0;">Dort ruht er, denken wir.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Kann das sein?</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 1em;">Wo steckt dann die Bewegung?</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>
+        „Zenon von Elea, Schüler des Parmenides, stellt sich vor, wir halten die Zeit an. In diesem Augenblick befindet sich der Pfeil an genau einem Ort. Er nimmt dort genau den Raum ein, der seiner Länge entspricht, nicht mehr und nicht weniger. Etwas, das genau an einem Ort ist, bewegt sich in diesem Augenblick nicht.
+        <span class="notes-gap"></span>
+        Das gilt für jeden Augenblick des Fluges. Der ganze Flug besteht aber aus nichts anderem als aus solchen Augenblicken. Wie kann aus lauter Ruhe Bewegung entstehen?
+        <span class="notes-gap"></span>
+        Beachten wir: Zenon bestreitet nicht, dass Pfeile fliegen. Er zeigt, dass unser Verständnis von Augenblick und Bewegung etwas Wesentliches offenlässt.“</div>
+    </section>
+
+    <!-- Folie 5: Der Pfeil im Zeitfenster -->
+    <section data-title="Der Pfeil im Zeitfenster">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Der Pfeil im Zeitfenster</h2>
+      <div id="arrow-animation" style="width: 1500px; height: 680px; box-sizing: border-box; border-radius: 8px; margin: 0.2em auto 0 auto; position: relative; overflow: hidden;"></div>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Hier fliegt der Pfeil in Zeitlupe, mit einer berechneten Flugbahn: mit Schwerkraft, leichtem Luftwiderstand und einer Geschwindigkeit von gut fünfzig Metern pro Sekunde.
+        <span class="notes-gap"></span>
+        Wir betrachten den Pfeil in einem Zeitfenster. Bei drei hundertstel Sekunden sehen wir den Pfeil zusätzlich an allen Orten, die er in diesem Fenster durchlaufen hat. Die rote Linie misst diesen Weg, hier etwa anderthalb Meter. Weg geteilt durch Zeit ergibt die Geschwindigkeit.
+        <span class="notes-gap"></span>
+        Verkürzen wir das Zeitfenster, wird auch der Weg kürzer, aber der Quotient bleibt nahezu derselbe. Das ist die Idee der Geschwindigkeit in einem Augenblick.
+        <span class="notes-gap"></span>
+        Lassen wir das Zeitfenster auf null schrumpfen, bleibt vom Fenster nichts übrig. Der Pfeil ist nur noch an einem Ort, der Weg ist null, die Zeit ist null, und die Geschwindigkeit wäre null durch null. Das lässt sich nicht bestimmen. Genau das ist Zenons Pfeil: Ein Moment ohne Dauer kennt keine Bewegung, und ein Moment mit Dauer ist nicht mehr nur ein Moment.
+        <span class="notes-gap"></span>
+        Im Räumlichen würde jeder sofort sagen, dass eine Ausdehnung von null keinen Sinn macht und so etwas kein Pfeil sein kann. Im Zeitlichen begehen wir aufgrund unserer gewohnten Ideenwelt diesen Fehler.
+        <span class="notes-gap"></span>
+        Naturphilosophisch und physikalisch ist auch zu vermuten, dass dies mit der Heisenbergschen Unschärferelation zusammenhängt.
+        Die Unschärfe kann als Ausdruck des räumlichen und zeitlichen Zusammenhangs der Schritte oder Etappen im Flug und mit
+        der kontextualen Umgebung verstanden werden.
+        <span class="notes-gap"></span>
+        Wie lang darf oder muss der Moment also sein?“</div>
+    </section>
+
+    <!-- Folie 6: Achilles und die Schildkröte -->
+    <section data-title="Achilles und die Schildkröte">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Achilles und die Schildkröte</h2>
+      <p style="margin: 2em 0 0.3em 0;">Achilles ist schneller als die Schildkröte.</p>
+      <p style="margin: 0.3em 0;">Er gibt ihr einen Vorsprung.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Wir wissen: Er überholt sie. Aber wie ist das möglich?</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Hier schlägt Zenon aus der anderen Richtung zu. Achilles läuft schneller als die Schildkröte, gibt ihr aber einen Vorsprung. Ein Rennen, dessen Ausgang wir aus Erfahrung kennen: Er überholt sie.
+        <span class="notes-gap"></span>
+        Zenon fragt nicht, ob er sie überholt, sondern wie das möglich ist. Schauen wir uns an, was dabei geschieht.“</div>
+    </section>
+
+    <!-- Folie 7: Die Etappen -->
+    <section data-title="Die Etappen">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Die Etappen</h2>
+      <div id="achilles-animation" style="width: 1500px; height: 680px; box-sizing: border-box; border-radius: 8px; margin: 0.2em auto 0 auto; position: relative; overflow: hidden;"></div>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„So erzählt Zenon das Rennen. Achilles läuft los, zum Startpunkt der Schildkröte. Bis er dort ankommt, ist die Schildkröte ein Stück weiter. Das ist die erste Etappe.
+        <span class="notes-gap"></span>
+        Dann läuft Achilles zu dem Punkt, an dem die Schildkröte jetzt ist. Bis er dort ankommt, ist sie wieder ein Stück weiter. Das ist die zweite Etappe, und so geht es immer weiter.
+        <span class="notes-gap"></span>
+        Jede Etappe ist nur noch halb so lang wie die vorige, und sie ist auch nur noch halb so schnell vorbei. Damit wir weiter etwas sehen, zoomt die Kamera mit. Wie weit wir auch hineinzoomen: Es bleibt immer ein Rest, und es kommt immer eine weitere Etappe.
+        <span class="notes-gap"></span>
+        Wir können nicht sagen, welche die letzte Etappe ist. Es gibt keine.
+        <span class="notes-gap"></span>
+        Dabei wird etwas offensichtlich: Der Lauf von Achilles und der Schildkröte durchläuft im Grunde alle möglichen Bruchfaktoren der Orte und Abstände. Bei der Hälfte sind es Zweierpotenzen im Nenner, bei einem Drittel Dreierpotenzen, bei einem Zehntel Zweier- und Fünferpotenzen. Das ist ein erster Hinweis auf die Teilungsstruktur der Geometrie, die dahintersteckt. Wir vertiefen und formalisieren sie im weiteren Verlauf.“</div>
+    </section>
+
+    <!-- Folie 8: Und doch überholt er sie -->
+    <section data-title="Und doch überholt er sie">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Und doch überholt er sie</h2>
+      <p style="margin: 2em 0 0.3em 0;">Achilles: 10 Meter in der Sekunde. Die Schildkröte: 5 Meter in der Sekunde.</p>
+      <p style="margin: 0.3em 0;">Vorsprung: 100 Meter.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Nach 20 Sekunden, bei 200 Metern, hat er sie eingeholt.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Rechnen wir einfach nach. Achilles holt in jeder Sekunde fünf Meter auf. Für die hundert Meter Vorsprung braucht er also zwanzig Sekunden, und in dieser Zeit läuft er zweihundert Meter.
+        <span class="notes-gap"></span>
+        In diesen zwanzig Sekunden und auf diesen zweihundert Metern liegen alle Etappen, die wir eben gesehen haben. Unendlich viele davon passen in eine endliche Strecke und eine endliche Zeit. Wie kann das sein?“</div>
+    </section>
+
+    <!-- Folie 9: Aristoteles: Ein Ende ohne Ende -->
+    <section data-title="Aristoteles: Ein Ende ohne Ende">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Aristoteles: Ein Ende ohne Ende</h2>
+      <p style="margin: 2em 0 0.3em 0;">Teilen ist ein Prozess ohne Ende.</p>
+      <p style="margin: 0.3em 0;">Das Unendliche gibt es nur als Möglichkeit, nie als fertiges Ganzes.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Potentielles Unendlich</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Die erste große Antwort stammt von Aristoteles. Man kann eine Strecke immer weiter teilen, aber man hat nie unendlich viele Teile zugleich vor sich. Das Unendliche besteht für ihn nur als Möglichkeit, als ein Vorgang, der nie zu Ende kommt.
+        <span class="notes-gap"></span>
+        Das nennen wir potentielles Unendlich. Es erlaubt, mit der unendlichen Teilbarkeit zu leben, ohne ein fertig vorhandenes unendliches Ganzes anzunehmen.
+        <span class="notes-gap"></span>
+        Diese Auffassung hat die Mathematik über zweitausend Jahre geprägt.“</div>
+    </section>
+
+    <!-- Folie 10: Der Grenzwert -->
+    <section data-title="Der Grenzwert">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Der Grenzwert</h2>
+      <p style="text-align: center; margin: 1.6em 0 0.8em 0; font-size: 1.4em;"><span class="mjx-pending mjx-pending-display">\[ \frac{1}{2}  \;\;+\;\;  \frac{1}{4}  \;\;+\;\;  \frac{1}{8}  \;\;+\;\;  \ldots  \;\;\;=\;\;\;  1 \]</span></p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Unendlich viele Etappen, endliche Zeit.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Die Analysis hat Zenons Achilles-Rätsel mathematisch gelöst. Die Etappen werden immer kürzer: erst die Hälfte der zweihundert Meter, dann ein Viertel, dann ein Achtel. Die Eins steht für die ganze Strecke. Fügt man alle zusammen, nähert sich die Summe immer mehr dem Wert eins, ohne ihn je zu überschreiten.
+        <span class="notes-gap"></span>
+        Diesen Wert nennen wir den Grenzwert. Mit ihm lässt sich zeigen: Achilles überholt die Schildkröte nach endlicher Zeit. Die unendlich vielen Etappen ergeben zusammen eine endliche Strecke und eine endliche Zeit.“</div>
+    </section>
+
+    <!-- Folie 11: Was offen bleibt -->
+    <section data-title="Was offen bleibt">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Was offen bleibt</h2>
+      <p style="margin: 2em 0 0.3em 0;">Die Analysis rechnet richtig.</p>
+      <p style="margin: 0.3em 0;">Aber was ist ein Augenblick?</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Rechnen ist nicht Erklären.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Die Rechnung stimmt, und sie hat die Naturwissenschaft zweihundert Jahre lang getragen. Aber sie beantwortet nicht die Frage, die Zenon gestellt hat.
+        <span class="notes-gap"></span>
+        Sie sagt uns, wohin die Summe strebt, nicht, woraus eine Strecke oder ein Augenblick besteht. Das ist der Unterschied zwischen Rechnen und Erklären.
+        <span class="notes-gap"></span>
+        David Foster Wallace fasst die Schwierigkeit so zusammen: Die meisten dieser Probleme sind entstanden, weil niemand die Arithmetik des Unendlichen verstanden hatte. Genau hier setzen wir an.“</div>
+    </section>
+
+    <!-- Folie 12: Was die Erzählung zeigt -->
+    <section data-title="Was die Erzählung zeigt">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Was die Erzählung zeigt</h2>
+      <p style="margin: 2em 0 0.3em 0;">Mit der Hälfte: <span class="mjx-pending">\( 2,\; 2^{2},\; 2^{3},\; \ldots \)</span></p>
+      <p style="margin: 0.3em 0;">Mit einem Drittel: <span class="mjx-pending">\( 3,\; 3^{2},\; 3^{3},\; \ldots \)</span></p>
+      <p style="margin: 0.3em 0;">Mit einem Sechstel: <span class="mjx-pending">\( 2^{a} \cdot 3^{b} \)</span> mit beliebigen natürlichen Zahlen <span class="mjx-pending">\( a \)</span> und <span class="mjx-pending">\( b \)</span>.</p>
+      <p style="margin: 1.5em 0 0.3em 0;">Kein endlicher Exponent umfasst alle. Die Hülle aller Exponenten drückt erst <span class="mjx-pending">\( \upomega \)</span> aus:</p>
+      <p style="text-align: center; margin: 1.5em 0;"><span class="mjx-pending mjx-pending-display">\[ 2^{\upomega} \cdot 3^{\upomega} \cdot 5^{\upomega} \cdot 7^{\upomega} \cdot \ldots \]</span></p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schauen wir noch einmal auf die Brüche. Läuft die Schildkröte halb so schnell, so zeigt das Rennen Teile durch jede Potenz von zwei. Bei einem Drittel sind es die Potenzen von drei, und bei einem Sechstel beide zusammen.
+        <span class="notes-gap"></span>
+        Das Verhältnis der Geschwindigkeiten können wir frei wählen. Also muss die Strecke durch jede Primzahl, durch jede ihrer Potenzen und durch alle ihre Kombinationen teilbar sein, ohne dass die Teilung je endet.
+        <span class="notes-gap"></span>
+        Jeder einzelne Teil hat endliche Exponenten. Aber kein endlicher Exponent ist groß genug, um alle zu umfassen. Um die Hülle aller Exponenten auszudrücken, führe ich deshalb ω ein, den griechischen Buchstaben Omega. Er steht für das Unendliche, das nach allen natürlichen Zahlen 1, 2, 3 und so weiter kommt.
+        <span class="notes-gap"></span>
+        Wichtig ist, wo das ω steht: im Exponenten. Der Exponent sagt, wie oft eine Primzahl als Faktor enthalten ist. In der Mathematik heißt das die p-adische Bewertung. Geben wir jeder Primzahl den Exponenten ω, so enthält dieses Primexponentenprodukt alle Teilungen zugleich.“</div>
+    </section>
+
+    <!-- Folie 13: Wie weit reicht diese Teilung? -->
+    <section data-title="Wie weit reicht diese Teilung?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Wie weit reicht diese Teilung?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Diese Zahl nennen wir das Superial <span class="mjx-pending">\( \s \)</span>:</p>
+      <p style="text-align: center; margin: 1.2em 0;"><span class="mjx-pending mjx-pending-display">\[ \s  \;\;\;:=\;\;\;  2^{\upomega} \cdot 3^{\upomega} \cdot 5^{\upomega} \cdot 7^{\upomega} \cdot \ldots \]</span></p>
+      <p style="margin: 1.2em 0 0.3em 0;">Es wird sich herausstellen, dass diese Teilung viel weiter reicht, als naiv zu vermuten ist:</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Mit unendlich großen Exponenten umfasst diese Teilung alle Radikale, alle Radikalformen und sogar alle reell algebraischen Zahlen.</p>
+      <p style="margin: 2em 0 0.3em 0;">Dafür gibt es Beweise, die ich in späteren Vorträgen gerne zeige.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Diese eine Zahl enthält alle Teilungen, die wir gesehen haben: jede Primzahl mit dem Exponenten ω. Wir nennen sie das Superial und schreiben dafür s.
+        <span class="notes-gap"></span>
+        Es wird sich herausstellen, dass diese Teilung viel weiter reicht, als naiv zu vermuten ist. Sie umfasst alle Radikale, also zum Beispiel die Wurzel aus zwei, alle Radikalformen und sogar alle reell algebraischen Zahlen.
+        <span class="notes-gap"></span>
+        Dafür gibt es Beweise, die ich gerne in späteren Vorträgen zeige: in einem zum Überrationalitätsbeweis und in einem zur Algebraischen-Koeffizienten-Vermutung.“</div>
+    </section>
+
+    <!-- Folie 14: Welche Unendlichkeit ist s? -->
+    <section data-title="Welche Unendlichkeit ist s?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Welche Unendlichkeit ist <span class="mjx-pending">\( \s \)</span>?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Kein endlos wachsender Vorgang; sondern eine unendlich große Zahl, mit der wir rechnen.</p>
+      <p style="margin: 0.3em 0;"><span class="mjx-pending">\( \s \)</span> ist durch jede natürliche Zahl teilbar, und das beliebig endlich oft.</p>
+      <p style="margin: 0.3em 0;">Hypothese: Die Anzahl der unendlich kleinen Schritte ist <span class="mjx-pending">\( a \cdot \s \)</span>, ihre Größe ist <span class="mjx-pending">\( \frac{ 1 }{ \s } = \s^{-1} \)</span>.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">
+        <span class="mjx-pending">\( \s \)</span> ist aktual unendlich groß, superial.
+        <br>
+        <span class="mjx-pending">\( \s^{-1} \)</span> ist infinitesimal.
+      </p>
+      <p style="margin: 1.5em 0 0.3em 0;">
+        Die wie gewünscht teilbare Strecke <span class="mjx-pending">\( a \)</span> wird dann in <span class="mjx-pending">\( a \cdot \s \)</span> Schritten der Größe <span class="mjx-pending">\( \s^{-1} \)</span> zurückgelegt:
+      </p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ a  \;\;\;=\;\;\;  (a \cdot \s) \cdot \s^{-1} \]</span>
+      </p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Was für eine Unendlichkeit ist das? Aristoteles kennt nur das potentielle Unendliche, einen Vorgang, der nie zu Ende kommt. Das Superial s ist etwas anderes. Es ist eine unendlich große Zahl, die wir als Ganzes hinschreiben und mit der wir rechnen. Das nennen wir aktual unendlich groß, superial. Sein Kehrwert <span class="mjx-pending">\( \s^{-1} \)</span> ist infinitesimal: kleiner als jede positive reelle Zahl und doch nicht null.
+        <span class="notes-gap"></span>
+        Weil jede Primzahl in s mit dem Exponenten ω enthalten ist, ist s durch jede natürliche Zahl teilbar, durch zwei, durch drei, durch sechs, und auch durch jede ihrer endlichen Potenzen, also beliebig endlich oft. Jede Teilung, die in unseren Rennen vorkam, steckt schon darin.
+        <span class="notes-gap"></span>
+        Ich stelle dazu eine Hypothese auf. Hinter den endlichen Etappen des Rennens liegen unendlich kleine Schritte. Ihre Anzahl ist a mal s, mit einem reell algebraischen Faktor a. Ihre normierte Größe ist <span class="mjx-pending">\( \s^{-1} \)</span>. So wird eine Strecke der Länge a in a mal s Schritten der Größe <span class="mjx-pending">\( \s^{-1} \)</span> zurückgelegt. Zusammen ergibt das wieder genau a. Was dieses s alles leistet, entwickeln wir im weiteren Verlauf.“</div>
+    </section>
+
+    <!-- Folie 15: Wie baut man eine Linie aus Punkten? -->
+    <section data-title="Wie baut man eine Linie aus Punkten?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Wie baut man eine Linie aus Punkten?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Der Pfeil: ein Augenblick ohne Dauer.</p>
+      <p style="margin: 0.3em 0;">Achilles: eine Strecke, die sich ohne Ende teilen lässt.</p>
+      <p style="margin: 0.3em 0;">Ein Punkt hat keine Ausdehnung.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Wie kann aus Punkten eine Linie werden?</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schnell ist gesagt: Eine Linie besteht aus unendlich vielen Punkten. Doch ein Punkt hat keine Ausdehnung. Legen wir einen neben den anderen, so kommen wir keinen Schritt voran, denn zwischen zwei verschiedenen Punkten liegen immer weitere Punkte.
+        <span class="notes-gap"></span>
+        Das ist dieselbe Frage, die hinter unseren beiden Rätseln steht, hinter dem Pfeil und hinter Achilles. Woraus besteht eine Strecke, woraus eine Zeitspanne?
+        <span class="notes-gap"></span>
+        Stapeln hilft also nicht. Wir gehen den umgekehrten Weg: Wir beginnen mit der Strecke Eins und teilen sie.“</div>
+    </section>
+
+    <!-- Folie 16: Die Halbierung -->
+    <section data-title="Die Halbierung">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Die Halbierung</h2>
+      <p style="margin: 0 0 1.5em 0;">Wir halbieren die Strecke Eins, dann jeden Teil: <span class="mjx-pending">\( 2,\; 2^{2},\; 2^{3},\; 2^{4},\; \ldots \)</span> Teile.</p>
+      <svg viewBox="0 0 1600 370" role="img" aria-label="Die Strecke von 0 bis 1, fortgesetzt halbiert" style="display: block; width: 1500px; height: auto; margin: 0 auto; font-size: 22px; text-anchor: middle;">
+        <line x1="80" y1="14" x2="1520" y2="14" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="3" x2="80" y2="25" stroke="#333" stroke-width="4"/><text x="80" y="50" fill="#333">0</text>
+        <line x1="1520" y1="3" x2="1520" y2="25" stroke="#333" stroke-width="4"/><text x="1520" y="50" fill="#333">1</text>
+        <line x1="80" y1="86" x2="1520" y2="86" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="75" x2="80" y2="97" stroke="#333" stroke-width="4"/><text x="80" y="122" fill="#333">0</text>
+        <line x1="800" y1="75" x2="800" y2="97" stroke="#4a7a3a" stroke-width="4"/><text x="800" y="118" fill="#4a7a3a">1</text><line x1="786" y1="124" x2="814" y2="124" stroke="#4a7a3a" stroke-width="2"/><text x="800" y="145" fill="#4a7a3a">2</text>
+        <line x1="1520" y1="75" x2="1520" y2="97" stroke="#333" stroke-width="4"/><text x="1520" y="122" fill="#333">1</text>
+        <line x1="80" y1="158" x2="1520" y2="158" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="147" x2="80" y2="169" stroke="#333" stroke-width="4"/><text x="80" y="194" fill="#333">0</text>
+        <line x1="440" y1="147" x2="440" y2="169" stroke="#4a7a3a" stroke-width="4"/><text x="440" y="190" fill="#4a7a3a">1</text><line x1="426" y1="196" x2="454" y2="196" stroke="#4a7a3a" stroke-width="2"/><text x="440" y="217" fill="#4a7a3a">4</text>
+        <line x1="800" y1="147" x2="800" y2="169" stroke="#333" stroke-width="4"/><text x="800" y="190" fill="#333">1</text><line x1="786" y1="196" x2="814" y2="196" stroke="#333" stroke-width="2"/><text x="800" y="217" fill="#333">2</text>
+        <line x1="1160" y1="147" x2="1160" y2="169" stroke="#4a7a3a" stroke-width="4"/><text x="1160" y="190" fill="#4a7a3a">3</text><line x1="1146" y1="196" x2="1174" y2="196" stroke="#4a7a3a" stroke-width="2"/><text x="1160" y="217" fill="#4a7a3a">4</text>
+        <line x1="1520" y1="147" x2="1520" y2="169" stroke="#333" stroke-width="4"/><text x="1520" y="194" fill="#333">1</text>
+        <line x1="80" y1="230" x2="1520" y2="230" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="219" x2="80" y2="241" stroke="#333" stroke-width="4"/><text x="80" y="266" fill="#333">0</text>
+        <line x1="260" y1="219" x2="260" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="260" y="262" fill="#4a7a3a">1</text><line x1="246" y1="268" x2="274" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="260" y="289" fill="#4a7a3a">8</text>
+        <line x1="440" y1="219" x2="440" y2="241" stroke="#333" stroke-width="4"/><text x="440" y="262" fill="#333">1</text><line x1="426" y1="268" x2="454" y2="268" stroke="#333" stroke-width="2"/><text x="440" y="289" fill="#333">4</text>
+        <line x1="620" y1="219" x2="620" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="620" y="262" fill="#4a7a3a">3</text><line x1="606" y1="268" x2="634" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="620" y="289" fill="#4a7a3a">8</text>
+        <line x1="800" y1="219" x2="800" y2="241" stroke="#333" stroke-width="4"/><text x="800" y="262" fill="#333">1</text><line x1="786" y1="268" x2="814" y2="268" stroke="#333" stroke-width="2"/><text x="800" y="289" fill="#333">2</text>
+        <line x1="980" y1="219" x2="980" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="980" y="262" fill="#4a7a3a">5</text><line x1="966" y1="268" x2="994" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="980" y="289" fill="#4a7a3a">8</text>
+        <line x1="1160" y1="219" x2="1160" y2="241" stroke="#333" stroke-width="4"/><text x="1160" y="262" fill="#333">3</text><line x1="1146" y1="268" x2="1174" y2="268" stroke="#333" stroke-width="2"/><text x="1160" y="289" fill="#333">4</text>
+        <line x1="1340" y1="219" x2="1340" y2="241" stroke="#4a7a3a" stroke-width="4"/><text x="1340" y="262" fill="#4a7a3a">7</text><line x1="1326" y1="268" x2="1354" y2="268" stroke="#4a7a3a" stroke-width="2"/><text x="1340" y="289" fill="#4a7a3a">8</text>
+        <line x1="1520" y1="219" x2="1520" y2="241" stroke="#333" stroke-width="4"/><text x="1520" y="266" fill="#333">1</text>
+        <line x1="80" y1="302" x2="1520" y2="302" stroke="#333" stroke-width="3"/>
+        <line x1="80" y1="291" x2="80" y2="313" stroke="#333" stroke-width="4"/><text x="80" y="338" fill="#333">0</text>
+        <line x1="170" y1="291" x2="170" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="170" y="334" fill="#4a7a3a">1</text><line x1="156" y1="340" x2="184" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="170" y="361" fill="#4a7a3a">16</text>
+        <line x1="260" y1="291" x2="260" y2="313" stroke="#333" stroke-width="4"/><text x="260" y="334" fill="#333">1</text><line x1="246" y1="340" x2="274" y2="340" stroke="#333" stroke-width="2"/><text x="260" y="361" fill="#333">8</text>
+        <line x1="350" y1="291" x2="350" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="350" y="334" fill="#4a7a3a">3</text><line x1="336" y1="340" x2="364" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="350" y="361" fill="#4a7a3a">16</text>
+        <line x1="440" y1="291" x2="440" y2="313" stroke="#333" stroke-width="4"/><text x="440" y="334" fill="#333">1</text><line x1="426" y1="340" x2="454" y2="340" stroke="#333" stroke-width="2"/><text x="440" y="361" fill="#333">4</text>
+        <line x1="530" y1="291" x2="530" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="530" y="334" fill="#4a7a3a">5</text><line x1="516" y1="340" x2="544" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="530" y="361" fill="#4a7a3a">16</text>
+        <line x1="620" y1="291" x2="620" y2="313" stroke="#333" stroke-width="4"/><text x="620" y="334" fill="#333">3</text><line x1="606" y1="340" x2="634" y2="340" stroke="#333" stroke-width="2"/><text x="620" y="361" fill="#333">8</text>
+        <line x1="710" y1="291" x2="710" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="710" y="334" fill="#4a7a3a">7</text><line x1="696" y1="340" x2="724" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="710" y="361" fill="#4a7a3a">16</text>
+        <line x1="800" y1="291" x2="800" y2="313" stroke="#333" stroke-width="4"/><text x="800" y="334" fill="#333">1</text><line x1="786" y1="340" x2="814" y2="340" stroke="#333" stroke-width="2"/><text x="800" y="361" fill="#333">2</text>
+        <line x1="890" y1="291" x2="890" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="890" y="334" fill="#4a7a3a">9</text><line x1="876" y1="340" x2="904" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="890" y="361" fill="#4a7a3a">16</text>
+        <line x1="980" y1="291" x2="980" y2="313" stroke="#333" stroke-width="4"/><text x="980" y="334" fill="#333">5</text><line x1="966" y1="340" x2="994" y2="340" stroke="#333" stroke-width="2"/><text x="980" y="361" fill="#333">8</text>
+        <line x1="1070" y1="291" x2="1070" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1070" y="334" fill="#4a7a3a">11</text><line x1="1056" y1="340" x2="1084" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1070" y="361" fill="#4a7a3a">16</text>
+        <line x1="1160" y1="291" x2="1160" y2="313" stroke="#333" stroke-width="4"/><text x="1160" y="334" fill="#333">3</text><line x1="1146" y1="340" x2="1174" y2="340" stroke="#333" stroke-width="2"/><text x="1160" y="361" fill="#333">4</text>
+        <line x1="1250" y1="291" x2="1250" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1250" y="334" fill="#4a7a3a">13</text><line x1="1236" y1="340" x2="1264" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1250" y="361" fill="#4a7a3a">16</text>
+        <line x1="1340" y1="291" x2="1340" y2="313" stroke="#333" stroke-width="4"/><text x="1340" y="334" fill="#333">7</text><line x1="1326" y1="340" x2="1354" y2="340" stroke="#333" stroke-width="2"/><text x="1340" y="361" fill="#333">8</text>
+        <line x1="1430" y1="291" x2="1430" y2="313" stroke="#4a7a3a" stroke-width="4"/><text x="1430" y="334" fill="#4a7a3a">15</text><line x1="1416" y1="340" x2="1444" y2="340" stroke="#4a7a3a" stroke-width="2"/><text x="1430" y="361" fill="#4a7a3a">16</text>
+        <line x1="1520" y1="291" x2="1520" y2="313" stroke="#333" stroke-width="4"/><text x="1520" y="338" fill="#333">1</text>
+      </svg>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 1.5em;">Jeder Teilpunkt bleibt erhalten, und immer neue kommen hinzu.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schon Zenon hat die Strecke halbiert. Er wollte damit zeigen, dass eine Bewegung gar nicht beginnen kann, denn vor jeder Hälfte liegt eine noch kleinere. Wir nutzen denselben Gedanken, um die Strecke aufzubauen.
+        <span class="notes-gap"></span>
+        Wir halbieren die Strecke Eins, dann jede Hälfte, dann jedes Viertel. Mit jedem Schritt verdoppelt sich die Zahl der Teile. Jeder Punkt, den wir einmal gesetzt haben, bleibt erhalten.
+        <span class="notes-gap"></span>
+        David Foster Wallace beschreibt, was daraus für die Zeit folgt: Zwischen zwei verschiedenen Momenten liegt immer ein weiterer Moment. So entstehen immer neue Punkte. Aber ist damit schon jeder Punkt der Strecke erfasst? Mit einem Drittel sehen wir sofort, dass noch etwas fehlt.“</div>
+    </section>
+
+    <!-- Folie 17: Neue Teilungen: weitere Primzahlen -->
+    <section data-title="Neue Teilungen: weitere Primzahlen">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Neue Teilungen: weitere Primzahlen</h2>
+      <div id="raster-animation" style="width: 1500px; height: 580px; box-sizing: border-box; border-radius: 8px; margin: 2.5em auto 0 auto; position: relative; overflow: hidden;"></div>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Wir zählen: eins, zwei, drei und so weiter. Jede Zahl bringt ihre Primfaktoren mit, und wir sammeln davon, was noch fehlt. So lässt sich die Strecke immer durch alle Zahlen teilen, die wir schon gezählt haben. Etwas Neues kommt genau dann hinzu, wenn die Zahl eine Primzahl oder eine Primzahlpotenz ist.
+        <span class="notes-gap"></span>
+        Mit dem Halbieren allein erreichen wir ein Drittel nie. Wir können beliebig oft halbieren und kommen ihm immer näher, ohne es zu treffen. Teilen wir zusätzlich durch drei, so ist der Punkt sofort da.
+        <span class="notes-gap"></span>
+        Jede Primzahl bringt Teilpunkte mit, die keine andere liefern kann. Zwei, drei, fünf, sieben und so weiter: Mit jedem Schritt wird das Raster dichter, und alle früheren Punkte bleiben erhalten.
+        <span class="notes-gap"></span>
+        In jedem endlichen Schritt hat das Raster aber noch Lücken. Zwischen zwei benachbarten Punkten ist Platz für unendlich viele weitere. Erst wenn wir ohne Ende weiterzählen und alle Exponenten ohne Ende wachsen, kommen wir zu unserem Superial s.“</div>
+    </section>
+
+    <!-- Folie 18: Das Raster wächst nach außen -->
+    <section data-title="Das Raster wächst nach außen">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Das Raster wächst nach außen</h2>
+      <p style="margin: 0 0 2em 0;">Dasselbe Raster legen wir an jede ganze Zahl an, nach rechts und nach links.</p>
+      <svg viewBox="0 0 1600 170" role="img" aria-label="Zahlenstrahl von minus 2 bis 3, jeder Abschnitt in 12 Teile geteilt" style="display: block; width: 1500px; height: auto; margin: 0 auto; font-size: 30px; text-anchor: middle;">
+        <line x1="20" y1="60" x2="1580" y2="60" stroke="#333" stroke-width="3"/>
+        <line x1="50" y1="16" x2="50" y2="104" stroke="#222" stroke-width="5"/><text x="50" y="146">−2</text>
+        <line x1="75" y1="40" x2="75" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="100" y1="33" x2="100" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="125" y1="40" x2="125" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="150" y1="33" x2="150" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="175" y1="40" x2="175" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="200" y1="26" x2="200" y2="94" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="225" y1="40" x2="225" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="250" y1="33" x2="250" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="275" y1="40" x2="275" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="300" y1="33" x2="300" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="325" y1="40" x2="325" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="350" y1="16" x2="350" y2="104" stroke="#222" stroke-width="5"/><text x="350" y="146">−1</text>
+        <line x1="375" y1="40" x2="375" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="400" y1="33" x2="400" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="425" y1="40" x2="425" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="450" y1="33" x2="450" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="475" y1="40" x2="475" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="500" y1="26" x2="500" y2="94" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="525" y1="40" x2="525" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="550" y1="33" x2="550" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="575" y1="40" x2="575" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="600" y1="33" x2="600" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="625" y1="40" x2="625" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="650" y1="16" x2="650" y2="104" stroke="#222" stroke-width="5"/><text x="650" y="146">0</text>
+        <line x1="675" y1="40" x2="675" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="700" y1="33" x2="700" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="725" y1="40" x2="725" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="750" y1="33" x2="750" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="775" y1="40" x2="775" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="800" y1="26" x2="800" y2="94" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="825" y1="40" x2="825" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="850" y1="33" x2="850" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="875" y1="40" x2="875" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="900" y1="33" x2="900" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="925" y1="40" x2="925" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="950" y1="16" x2="950" y2="104" stroke="#222" stroke-width="5"/><text x="950" y="146">1</text>
+        <line x1="975" y1="40" x2="975" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1000" y1="33" x2="1000" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1025" y1="40" x2="1025" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1050" y1="33" x2="1050" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1075" y1="40" x2="1075" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1100" y1="26" x2="1100" y2="94" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1125" y1="40" x2="1125" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1150" y1="33" x2="1150" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1175" y1="40" x2="1175" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1200" y1="33" x2="1200" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1225" y1="40" x2="1225" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1250" y1="16" x2="1250" y2="104" stroke="#222" stroke-width="5"/><text x="1250" y="146">2</text>
+        <line x1="1275" y1="40" x2="1275" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1300" y1="33" x2="1300" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1325" y1="40" x2="1325" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1350" y1="33" x2="1350" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1375" y1="40" x2="1375" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1400" y1="26" x2="1400" y2="94" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1425" y1="40" x2="1425" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1450" y1="33" x2="1450" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1475" y1="40" x2="1475" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1500" y1="33" x2="1500" y2="87" stroke="#c8262b" stroke-width="4"/>
+        <line x1="1525" y1="40" x2="1525" y2="80" stroke="#1f6fb4" stroke-width="4"/>
+        <line x1="1550" y1="16" x2="1550" y2="104" stroke="#222" stroke-width="5"/><text x="1550" y="146">3</text>
+        <text x="16" y="146" font-size="30">…</text>
+        <text x="1584" y="146" font-size="30">…</text>
+      </svg>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Alle Brüche liegen auf dem wachsenden Raster.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Bisher haben wir nur zwischen null und eins geteilt. Dasselbe Raster legen wir nun an jede ganze Zahl an, nach rechts und nach links.
+        <span class="notes-gap"></span>
+        Nehmen wir immer mehr Zahlen n hinzu, so erfasst das Raster jeden Bruch: Zu jedem Nenner gibt es einen Schritt, ab dem er dabei ist.
+        <span class="notes-gap"></span>
+        Doch in jedem endlichen Schritt bleibt das Raster lückenhaft. Und selbst alle Brüche zusammen lassen noch Stellen frei, zum Beispiel die Wurzel aus zwei. Um weiterzukommen, müssen wir den Schritt ins Unendliche gehen.“</div>
+    </section>
+
+    <!-- Folie 19: Übergang ins Unendliche -->
+    <section data-title="Übergang ins Unendliche">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Übergang ins Unendliche</h2>
+      <p style="margin: 2em 0 0.3em 0;">Nur halbiert, bis zum Exponenten <span class="mjx-pending">\( \upomega \)</span>; unendlich dicht, und doch fehlt <span class="mjx-pending">\( 1/3 \)</span>:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \text{Abstand}  \;\;\;=\;\;\;  2^{-\upomega} \]</span>
+      </p>
+      <p style="margin: 1.5em 0 0.3em 0;">Mit allen Primzahlen bis zum Exponenten <span class="mjx-pending">\( \upomega \)</span>:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \text{Abstand}  \;\;\;=\;\;\;  \frac{ 1 }{ 2^{\upomega} \cdot 3^{\upomega} \cdot 5^{\upomega} \cdot 7^{\upomega} \cdot \ldots }  \;\;\;=\;\;\;  \frac{ 1 }{ \s }  \;\;\;=\;\;\;  \s^{-1} \]</span>
+      </p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Nun ist jeder Bruch ein Punkt des Rasters.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Im Raster haben wir gesehen: Wenn wir nur halbieren, wird ein Drittel nie ein Teilpunkt. Treiben wir das Halbieren nun ins Unendliche. Der Abstand benachbarter Punkte wird <span class="mjx-pending">\( 2^{-\upomega} \)</span>, also unendlich klein. Trotzdem fehlt ein Drittel, denn die Drei teilt keine Potenz von zwei. In den unendlich kleinen Lücken ist noch Platz.
+        <span class="notes-gap"></span>
+        Ein unendlich kleiner Abstand reicht also nicht aus. Wir müssen mit jeder Primzahl bis in den Exponenten ω teilen. Dann ist der Abstand genau <span class="mjx-pending">\( \s^{-1} \)</span>, der Kehrwert unseres Superials.
+        <span class="notes-gap"></span>
+        Jetzt gibt es zwischen null und eins keinen Bruch mehr, den das Raster nicht trifft, und das gilt ebenso an jeder ganzen Zahl. Bleibt die Frage: Sind damit auch Zahlen wie die Wurzel aus zwei erfasst?“</div>
+    </section>
+
+    <!-- Folie 20: Ist die Wurzel aus 2 ein Punkt des Rasters? -->
+    <section data-title="Ist die Wurzel aus 2 ein Punkt des Rasters?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Ist die Wurzel aus 2 ein Punkt des Rasters?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Kein endlicher Bruch ergibt <span class="mjx-pending">\( \sqrt{2} \)</span>; doch mit dem Superial gilt nach dem späteren Beweis der Überrationalitätsvermutung:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \sqrt{2}  \;\;\;=\;\;\;  \frac{ \sqrt{2} \cdot 2^\upomega }{ 2^\upomega }  \qquad\Longleftrightarrow\qquad  \sqrt{2}  \;\;\;=\;\;\;  \frac{ \sqrt{2} \cdot \s }{ \s } \]</span>
+      </p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Zähler und Nenner sind unendlich große ganze Zahlen: <span class="mjx-pending">\( \sqrt{2} \)</span> ist ein Punkt des Rasters.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Ist nun auch die Wurzel aus zwei ein Punkt unseres Rasters? Schon seit der Antike wissen wir: Kein Bruch aus endlichen ganzen Zahlen ergibt sie.
+        <span class="notes-gap"></span>
+        Schreiben wir sie als Bruch mit dem Nenner s. Auf den ersten Blick ist das banal, denn s lässt sich einfach wieder kürzen. Entscheidend ist der Zähler.
+        <span class="notes-gap"></span>
+        Zähler und Nenner sind dann beide unendlich große ganze Zahlen. Beim Nenner s sehen wir das direkt. Beim Zähler folgt es nicht aus der Schreibweise allein; das ist der Inhalt der Beweise, die ich in einem eigenen Vortrag zeige. So liegt die Wurzel aus zwei genau auf dem Raster mit dem Abstand <span class="mjx-pending">\( \s^{-1} \)</span>, und mit ihr alle Radikale, von denen ich vorhin gesprochen habe.“</div>
+    </section>
+
+    <!-- Folie 21: Die Einheit in s Teilen -->
+    <section data-title="Die Einheit in s Teilen">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Die Einheit in <span class="mjx-pending">\( \s \)</span> Teilen</h2>
+      <p style="margin: 2em 0 0.3em 0;">Die Strecke von 0 bis 1 besteht aus <span class="mjx-pending">\( \s \)</span> Schritten der Größe <span class="mjx-pending">\( \s^{-1} \)</span>:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ 1  \;\;\;=\;\;\;  \s \cdot \s^{-1} \]</span>
+      </p>
+      <p style="margin: 1.5em 0 0.3em 0;">Jeder Punkt <span class="mjx-pending">\( a \)</span> des Rasters wird durch Zählen dieser Schritte erreicht:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ a  \;\;\;=\;\;\;  (a \cdot \s) \cdot \s^{-1} \]</span>
+      </p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Das Superial <span class="mjx-pending">\( \s \)</span> ist die gemeinsame Basis: Messen wird wieder zum Zählen.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Fassen wir zusammen, was wir gebaut haben. Die Strecke von null bis eins besteht aus s Schritten, und jeder hat die Größe <span class="mjx-pending">\( \s^{-1} \)</span>. Zusammen ergeben sie genau eins.
+        <span class="notes-gap"></span>
+        Jeden Punkt a auf diesem Raster erreichen wir, indem wir diese Schritte zählen, nämlich a mal s viele. Bei Brüchen sehen wir sofort, dass das eine ganze Zahl ist. Für Radikale und die übrigen reell algebraischen Zahlen leisten das die angekündigten Beweise.
+        <span class="notes-gap"></span>
+        So wird das Superial zur gemeinsamen Basis aller dieser Zahlen. Für die Pythagoreer war Messen ein Zählen gemeinsamer Einheiten, bis sie an der Diagonale des Quadrats scheiterten. Mit <span class="mjx-pending">\( \s^{-1} \)</span> haben wir eine Einheit, mit der auch die Wurzel aus zwei wieder zählbar wird. Jetzt schauen wir, was zwischen den Rasterpunkten und um jede Zahl herum geschieht.“</div>
+    </section>
+
+    <!-- Folie 22: Jede Zahl bekommt eine Umgebung -->
+    <section data-title="Jede Zahl bekommt eine Umgebung">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Jede Zahl bekommt eine Umgebung</h2>
+      <p style="margin: 2em 0 0.3em 0;">Neben jedem Punkt <span class="mjx-pending">\( a \)</span> liegen unendlich nahe Nachbarn:</p>
+      <p style="text-align: center; margin: 1.2em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \ldots, \;\;\; a - 3 \s^{-1}, \;\;\; a - 2 \s^{-1}, \;\;\; a - \s^{-1}, \;\;\; a, \;\;\; a + \s^{-1}, \;\;\; a + 2 \s^{-1}, \;\;\; \ldots \]</span>
+      </p>
+      <svg viewBox="0 0 1600 240" role="img" aria-label="Lupe auf den Punkt a: Nachbarpunkte im Abstand s hoch minus eins" style="display: block; width: 1500px; height: auto; margin: 0 auto; font-size: 32px; text-anchor: middle;">
+        <line x1="20" y1="22" x2="1580" y2="22" stroke="#333" stroke-width="3"/>
+        <path d="M 786 26 L 40 92 L 1560 92 L 814 26 Z" fill="rgba(74,122,58,0.14)"/>
+        <circle cx="800" cy="22" r="7" fill="#6a2c91"/>
+        <circle cx="800" cy="22" r="17" fill="none" stroke="#4a7a3a" stroke-width="3"/>
+        <rect x="40" y="92" width="1520" height="142" rx="8" fill="#fff" stroke="#4a7a3a" stroke-width="3"/>
+        <line x1="80" y1="165" x2="1520" y2="165" stroke="#333" stroke-width="3"/>
+        <line x1="800" y1="22" x2="908" y2="165" stroke="#6a2c91" stroke-width="3" stroke-dasharray="9 7"/>
+        <circle cx="260" cy="165" r="10" fill="#4a7a3a"/><text x="260" y="214" fill="#4a7a3a"><tspan font-style="italic">a</tspan> − 3s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <circle cx="476" cy="165" r="10" fill="#4a7a3a"/><text x="476" y="214" fill="#4a7a3a"><tspan font-style="italic">a</tspan> − 2s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <circle cx="692" cy="165" r="10" fill="#4a7a3a"/><text x="692" y="214" fill="#4a7a3a"><tspan font-style="italic">a</tspan> − s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <circle cx="908" cy="165" r="10" fill="#6a2c91"/><text x="908" y="214" fill="#6a2c91"><tspan font-style="italic">a</tspan></text>
+        <circle cx="1124" cy="165" r="10" fill="#4a7a3a"/><text x="1124" y="214" fill="#4a7a3a"><tspan font-style="italic">a</tspan> + s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <circle cx="1340" cy="165" r="10" fill="#4a7a3a"/><text x="1340" y="214" fill="#4a7a3a"><tspan font-style="italic">a</tspan> + 2s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <path d="M 908 148 L 908 138 L 1124 138 L 1124 148" fill="none" stroke="#222" stroke-width="2"/>
+        <text x="1016" y="124">s<tspan dy="-12" font-size="22">−1</tspan></text>
+        <text x="110" y="214">…</text>
+        <text x="1490" y="214">…</text>
+      </svg>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 1.5em;">Alle liegen unendlich nah bei <span class="mjx-pending">\( a \)</span>, und doch sind alle verschieden.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Schauen wir uns einen einzelnen Punkt a des Rasters unter einer unendlich starken Lupe an. Einen Schritt weiter rechts liegt <span class="mjx-pending">\( a + \s^{-1} \)</span>, einen weiteren <span class="mjx-pending">\( a + 2 \s^{-1} \)</span>, und nach links geht es ebenso.
+        <span class="notes-gap"></span>
+        Gehen wir endlich viele solcher Schritte, so bleiben wir unendlich nah bei a. Der Abstand ist kleiner als jede positive reelle Zahl. Keine andere reelle Zahl wird dabei erreicht, und trotzdem sind alle diese Punkte voneinander verschieden.
+        <span class="notes-gap"></span>
+        So bekommt jede Zahl eine Umgebung aus normierten infinitesimalen Zahlen. Normiert, weil alle Abstände Vielfache derselben Einheit <span class="mjx-pending">\( \s^{-1} \)</span> sind. Und weil s nicht irgendeine aktual unendliche Konstante ist, sondern sich minimalistisch und auf natürliche Weise allein aus bekannten normierten Mengen ergibt, aus <span class="mjx-pending">\( \mathbb{P} \times \mathbb{N} \)</span>: Für jedes Paar aus einer Primzahl p und einer natürlichen Zahl n steht p einmal als Faktor in s. Minimalistisch, weil jede Primzahl nur so oft vorkommt, wie es nötig ist, damit s durch jede natürliche Zahl beliebig endlich oft teilbar ist.
+        <span class="notes-gap"></span>
+        Damit können wir nun die Frage unseres Vortrags stellen: Wie lang ist der Moment?“</div>
+    </section>
+
+    <!-- Folie 23: Wie lang ist der Moment? -->
+    <section data-title="Wie lang ist der Moment?">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Wie lang ist der Moment?</h2>
+      <p style="margin: 2em 0 0.3em 0;">Unsere Hypothese: Ein Moment ist ein Schritt der normierten Größe, gemessen in der gewählten Zeiteinheit:</p>
+      <p style="text-align: center; margin: 1.2em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \Delta t  \;\;\;=\;\;\;  \s^{-1} \]</span>
+      </p>
+      <p style="margin: 1.2em 0 0.3em 0;">Der Pfeil mit der Geschwindigkeit <span class="mjx-pending">\( v \)</span> legt darin eine Strecke zurück:</p>
+      <p style="text-align: center; margin: 1.2em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ \Delta x  \;\;\;=\;\;\;  v \cdot \Delta t  \;\;\;=\;\;\;  v \cdot \s^{-1} \]</span>
+      </p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 1.8em;">Der Moment ist unendlich kurz, aber nicht null.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Wie lang ist nun der Moment in Zenons Pfeilflug? Meine Antwort ist eine Hypothese: Ein Moment ist genau ein Schritt der Größe <span class="mjx-pending">\( \s^{-1} \)</span> in der Zeiteinheit, die wir gewählt haben.
+        <span class="notes-gap"></span>
+        Zenon sagt: In jedem Moment ruht der Pfeil. Wäre der Moment null lang, so käme der Pfeil darin tatsächlich nicht voran. Ist der Moment aber <span class="mjx-pending">\( \s^{-1} \)</span> lang, so legt ein Pfeil mit der Geschwindigkeit v darin die Strecke <span class="mjx-pending">\( v \cdot \s^{-1} \)</span> zurück. Sie ist unendlich klein, aber nicht null.
+        <span class="notes-gap"></span>
+        Mathematisch ist das widerspruchsfrei gedacht. Ob die Natur wirklich in solchen Schritten abläuft, ist eine eigene, physikalische Frage, die ich damit noch nicht beantwortet habe.“</div>
+    </section>
+
+    <!-- Folie 24: Achilles und der Pfeil neu gesehen -->
+    <section data-title="Achilles und der Pfeil neu gesehen">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Achilles und der Pfeil neu gesehen</h2>
+      <p style="margin: 2em 0 0.3em 0;">In jedem Moment holt Achilles ein Stück auf:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ 10 \s^{-1}  \;\;-\;\;  5 \s^{-1}  \;\;\;=\;\;\;  5 \s^{-1} \]</span>
+      </p>
+      <p style="margin: 1.5em 0 0.3em 0;">Nach 20 Sekunden, also nach <span class="mjx-pending">\( 20 \s \)</span> Momenten, ist der Vorsprung aufgeholt:</p>
+      <p style="text-align: center; margin: 1.5em 0;">
+        <span class="mjx-pending mjx-pending-display">\[ 20 \s \cdot 5 \s^{-1}  \;\;\;=\;\;\;  100 \]</span>
+      </p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2em;">Der Pfeil ruht in keinem Moment, und Achilles kommt in jedem voran.</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Sehen wir unsere beiden Rätsel noch einmal an. In jedem Moment läuft Achilles <span class="mjx-pending">\( 10 \s^{-1} \)</span> Meter weit, die Schildkröte <span class="mjx-pending">\( 5 \s^{-1} \)</span> Meter. Er holt also in jedem einzelnen Moment auf.
+        <span class="notes-gap"></span>
+        Zwanzig Sekunden bestehen aus <span class="mjx-pending">\( 20 \s \)</span> Momenten. Zusammen ergeben die kleinen Gewinne genau die hundert Meter Vorsprung. Das ist eine Rechnung mit ganzen Anzahlen, nur dass die Anzahl unendlich groß ist.
+        <span class="notes-gap"></span>
+        Und die Etappen? Jede einzelne, die wir abzählen können, dauert noch immer unvergleichlich länger als ein Moment. Ihre endlose Folge liegt deshalb vollständig innerhalb der <span class="mjx-pending">\( 20 \s \)</span> Momente.
+        <span class="notes-gap"></span>
+        Dem Pfeil ergeht es ebenso. In keinem Moment steht er still.“</div>
+    </section>
+
+    <!-- Folie 25: Ausblick -->
+    <section data-title="Ausblick">
+      <div class="mw-header"><div class="mw-logo"><img src="../../../share/images/vortraege/logo-menschlich-wirtschaften.png" alt="Logo Menschlich Wirtschaften"></div><div class="mw-titles"><h3>Menschlich Wirtschaften eG</h3><div class="mw-sub">Akademie – Superial-Zahlen – Wie lang ist der Moment in Zenons Pfeilflug?</div></div></div>
+      <h2>Ausblick</h2>
+      <p style="margin: 2em 0 0.3em 0;">Offen sind für heute drei Fragen:</p>
+      <p style="margin: 1.2em 0 0.3em 0;">Warum sind alle Radikale Punkte des Rasters? Der Überrationalitätsbeweis.</p>
+      <p style="margin: 0.3em 0;">Warum gilt das für alle reell algebraischen Zahlen? Die Algebraische-Koeffizienten-Vermutung und ihr Beweis.</p>
+      <p style="margin: 0.3em 0;">Läuft auch die Natur in solchen Schritten ab? Eine physikalische Frage.</p>
+      <p style="text-align: center; font-weight: 300; font-size: 1.1125em; margin-top: 2.5em;">Vielen Dank! Ich freue mich auf eure Fragen.</p>
+      <p style="text-align: center; font-size: 0.8em; margin-top: 1.5em;">nsosp.org</p>
+      <div class="talk-notes"><button type="button" class="talk-notes-close-btn" aria-label="Sprechtext schließen">×</button>„Wir sind mit Zenon gestartet und bei einer Zahl angekommen, die jede Teilung enthält. Der Moment ist in unserer Hypothese ein Schritt der Größe <span class="mjx-pending">\( \s^{-1} \)</span>.
+        <span class="notes-gap"></span>
+        Drei Dinge habe ich heute nur angekündigt. Den Beweis, dass die Radikale auf dem Raster liegen, zeige ich in einem eigenen Vortrag, vielleicht zusammen mit den Radikalformen. Die Algebraische-Koeffizienten-Vermutung, die zu allen reell algebraischen Zahlen führt, bekommt noch einen weiteren. Und ob die Natur selbst so gebaut ist, braucht eine eigene physikalische Hypothese, die geprüft werden muss.
+        <span class="notes-gap"></span>
+        Vielen Dank fürs Zuhören. Nun bin ich auf eure Fragen gespannt.“</div>
+    </section>
+
+  </div>
+  <div class="speaker-menu" id="speaker-menu">
+    <button type="button" class="speaker-menu-icon" id="speaker-menu-toggle" aria-label="Menü">i</button>
+    <div class="speaker-menu-list">
+      <a href="?print-pdf&amp;notes" target="_blank" class="speaker-menu-item speaker-menu-print">
+        <span class="speaker-menu-print-icon" aria-hidden="true">🖨💬</span>Drucken / PDF mit Sprechtext
+        <span class="speaker-menu-print-info">Wie „Drucken / PDF“, aber mit eingeblendetem Sprechtext auf jeder Folie (am unteren Folienrand). Danach ebenfalls <strong>Cmd/Strg + P</strong> → „Als PDF sichern“, Hintergrundgrafiken aktivieren, am besten in <strong>Chrome</strong>.</span>
+      </a>
+      <a href="?print-pdf" target="_blank" class="speaker-menu-item speaker-menu-print">
+        <span class="speaker-menu-print-icon" aria-hidden="true">🖨</span>Drucken / PDF
+        <span class="speaker-menu-print-info">Druckansicht öffnet sich in neuem Tab, dann <strong>Cmd/Strg + P</strong> → „Als PDF sichern", Hintergrundgrafiken aktivieren. Am besten in <strong>Chrome</strong> exportieren – skaliert dort zuverlässig korrekt (in Safari/Firefox wird die Kopfzeile teils abgeschnitten).</span>
+      </a>
+      <div class="speaker-menu-row speaker-menu-pages" id="pages-row">
+        <button type="button" class="speaker-menu-item" id="toggle-pages-btn"><span class="speaker-menu-print-icon" aria-hidden="true">📑</span>Seite wählen</button>
+        <div class="speaker-menu-page-list">
+          <div class="speaker-menu-page-list-inner" id="page-list"></div>
+        </div>
+      </div>
+      <div class="speaker-menu-row" id="notes-row">
+        <button type="button" class="speaker-menu-item" id="toggle-notes-btn"><span class="speaker-menu-print-icon" aria-hidden="true">💬</span><span id="toggle-notes-label">Sprechtext anzeigen</span></button>
+        <span class="speaker-menu-hint" id="notes-hint">kein Sprechtext für diese Folie</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../../../share/js/reveal/dist/reveal.js"></script>
+<script src="../../../share/js/reveal/dist/plugin/math.js"></script>
+
+<!-- #: Three.js-Animation für Folie 5 (Pfeilflug) - gleiche Quelle/Version (CDN, "es-module-shims" für Import-Maps) wie die
+     Animationen von Vortrag 1; Modul unter "share/animations/Pfeilflug-3D.js". -->
+<script async src="https://unpkg.com/es-module-shims@1.5.4/dist/es-module-shims.js"></script>
+<script type="importmap">
+  { "imports": { "three": "https://unpkg.com/three@0.186.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.186.0/examples/jsm/" } }
+</script>
+<script type="module">
+  import { initArrowAnimation } from '../../../share/animations/Pfeilflug-3D.js?v=18';
+  initArrowAnimation('arrow-animation');
+  import { initAchillesAnimation } from '../../../share/animations/Achilles-Schildkroete.js?v=10';
+  initAchillesAnimation('achilles-animation', { view: 'zenon' });
+  import { initRasterAnimation } from '../../../share/animations/Teilungsraster.js?v=5';
+  initRasterAnimation('raster-animation');
+</script>
+<script>
+  new MutationObserver(function(mutations) {
+    mutations.forEach(function(mutation) {
+      mutation.addedNodes.forEach(function(node) {
+        if (node.nodeType === 1 && node.tagName === "MJX-CONTAINER") {
+          var pending = node.closest(".mjx-pending");
+          if (pending) { var p = pending; setTimeout(function() { void node.offsetWidth; p.classList.add("mjx-ready"); }, 0); }
+        }
+      });
+    });
+  }).observe(document.documentElement, { childList: true, subtree: true });
+</script>
+<script>
+  var revealEl = document.querySelector('.reveal');
+  var notesBtn = document.getElementById('toggle-notes-btn');
+  var notesLabel = document.getElementById('toggle-notes-label'); // #: nur der Text, damit das Symbol beim Umschalten erhalten bleibt
+  var notesRow = document.getElementById('notes-row');
+  var speakerMenu = document.getElementById('speaker-menu');
+  var speakerMenuToggle = document.getElementById('speaker-menu-toggle');
+  var pageList = document.getElementById('page-list');
+
+  // #: "?print-pdf&notes": Druckansicht mit Sprechtext auf JEDER Folie (Klasse "print-with-notes" am <html>, siehe
+  // CSS ".talk-notes" im Druck); ohne den Parameter "notes" bleibt der Ausdruck wie gehabt.
+  if (/[?&]notes(&|$)/.test(window.location.search)) document.documentElement.classList.add('print-with-notes');
+
+  function setNotesOn(on) {
+    revealEl.classList.toggle('talk-notes-on', on);
+    notesLabel.textContent = on ? 'Sprechtext ausblenden' : 'Sprechtext anzeigen';
+  }
+
+  notesBtn.addEventListener('click', function() {
+    setNotesOn(!revealEl.classList.contains('talk-notes-on'));
+    speakerMenu.classList.remove('menu-open');
+  });
+  // #: Menü soll sich auch nach Auswahl von "Drucken" schließen, nicht nur bei "Sprechtext
+  // anzeigen/ausblenden" - der Klick-außerhalb-Listener greift hier nicht, weil der Link selbst
+  // Teil des Menüs ist.
+  document.querySelectorAll('.speaker-menu-print').forEach(function(item) {
+    item.addEventListener('click', function() {
+      speakerMenu.classList.remove('menu-open');
+    });
+  });
+
+  // #: "Seite wählen" - Liste der Folientitel wird einmalig aus den "data-title"-Attributen der
+  // Top-Level-"<section>"-Elemente gebaut (nicht aus den "<h2>"-Texten, die bei Formel-Titeln noch
+  // unverarbeiteten LaTeX-Quelltext enthalten würden, und nicht bei allen Folien überhaupt in
+  // gleicher Form vorliegen, siehe Titelfolien 1/2 mit "<h1>" statt "<h2>"). Öffnet wie Drucken/
+  // Sprechtext per Hover (siehe CSS ".speaker-menu-pages:hover"). Klick auf einen Eintrag springt
+  // per "Reveal.slide(index)" direkt zu dieser Folie und schließt das Menü wieder.
+  var pageSections = Array.prototype.slice.call(document.querySelectorAll('.slides > section'));
+  pageSections.forEach(function(section, index) {
+    var item = document.createElement('button');
+    item.type = 'button';
+    item.className = 'speaker-menu-page-item';
+    item.dataset.pageIndex = index;
+    var num = document.createElement('span');
+    num.className = 'speaker-menu-page-item-num';
+    num.textContent = (index + 1) + '.';
+    item.appendChild(num);
+    var titleSpan = document.createElement('span');
+    titleSpan.className = 'speaker-menu-page-item-title';
+    titleSpan.textContent = section.dataset.title || '';
+    item.appendChild(titleSpan);
+    pageList.appendChild(item);
+  });
+  pageList.addEventListener('click', function(e) {
+    var item = e.target.closest('.speaker-menu-page-item');
+    if (!item) return;
+    Reveal.slide(Number(item.dataset.pageIndex));
+    speakerMenu.classList.remove('menu-open');
+  });
+  function updateCurrentPageItem() {
+    var currentIndex = Reveal.getIndices().h;
+    pageList.querySelectorAll('.speaker-menu-page-item').forEach(function(item) {
+      item.classList.toggle('current-page', Number(item.dataset.pageIndex) === currentIndex);
+    });
+  }
+  Reveal.on('slidechanged', updateCurrentPageItem);
+  Reveal.on('ready', updateCurrentPageItem);
+
+  // #: Copyright-Hinweis als eigenes Kind in JEDE Folie eingefügt (per JS, nicht 25-mal im
+  // Quelltext) - jede Folie ist bereits selbst "position: absolute" (siehe reveal.css), daher
+  // positioniert sich der Hinweis per CSS relativ zur jeweiligen Folien-Box, genau wie jeder
+  // andere Folieninhalt. Funktioniert dadurch identisch am Bildschirm UND im Druck ("?print-pdf"),
+  // anders als ein einzelnes Element direkt in ".reveal" (siehe CSS-Kommentar bei
+  // ".deck-copyright") oder der zuvor gescheiterte "@page"-Versuch.
+  // #: Stand der Folien - von Hand mit jeder inhaltlichen Änderung des Vortrags anpassen (wie das Copyright-Jahr
+  // auf der Website); "document.lastModified" wäre nach einem Deployment per "git pull" das Pull-Datum.
+  var deckStand = '22.10.2026';
+  pageSections.forEach(function(section) {
+    var el = document.createElement('div');
+    el.className = 'deck-copyright';
+    el.innerHTML = '© 1988–2026 Wolfgang Huß und Media Line Digital e.K. – <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.de" target="_blank" rel="noopener">CC BY-ND 4.0</a> – Stand: ' + deckStand;
+    section.appendChild(el);
+  });
+
+  // #: Event-Delegation statt einzelner Listener - der Schließen-Button liegt als erstes Kind in
+  // JEDER ".talk-notes"-Box im Quelltext (eine pro Folie mit Sprechtext), nicht zentral einmal.
+  document.addEventListener('click', function(e) {
+    if (e.target.closest('.talk-notes-close-btn')) setNotesOn(false);
+  });
+  // #: Klick auf die Folie neben der Sprechtext-Blase schließt sie ebenfalls - nicht nur der
+  // eigene ×-Button. Klicks auf den Menü-Button selbst sind ausgenommen, sonst würde das Öffnen
+  // per "Sprechtext anzeigen" die Blase im selben Klick sofort wieder schließen.
+  document.addEventListener('click', function(e) {
+    if (!revealEl.classList.contains('talk-notes-on')) return;
+    if (e.target.closest('.talk-notes') || e.target.closest('#speaker-menu') || e.target.closest('.controls') || e.target.closest('.slide-number')) return;
+    setNotesOn(false);
+  });
+
+  // #: Menü öffnet/schließt per Klick auf das "i" (nicht mehr per Hover) - erneuter Klick bei
+  // bereits offenem Menü schließt es wieder; Klick außerhalb schließt es ebenfalls.
+  speakerMenuToggle.addEventListener('click', function(e) {
+    e.stopPropagation();
+    speakerMenu.classList.toggle('menu-open');
+  });
+  document.addEventListener('click', function(e) {
+    if (!speakerMenu.contains(e.target)) speakerMenu.classList.remove('menu-open');
+  });
+
+  // #: Markiert die Menüzeile als "ohne Sprechtext" für die aktuell sichtbare Folie - die Blase
+  // selbst erscheint erst bei Hover über diese Zeile (siehe CSS ".no-notes:hover"), analog zur
+  // Papierformat-Blase bei "Drucken". Setzt außerdem den Button-Text passend zur Folie: nur wenn
+  // tatsächlich Sprechtext vorhanden ist, macht "anzeigen"/"ausblenden" als Handlungsaufforderung
+  // Sinn - sonst bliebe "anzeigen" stehen, obwohl es nichts zum Anzeigen gibt.
+  // "disabled" verhindert zusätzlich, dass ein Klick auf der (weiterhin sichtbaren, aber
+  // wirkungslosen) Zeile über "setNotesOn()" den anzeigen/ausblenden-Text fälschlich zurückbringt
+  // - ohne das blieb der Button trotz fehlendem Sprechtext klickbar. Aktualisiert sich bei jedem
+  // Folienwechsel.
+  function updateNotesHint() {
+    var current = document.querySelector('.slides section.present');
+    var hasNotes = !!(current && current.querySelector('.talk-notes'));
+    notesRow.classList.toggle('no-notes', !hasNotes);
+    notesBtn.disabled = !hasNotes;
+    notesLabel.textContent = hasNotes
+      ? (revealEl.classList.contains('talk-notes-on') ? 'Sprechtext ausblenden' : 'Sprechtext anzeigen')
+      : 'Sprechtext';
+  }
+  Reveal.on('slidechanged', updateNotesHint);
+  Reveal.on('ready', updateNotesHint);
+
+  // #: Eigene Scroll-Navigation statt reveal.js' eingebauter "mouseWheel"-Option (siehe
+  // "mouseWheel: false" oben) - die nutzt intern die veraltete "wheelDelta"/"detail"-Eigenschaft
+  // statt des heute standardisierten "deltaY"/"deltaX". Die Folien wechseln hier per
+  // "transition: 'slide'" HORIZONTAL, daher muss die Wisch-/Scrollgeste auf der X-Achse
+  // ausgewertet werden (nicht Y wie bei einer normalen vertikal scrollenden Webseite).
+  // Trackpads senden bei einer einzigen physischen Wischgeste (inkl. Nachlauf/Inertia) viele
+  // einzelne "wheel"-Events, bei manchen Trackpads/Systemeinstellungen über deutlich mehr als
+  // eine Sekunde ohne jemals eine Pause >150ms zu erzeugen - ein reiner Pausen-Reset blieb dann
+  // dauerhaft "locked" und ließ sich gar nicht mehr blättern. Deshalb zusätzlich eine harte
+  // Obergrenze (LOCK_MS): die Sperre fällt spätestens nach dieser Zeit automatisch, auch wenn
+  // der Nachlauf noch weiterläuft. "capture:true" stellt sicher, dass wir das Event wirklich
+  // bekommen, auch falls reveal.js selbst an anderer Stelle die Weiterleitung stoppt.
+  // Events aus dem "i"-Menü (inkl. der "Seite wählen"-Liste) werden ignoriert - sonst wechselte
+  // beim Scrollen durch die 25-Einträge-Liste (deren Trackpad-Geste oft auch eine deltaX-
+  // Komponente enthält) gleichzeitig die Folie darunter.
+  (function() {
+    var THRESHOLD = 40;
+    var RESET_GAP_MS = 150;
+    var LOCK_MS = 900;
+    var accum = 0;
+    var locked = false;
+    var lockedAt = 0;
+    var lastEventTime = 0;
+    document.addEventListener('wheel', function(e) {
+      if (e.target.closest && e.target.closest('#speaker-menu')) return;
+      if (Math.abs(e.deltaX) < Math.abs(e.deltaY)) return;
+      var now = Date.now();
+      if (now - lastEventTime > RESET_GAP_MS) { accum = 0; locked = false; }
+      lastEventTime = now;
+      if (locked) {
+        if (now - lockedAt > LOCK_MS) { locked = false; accum = 0; }
+        else { return; }
+      }
+      accum += e.deltaX;
+      if (Math.abs(accum) < THRESHOLD) return;
+      locked = true;
+      lockedAt = now;
+      if (accum > 0) { Reveal.next(); } else { Reveal.prev(); }
+    }, { capture: true, passive: true });
+  })();
+</script>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ["$","$"], ["\\(","\\)"] ],
+      packages: {"[+]": ["color", "cancel", "upgreek"]},
+      macros: { s: "\\mathrm{s}", i: "\\mathrm{i}" }
+    },
+    svg: { displayAlign: "center" },
+    loader: {
+      paths: { mathjax: "../../../share/js/mathjax" },
+      load: ["[tex]/color", "[tex]/cancel", "[tex]/upgreek"]
+    }
+  };
+
+  Reveal.initialize({
+    hash: true,
+    center: false,
+    touch: true,
+    mouseWheel: false,
+    transition: 'slide',
+    width: 1920,
+    height: 1080,
+    margin: 0,
+    slideNumber: 'c/t',
+    mathjax4: {
+      mathjax: '../../../share/js/mathjax-stix2-font/tex-mml-svg-mathjax-stix2.js',
+      tex: window.MathJax.tex,
+      svg: window.MathJax.svg,
+      loader: window.MathJax.loader
+    },
+    plugins: [ RevealMath.MathJax4 ]
+  });
+</script>
+</body>
+</html>

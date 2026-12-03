@@ -220,7 +220,7 @@
                     ''))),
                   array( 'equations',
                     array( equ_text_std => 'OT.Zähl.NE', equ_autonum_reset => false, latex_tech => 'MathJax', equ_list => array(
-                      array( display => 'on',  latex => '{  *( \forall a \in \mathbb{R}  *) *( \nexists q *)  \\\ \qquad\quad\;\;\,  *[  a  =  \cdots *( a - 3 *) *o( 0 *o) *( a - 2 *) *o( 0 *o) *( a - 1 *) *o( 0 *o) {*a*} *o( 0 *o) q  *]  }'),
+                      array( display => 'on',  latex => '{  \, *( \forall a \in \mathbb{R}  *) *( \nexists q *) \\\ *[  a  =  \cdots *( a - 3 *) *o( 0 *o) *( a - 2 *) *o( 0 *o) *( a - 1 *) *o( 0 *o) \boldsymbol{a} *o( 0 *o) q  *]  }'),
                     ))),
                   array( 'text', array( text => array(
                     'Auf der rechten Seite von \lm{ a } existiert kein neutrales Element und daher auch keine Einbettung,'."\n".

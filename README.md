@@ -37,6 +37,7 @@ A proposal for unification of quantum and gravitational physics and cosmology. N
 - includes a new foundation of life ([Tension Game Of Life](#tension-game-of-life)):
   - based on a definition of consciousness in this setting
   - finds the [Care Process](https://nsosp.org/de/Spannungsspiel-des-Lebens/Care-Prozess-Achtsamkeitsprozess-Definition-des-Lebens.php) ([Mindfulness Process](https://nsosp.org/de/Spannungsspiel-des-Lebens/Care-Prozess-Achtsamkeitsprozess-Definition-des-Lebens.php#OM:SpaLeb:Care-Prozess:Achtsamkeitsprozess)) as the central and top level regulation processes of each individual life
+- interactive 3D animations of the photon as a string of fundamental particles (e.g. in the [Introduction](https://nsosp.org/de/Quanten-Fluss-Theorie/Einleitung_de.php), in German)
 
 ----
 
@@ -74,6 +75,7 @@ A new natural philosophical perspective on our existence and the relationship be
 *On the web: [http://NaPhil-Yoga.org](http://NaPhil-Yoga.org) → [https://nsosp.org/de/Naturphilosophie-Yoga](https://nsosp.org/de/Naturphilosophie-Yoga)*
 
 - based on the insights of the [Tension Game Of Life](#tension-game-of-life) and the [Fractal Quantum Flow Theory](#fractal-quantum-flow-theory)
+- new page (in German): [Ancient Egypt and its mythological geography](https://nsosp.org/de/Naturphilosophie-Yoga/Aegypten-Mythologische-Geographie-Nil-Weltenachse-Djed-Blauer-Lotus.php) – the Nile as world axis, the Djed pillar, and the Blue Lotus
 
 ----
 
@@ -93,6 +95,10 @@ With prime numbers to infinity. An actual infinite ordered algebraic field 𝕊 
 - algebraic coefficient equality proven: 𝔸_ℝ = 𝔸_𝕊 (AKV + STV)
 - transcendence of e_s proven via superial structure
 - generation count (#̄_erz): axiomatized alternative to set-theoretic cardinality
+- talks (in German):
+  - [How we find the meaningful infinitely small number step of analysis](https://nsosp.org/de/Superial-Zahlen/Vortraege/Vortrag-DieSuperialZahlenEinfuehrung-1-WieWirDenSinnvollenUnendlichKleinenZahlschrittDerAnalysisFinden.html)
+  - [How long is the moment in Zeno's flying arrow?](https://nsosp.org/de/Superial-Zahlen/Vortraege/Vortrag-DieSuperialZahlenEinfuehrung-2-WieLangIstDerMomentInZenonsPfeilflug.html)
+- interactive animations on derivatives, integrals, and Zeno's paradoxes
 
 ----
 
@@ -144,6 +150,6 @@ Where possible, I am happy if we can also put our knowledge into practice and im
 
 ## License
 
-© Copyright 1986–2026 of the [New Science Of Soul Project](https://nsosp.org) website by [Wolfgang Huß and Media Line Digital e.K.](https://nsosp.org/de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten) is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0). ![CC](/share/images/Copyright/cc.7a093a7d-smal-for-GitHub.png) ![iconby](/share/images/Copyright/by.f6aa22c4-smal-for-GitHub.png) ![iconnd](/share/images/Copyright/nd.64831b7b-smal-for-GitHub.png)
+© Copyright 1986–2026 of the [New Soul Of Science Project](https://nsosp.org) website by [Wolfgang Huß and Media Line Digital e.K.](https://nsosp.org/de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten) is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0). ![CC](/share/images/Copyright/cc.7a093a7d-smal-for-GitHub.png) ![iconby](/share/images/Copyright/by.f6aa22c4-smal-for-GitHub.png) ![iconnd](/share/images/Copyright/nd.64831b7b-smal-for-GitHub.png)
 
 Unless required by applicable law or agreed to in writing, the content of this repository is published under the above license is distributed on an "AS IS" basis, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
