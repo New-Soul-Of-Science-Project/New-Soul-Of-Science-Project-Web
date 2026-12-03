@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 02.12.2026, 18:00h
+  // #: Stand: 03.12.2026, 11:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
   //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
   //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
   //           20261201:  >:  "$FrQFT_g_iframe_ary_VakuumElapson":  Nutzt jetzt "Light-Photon-3D.html?polarisation=0" mit dem Druckbild "Light-Photon-3D-unpolarisiert-print.png" statt "Dark-Photon-3D.html".
@@ -3419,7 +3420,7 @@
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
     echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten">Impressum</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
-    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases/tag/v9.47-d20261203-t1000" target="_blank"'.To_f_hint_attr_html( 'Version 9.47 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47</a>'."\n";
+    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases#release-v9.47-d20261203-t1000" target="_blank"'.To_f_hint_attr_html( 'Version 9.47 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47</a>'."\n";
     echo '        </p>'."\n";
     echo '      </div>'."\n";
     echo ''."\n";
