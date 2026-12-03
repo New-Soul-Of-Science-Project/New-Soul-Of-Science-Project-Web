@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 03.12.2026, 14:00h
+  // #: Stand: 03.12.2026, 15:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261203:  >:  "font_ary" (hier und in allen "*-Data.php"):  Open Sans und Open Sans Condensed kommen jetzt aus "share/fonts/" statt von Google Fonts.
   //           20261203:  >:  "content-archive-list":  Der archive.today-Link setzt zusätzlich den Parameter "stillImage" ("?" und "&" kodiert: "%3FopenAll%26stillImage"), damit die Archivkopie Standbilder statt der Animationen zeigt.
   //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
   //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
@@ -2199,8 +2200,8 @@
            favicons_url_rel_opt => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/favicon/',
            name_short => 'NSOSP',
            font_ary => array(
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300i,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans/open-sans.css" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans-condensed/open-sans-condensed.css" rel="stylesheet">',
                             ),
            header_bgcolor => '#FFFFFF',
            header_pict_name => 'NSOSP/NSOSP_header_v01_9.jpg',
@@ -2887,8 +2888,8 @@
            //header_pict_alt => 'Fractal Quantum Flow Theory, Ideas of new Science',
            name_short => 'VRT',
            font_ary => array(
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300i,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans/open-sans.css" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans-condensed/open-sans-condensed.css" rel="stylesheet">',
                             ),
            header_bgcolor => '#FFFFFF',
            header_pict_name => 'VRT/VRT_header_v01_3.jpg',

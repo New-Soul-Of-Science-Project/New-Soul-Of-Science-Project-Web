@@ -7,8 +7,8 @@
       url_rel => $Glo_PathRel_back.'../de/Naturphilosophie-der-Zeit/',
       name_short => 'NaturZeit',
       font_ary => array(
-        '<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
-        '<link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300i,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
+        '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans/open-sans.css" rel="stylesheet">',
+        '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans-condensed/open-sans-condensed.css" rel="stylesheet">',
       ),
       header_pict_name => 'Organical-Matters_Logo_De.jpg',
       header_pict_alt => 'Organical Matters Website, Ideen neuer Wissenschaft',
