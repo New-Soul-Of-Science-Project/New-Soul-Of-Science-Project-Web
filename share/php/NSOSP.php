@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 03.12.2026, 11:00h
+  // #: Stand: 03.12.2026, 14:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261203:  >:  "content-archive-list":  Der archive.today-Link setzt zusätzlich den Parameter "stillImage" ("?" und "&" kodiert: "%3FopenAll%26stillImage"), damit die Archivkopie Standbilder statt der Animationen zeigt.
   //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
   //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
   //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
@@ -3592,7 +3593,7 @@
     echo $offset.'        </a>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'      <li>'."\n";
-    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'?openAll"'.To_f_hint_attr_html( 'archive.today – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
+    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'%3FopenAll%26stillImage"'.To_f_hint_attr_html( 'archive.today – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
     echo $offset.'          <div>'."\n";
     echo $offset.'            <table style="margin: 0;">'."\n";
     echo $offset.'              <tr><td><div class="main-archive-today" style="text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.1em;">archive.today</div></td></tr>'."\n";

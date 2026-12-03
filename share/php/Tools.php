@@ -4,10 +4,11 @@
   // #: Name:  "Tools.php"
   
   
-  // #: Stand: 21.10.2026, 14:00h
+  // #: Stand: 03.12.2026, 14:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; -: remove, compatible; *: fixed, compatible)
 
+  //           20261203:  +:  "$To_g_stillImage", "To_f_Paragraph" ('iframe' case):  The new URL parameter "stillImage" shows an animation as its still image ("print_image") instead of the "iframe", because web archives like archive.today only show a black area. "openAll" may now be combined with other parameters.
   //           20261021:  *:  "To_f_headline_make":  The side menu links did not turn red on hover like all other links: each one got "style=\"color: #505050\"" inline (the "$text_num_color" parameter), and an inline color beats every ":hover" rule in "main.css". The parameter is empty now, the grey and the red hover colour of these links come from "main.css" ("#NavigationMenu table a" / "#NavigationMenu table a:hover") instead.
   //           20261021:  -:  "To_f_headline_make":  The links of the side menu ("#NavigationMenu") no longer carry a tooltip. Each entry's hint was just its own link text repeated ("Die Ableitung" on the link "Die Ableitung"), since "To_f_anchor_Jump_html" takes the hint from the headline the link jumps to, which is exactly what the menu entry already says; passes "$hint_is = false" now. Hints on jump links inside the running text are untouched.
 
@@ -2158,6 +2159,12 @@
                       echo '            <iframe width="'.($value_ary[width]).'" height="'.($value_ary[height]).'" src="'.($value_ary[source]).'" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'."\n";
                       break;
                     case 'iframe':
+                      global $To_g_stillImage;
+                      if ($To_g_stillImage && array_key_exists( print_image, $value_ary))
+                      {
+                        echo '            <img class="tools-class-vid" src="'.($value_ary[print_image]).'" width="'.($value_ary[width]).'" style="max-width: 100%; height: auto;" alt="'.(array_key_exists( print_image_alt, $value_ary) ? htmlspecialchars($value_ary[print_image_alt]) : '').'">'."\n";
+                        break;
+                      }
                       echo '            <iframe class="tools-class-vid" width="'.($value_ary[width]).'" height="'.($value_ary[height]).'" src="'.($value_ary[source]).'" frameborder="0"></iframe>'."\n";
                       if (array_key_exists( print_image, $value_ary))
                         echo '            <img class="tools-class-print-image" src="'.($value_ary[print_image]).'" width="'.($value_ary[width]).'" alt="'.(array_key_exists( print_image_alt, $value_ary) ? htmlspecialchars($value_ary[print_image_alt]) : '').'">'."\n";
@@ -3007,7 +3014,10 @@
   // #!: Editor's note: using this code has security implications. The client can set HTTP_HOST and REQUEST_URI to any arbitrary value it wants. See: https://stackoverflow.com/questions/6768793/get-the-full-url-in-php
   $To_g_pageUrl = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http") . "://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
   $To_g_query = parse_url($To_g_pageUrl, PHP_URL_QUERY);
-  $To_g_openAll = ($To_g_query === 'openAll');
+  parse_str((string) $To_g_query, $To_g_query_ary);
+  $To_g_openAll = isset($To_g_query_ary['openAll']);
+  // #: Animations are shown as their still image ("print_image"): for web archives which can not run them.
+  $To_g_stillImage = isset($To_g_query_ary['stillImage']);
   
   $To_g_bot_is = To_f_bot_is();
   //$To_g_bot_is = true;
