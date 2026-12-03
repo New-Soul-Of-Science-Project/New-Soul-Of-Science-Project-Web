@@ -5,10 +5,10 @@
 // aussehen. Bewusst ohne Formeln und ohne h/s: nur die Anschauung und ein Zähler. Gleiche Technik
 // und gleiches Verhalten wie "Sekante-Tangente-3D.js" (orthografische Kamera, Fat Lines, Autoplay
 // in Schleife, Schieberegler, läuft nur, solange die reveal.js-Folie sichtbar ist).
-import * as THREE from 'three';
-import { Line2 } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/Line2.js';
-import { LineMaterial } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/LineMaterial.js';
-import { LineGeometry } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/LineGeometry.js';
+import * as THREE from './js/three.js/r186-0.186.0/three.module.js';
+import { Line2 } from './js/three.js/r186-0.186.0/examples/jsm/lines/Line2.js';
+import { LineMaterial } from './js/three.js/r186-0.186.0/examples/jsm/lines/LineMaterial.js';
+import { LineGeometry } from './js/three.js/r186-0.186.0/examples/jsm/lines/LineGeometry.js';
 import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=1';
 
 const N_START = 4;            // Anzahl der Streifen am Anfang

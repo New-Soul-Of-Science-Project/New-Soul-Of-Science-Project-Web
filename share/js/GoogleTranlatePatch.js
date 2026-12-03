@@ -40,7 +40,7 @@ Element.prototype.addEventListener = function(a, b, c) {
 function googleTranslateElementInit() {
   // new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
   // added by Wolle
-  new google.translate.TranslateElement(({pageLanguage: 'de', gaTrack: true, gaId: 'UA-5051897-3'}, 'google_translate_element'));
+  new google.translate.TranslateElement(({pageLanguage: 'de'}, 'google_translate_element'));
   
   let first = $('#google_translate_element');
   let second = $('#google_translate_element_content');

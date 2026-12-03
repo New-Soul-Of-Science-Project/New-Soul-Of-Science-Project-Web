@@ -3,10 +3,16 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 02.12.2026, 18:00h
+  // #: Stand: 03.12.2026, 17:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261203:  >:  Release v9.47.1:  "DC.Date", Stand-Angabe und "footer-version" auf den 03.12.2026, 17:00 Uhr.
+  //           20261203:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Standbild ("print_image") für den Ausdruck und den Parameter "stillImage".
+  //           20261203:  -:  "FrQFT_f_HTML_..." (Seitenkopf und Google-Übersetzer):  Google Analytics vollständig entfernt (auch in "gtag.php", "analyticstracking.php", "GoogleTranlatePatch.js" und den statischen HTML-Seiten).
+  //           20261203:  >:  "font_ary" (hier und in allen "*-Data.php"):  Open Sans und Open Sans Condensed kommen jetzt aus "share/fonts/" statt von Google Fonts.
+  //           20261203:  >:  "content-archive-list":  Der archive.today-Link setzt zusätzlich den Parameter "stillImage" ("?" und "&" kodiert: "%3FopenAll%26stillImage"), damit die Archivkopie Standbilder statt der Animationen zeigt.
+  //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
   //           20261202:  >:  "$FrQFT_g_figure_ary_LeptonELadung", "$FrQFT_g_figure_ary_LeptonENeutral":  Breite von 700px auf 660px (Textspalte) verringert, Höhe proportional angepasst.
   //           20261202:  >:  "$Glo_g_Site_ary", 'OM:FrQFT:Elementarteilchen':  Der Eintrag '...:Vortext:LiveAni-VakuumElapson' heißt jetzt '...:Vortext:LiveAni-Photon', die Seite zeigt statt des dunklen das helle Photon ("$FrQFT_g_iframe_ary_PhotonWQ").
   //           20261201:  >:  "$FrQFT_g_iframe_ary_VakuumElapson":  Nutzt jetzt "Light-Photon-3D.html?polarisation=0" mit dem Druckbild "Light-Photon-3D-unpolarisiert-print.png" statt "Dark-Photon-3D.html".
@@ -1042,7 +1048,9 @@
 
   $SupNum_g_iframe_ary_FlaecheStreifen           = array( source => $Glo_PathRel_back.'../share/animations/Flaeche-Streifen-3D.html', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt die Fläche unter dem Graphen von \lm{ f(x) = x^{2} } zwischen \lm{ 0 } und \lm{ 1 }, die aus immer mehr und immer schmaleren Streifen aufgebaut wird;'."\n".
-                                                                 'der Regler stellt die Anzahl der Streifen von Hand ein, und ein Kontrollkästchen blendet die Treppenkurve entlang der Streifenoberkanten ein.');
+                                                                 'der Regler stellt die Anzahl der Streifen von Hand ein, und ein Kontrollkästchen blendet die Treppenkurve entlang der Streifenoberkanten ein.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/SN/Flaeche-Streifen-3D-print.png',
+                                                         print_image_alt => 'Fläche unter dem Graphen von f(x) = x², aus 16 Streifen aufgebaut, interaktive 3D-Animation');
 
 
   $ZS_g_figure_ary_GraviLeptonWirkung        = array( fig_file_name => 'Zahlensemantik/Gravi_Lepton-Wirkung_v12', fig_alt_description => 'Graviradiation ei­nes sim­pli­fi­zier­ten Lep­to­nen-­Strings', width => '660px', height => '825px', name => 'set local',
@@ -2197,8 +2205,8 @@
            favicons_url_rel_opt => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/favicon/',
            name_short => 'NSOSP',
            font_ary => array(
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300i,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans/open-sans.css" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans-condensed/open-sans-condensed.css" rel="stylesheet">',
                             ),
            header_bgcolor => '#FFFFFF',
            header_pict_name => 'NSOSP/NSOSP_header_v01_9.jpg',
@@ -2885,8 +2893,8 @@
            //header_pict_alt => 'Fractal Quantum Flow Theory, Ideas of new Science',
            name_short => 'VRT',
            font_ary => array(
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
-                              '<link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300i,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans/open-sans.css" rel="stylesheet">',
+                              '<link href="'.$Glo_PathRel_back.'../share/fonts/open-sans-condensed/open-sans-condensed.css" rel="stylesheet">',
                             ),
            header_bgcolor => '#FFFFFF',
            header_pict_name => 'VRT/VRT_header_v01_3.jpg',
@@ -3202,9 +3210,6 @@
     echo '<!DOCTYPE html>'."\n";  /* #!: Only this, see here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau and here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau#Dokumenttyp-Deklaration */
     echo '<html lang="de">'."\n";  /* #!: lang="de" needed for hyphenation (Silbentrennung)! More see here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau and here https://www.w3.org/International/questions/qa-lang-why */
     echo '  <head>'."\n";
-    // #: Global site tag (gtag.js) - Google Analytics
-    include_once($Glo_PathRel_back.'../share/php/gtag.php');
-    echo ''."\n";
     // #: Next two meta tags  and title see: https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau
     echo '    <meta charset="utf-8" />'."\n";  // #?: doppled to 'content="text/html; charset=UTF-8"', see below?
     //%! echo '    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'."\n";
@@ -3224,7 +3229,7 @@
     echo '    <meta name="keywords"           content="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][keywords])), ENT_QUOTES, 'UTF-8').'">'."\n";
     echo '    <meta name="author"             content="Wolfgang Huss, info@nsosp.org">'."\n";
     echo '    <meta name="DC.Publisher"       content="MEDIA LINE DIGITAL e.K., info@media-line-digital.de">'."\n";
-    echo '    <meta name="DC.Date"            content="2026-12-03T10:00+01:00"><!-- Zeitstempel Beispiel: 01.08.2001, 12:00 Uhr, +1 Std. zu Greenwich -->'."\n";
+    echo '    <meta name="DC.Date"            content="2026-12-03T17:00+01:00"><!-- Zeitstempel Beispiel: 01.08.2001, 12:00 Uhr, +1 Std. zu Greenwich -->'."\n";
     echo '    <meta name="DC.Identifier"      content="'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" scheme="DCTERMS.URI">'."\n";
     echo '    <meta rel="canonical"           href="'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" />'."\n";
     echo '    <meta name="DC.Language"        content="de">'."\n";
@@ -3266,8 +3271,6 @@
     echo '  </head>'."\n";
     echo ''."\n";
     echo '  <body id="colorManagement">'."\n";
-    //%! include $Glo_PathRel_back.'../share/php/analyticstracking.php';
-    //%! include_once($Glo_PathRel_back.'../share/php/analyticstracking.php');
     echo ''."\n";
     echo '    <div id="container" class="container">'."\n";
   }
@@ -3328,7 +3331,7 @@
     echo '  <div id="google_translate_element" class="" style="white-space: normal!important;"></div>'."\n";
     echo '  <script type="text/javascript">'."\n";
     echo 'function googleTranslateElementInit() {'."\n";
-    echo '  new google.translate.TranslateElement({pageLanguage: \'de\', gaTrack: true, gaId: \'UA-5051897-3\'}, \'google_translate_element\');'."\n";
+    echo '  new google.translate.TranslateElement({pageLanguage: \'de\'}, \'google_translate_element\');'."\n";
     echo '}'."\n";
     echo '  </script>'."\n";
     echo '  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>'."\n";
@@ -3419,7 +3422,7 @@
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
     echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten">Impressum</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
-    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases/tag/v9.47-d20261203-t1000" target="_blank"'.To_f_hint_attr_html( 'Version 9.47 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47</a>'."\n";
+    echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases#release-v9.47.1-d20261203-t1700" target="_blank"'.To_f_hint_attr_html( 'Version 9.47.1 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47.1</a>'."\n";
     echo '        </p>'."\n";
     echo '      </div>'."\n";
     echo ''."\n";
@@ -3575,7 +3578,7 @@
     echo $offset.''."\n";
     echo $offset.'    <br>'."\n";
     echo $offset.'    <p>'."\n";
-    echo $offset.'      Stand 03. Dezember 2026, 10:00 CET.'."\n";
+    echo $offset.'      Stand 03. Dezember 2026, 17:00 CET.'."\n";
     echo $offset.'    </p>'."\n";
     echo $offset.'    <br>'."\n";
     echo $offset.'    <ul class="content-archive-list">'."\n";
@@ -3591,7 +3594,7 @@
     echo $offset.'        </a>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'      <li>'."\n";
-    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'?openAll"'.To_f_hint_attr_html( 'archive.today – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
+    echo $offset.'        <a target="_blank" href="http://archive.today/?run=1&url='.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'%3FopenAll%26stillImage"'.To_f_hint_attr_html( 'archive.today – permanenten Link auf Webseiten-Kopie erstellen').' style="display: inline-block;">'."\n";
     echo $offset.'          <div>'."\n";
     echo $offset.'            <table style="margin: 0;">'."\n";
     echo $offset.'              <tr><td><div class="main-archive-today" style="text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.1em;">archive.today</div></td></tr>'."\n";

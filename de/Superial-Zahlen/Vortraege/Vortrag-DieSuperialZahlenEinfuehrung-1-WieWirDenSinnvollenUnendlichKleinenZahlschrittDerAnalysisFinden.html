@@ -9,7 +9,7 @@
 <!-- #: Gleiche Google-Fonts-Einbindung wie die Hauptseite (share/php/NSOSP.php) - ohne das fehlten
      die kursiven/fetten Schriftschnitte von Open Sans komplett, der Browser fiel auf eine
      System-Schrift ohne echtes Kursiv zurück. -->
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+<link href="../../../share/fonts/open-sans/open-sans.css" rel="stylesheet">
 <link rel="stylesheet" href="Superial-Zahlen-Theme-v1.css?v=5">
 </head>
 <body>
@@ -723,18 +723,12 @@
 <script src="../../../share/js/reveal/dist/reveal.js"></script>
 <script src="../../../share/js/reveal/dist/plugin/math.js"></script>
 
-<!-- #: Three.js-Animation für Folie 10 - gleiche Quelle/Version (CDN, "es-module-shims" für
-     Import-Maps) wie die aktuellste bestehende Animation im Projekt
-     ("share/animations/Zwei-Konstruktionen-von-s-3D.html"), aber eigenes schlankes Modul statt
-     der vollen Render-Klasse (siehe "share/animations/Sekante-Tangente-3D.js"). -->
-<script async src="https://unpkg.com/es-module-shims@1.5.4/dist/es-module-shims.js"></script>
-<script type="importmap">
-  { "imports": { "three": "https://unpkg.com/three@0.186.0/build/three.module.js" } }
-</script>
+<!-- #: Three.js-Animation für Folie 10 - eigenes schlankes Modul statt der vollen Render-Klasse (siehe
+     "share/animations/Sekante-Tangente-3D.js"); three.js liegt selbst gehostet unter "share/animations/js/". -->
 <script type="module">
-  import { initSecantAnimation } from '../../../share/animations/Sekante-Tangente-3D.js?v=11';
+  import { initSecantAnimation } from '../../../share/animations/Sekante-Tangente-3D.js?v=12';
   initSecantAnimation('secant-animation');
-  import { initAreaStripsAnimation } from '../../../share/animations/Flaeche-Streifen-3D.js?v=10';
+  import { initAreaStripsAnimation } from '../../../share/animations/Flaeche-Streifen-3D.js?v=11';
   initAreaStripsAnimation('area-strips-animation');
 </script>
 <script>

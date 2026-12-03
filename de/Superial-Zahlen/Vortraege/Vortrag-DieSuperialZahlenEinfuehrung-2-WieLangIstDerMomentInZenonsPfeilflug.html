@@ -9,7 +9,7 @@
 <!-- #: Gleiche Google-Fonts-Einbindung wie die Hauptseite (share/php/NSOSP.php) - ohne das fehlten
      die kursiven/fetten Schriftschnitte von Open Sans komplett, der Browser fiel auf eine
      System-Schrift ohne echtes Kursiv zurück. -->
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" rel="stylesheet">
+<link href="../../../share/fonts/open-sans/open-sans.css" rel="stylesheet">
 <link rel="stylesheet" href="Superial-Zahlen-Theme-v1.css?v=5">
 </head>
 <body>
@@ -590,14 +590,10 @@
 <script src="../../../share/js/reveal/dist/reveal.js"></script>
 <script src="../../../share/js/reveal/dist/plugin/math.js"></script>
 
-<!-- #: Three.js-Animation für Folie 5 (Pfeilflug) - gleiche Quelle/Version (CDN, "es-module-shims" für Import-Maps) wie die
-     Animationen von Vortrag 1; Modul unter "share/animations/Pfeilflug-3D.js". -->
-<script async src="https://unpkg.com/es-module-shims@1.5.4/dist/es-module-shims.js"></script>
-<script type="importmap">
-  { "imports": { "three": "https://unpkg.com/three@0.186.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.186.0/examples/jsm/" } }
-</script>
+<!-- #: Three.js-Animation für Folie 5 (Pfeilflug) - Modul unter "share/animations/Pfeilflug-3D.js";
+     three.js liegt selbst gehostet unter "share/animations/js/". -->
 <script type="module">
-  import { initArrowAnimation } from '../../../share/animations/Pfeilflug-3D.js?v=18';
+  import { initArrowAnimation } from '../../../share/animations/Pfeilflug-3D.js?v=19';
   initArrowAnimation('arrow-animation');
   import { initAchillesAnimation } from '../../../share/animations/Achilles-Schildkroete.js?v=10';
   initAchillesAnimation('achilles-animation', { view: 'zenon' });

@@ -1,5 +1,5 @@
-import * as THREE from 'three' // is needed as module with this name in deeper three.js structures
-import { OrbitControls } from 'https://unpkg.com/three@0.186.0/examples/jsm/controls/OrbitControls.js'
+import * as THREE from './three.js/r186-0.186.0/three.module.js' // is needed as module with this name in deeper three.js structures
+import { OrbitControls } from './three.js/r186-0.186.0/examples/jsm/controls/OrbitControls.js'
 // as local module file, like I would prefer
 // !!! SyntaxError: Importing binding name 'TOUCH' is not found.
 // import { OrbitControls } from './js/three.js/r140-0.186.0/examples/jsm/controls/OrbitControls.js'
@@ -8,9 +8,9 @@ import {
   backgroundColor,
   cameraFov,
   intensityLightScaling,
-} from 'const' // with 'es-module-shims.js' using the relative local path './js/const.js' gives an error: TypeError: Module name, './js/const.js' does not resolve to a valid URL.
+} from './const.js'
 
-import { objectValuesToArray } from 'utilities' // with 'es-module-shims.js' using the relative local path './js/utilities.js' gives an error: TypeError: Module name, './js/utilities.js' does not resolve to a valid URL.
+import { objectValuesToArray } from './utilities.js'
 
 // opt out of color management:
 // THREE.ColorManagement.enabled = false

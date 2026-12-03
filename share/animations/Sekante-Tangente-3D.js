@@ -10,10 +10,10 @@
 // three/examples/jsm/lines/) statt THREE.Line, weil LineBasicMaterial.linewidth von den meisten
 // WebGL-Implementierungen ignoriert wird (auf 1px gekappt) - Line2 zeichnet echte, einstellbare
 // Pixel-Breiten.
-import * as THREE from 'three';
-import { Line2 } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/Line2.js';
-import { LineMaterial } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/LineMaterial.js';
-import { LineGeometry } from 'https://unpkg.com/three@0.186.0/examples/jsm/lines/LineGeometry.js';
+import * as THREE from './js/three.js/r186-0.186.0/three.module.js';
+import { Line2 } from './js/three.js/r186-0.186.0/examples/jsm/lines/Line2.js';
+import { LineMaterial } from './js/three.js/r186-0.186.0/examples/jsm/lines/LineMaterial.js';
+import { LineGeometry } from './js/three.js/r186-0.186.0/examples/jsm/lines/LineGeometry.js';
 import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=1';
 
 const X0 = 1;                 // Punkt P liegt fest bei x=1 (damit P=(1,1) - runde Zahlen)
