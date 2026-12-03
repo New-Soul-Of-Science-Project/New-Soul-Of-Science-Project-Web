@@ -22,35 +22,23 @@
     </div>
 
     <!-- *** Imports *** -->
-    <script async src="https://unpkg.com/es-module-shims@1.5.4/dist/es-module-shims.js"></script>
-
-    <script type="importmap">
-      {
-        "imports": {
-          "three": "./js/three.js/r186-0.186.0/three.module.js",
-          "const": "./js/const.js",
-          "utilities": "./js/utilities.js",
-          "render": "./js/render-v0.186.0.js?v=2",
-          "info-button": "./js/info-button.js",
-          "camera-debug": "./js/camera-debug.js"
-        }
-      }
-    </script>
+    <!-- three.js is self-hosted and every import uses a real relative path - no import map with bare names,
+         because the Wayback Machine rewrites those into non-existing URLs and the archived animation stays black. -->
 
     <script type="module">
 
-      import * as THREE from 'three'
+      import * as THREE from './js/three.js/r186-0.186.0/three.module.js'
 
-      import { GUI } from 'https://unpkg.com/three@0.186.0/examples/jsm/libs/lil-gui.module.min.js'
+      import { GUI } from './js/three.js/r186-0.186.0/examples/jsm/libs/lil-gui.module.min.js'
 
       import {
         pi2,
         blackColor,
         intensityLightScaling,
-      } from 'const'
-      import { Render } from 'render'
-      import { createInfoButton } from 'info-button'
-      import { exposeCameraDebug } from 'camera-debug'
+      } from './js/const.js'
+      import { Render } from './js/render-v0.186.0.js?v=2'
+      import { createInfoButton } from './js/info-button.js'
+      import { exposeCameraDebug } from './js/camera-debug.js'
 
       // lokal überschrieben (statt der geteilten const.js), nur für diese Animation:
       const eleWidth = 660

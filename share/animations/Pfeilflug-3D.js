@@ -8,8 +8,8 @@
 // Die Kamera folgt dem Pfeil und lässt sich mit der Maus frei um ihn drehen (Ziehen) und zoomen (Mausrad); Doppelklick
 // stellt die Ausgangsansicht wieder her. Eigene Szene mit Perspektivkamera (Himmel, Gras, Hügel, Bäume, Schütze, Zielscheibe,
 // Schatten); Three.js-Quelle wie die übrigen Animationen im Projekt.
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import * as THREE from './js/three.js/r186-0.186.0/three.module.js';
+import { OrbitControls } from './js/three.js/r186-0.186.0/examples/jsm/controls/OrbitControls.js';
 import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=2';
 
 // --- Physik -----------------------------------------------------------------------------------------------------------
