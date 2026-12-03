@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 03.12.2026, 15:00h
+  // #: Stand: 03.12.2026, 16:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261203:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Standbild ("print_image") für den Ausdruck und den Parameter "stillImage".
   //           20261203:  >:  "font_ary" (hier und in allen "*-Data.php"):  Open Sans und Open Sans Condensed kommen jetzt aus "share/fonts/" statt von Google Fonts.
   //           20261203:  >:  "content-archive-list":  Der archive.today-Link setzt zusätzlich den Parameter "stillImage" ("?" und "&" kodiert: "%3FopenAll%26stillImage"), damit die Archivkopie Standbilder statt der Animationen zeigt.
   //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
@@ -1045,7 +1046,9 @@
 
   $SupNum_g_iframe_ary_FlaecheStreifen           = array( source => $Glo_PathRel_back.'../share/animations/Flaeche-Streifen-3D.html', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt die Fläche unter dem Graphen von \lm{ f(x) = x^{2} } zwischen \lm{ 0 } und \lm{ 1 }, die aus immer mehr und immer schmaleren Streifen aufgebaut wird;'."\n".
-                                                                 'der Regler stellt die Anzahl der Streifen von Hand ein, und ein Kontrollkästchen blendet die Treppenkurve entlang der Streifenoberkanten ein.');
+                                                                 'der Regler stellt die Anzahl der Streifen von Hand ein, und ein Kontrollkästchen blendet die Treppenkurve entlang der Streifenoberkanten ein.',
+                                                         print_image => $Glo_PathRel_back.'../share/images/SN/Flaeche-Streifen-3D-print.png',
+                                                         print_image_alt => 'Fläche unter dem Graphen von f(x) = x², aus 16 Streifen aufgebaut, interaktive 3D-Animation');
 
 
   $ZS_g_figure_ary_GraviLeptonWirkung        = array( fig_file_name => 'Zahlensemantik/Gravi_Lepton-Wirkung_v12', fig_alt_description => 'Graviradiation ei­nes sim­pli­fi­zier­ten Lep­to­nen-­Strings', width => '660px', height => '825px', name => 'set local',

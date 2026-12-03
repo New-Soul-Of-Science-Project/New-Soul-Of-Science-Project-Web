@@ -723,18 +723,12 @@
 <script src="../../../share/js/reveal/dist/reveal.js"></script>
 <script src="../../../share/js/reveal/dist/plugin/math.js"></script>
 
-<!-- #: Three.js-Animation für Folie 10 - gleiche Quelle/Version (CDN, "es-module-shims" für
-     Import-Maps) wie die aktuellste bestehende Animation im Projekt
-     ("share/animations/Zwei-Konstruktionen-von-s-3D.html"), aber eigenes schlankes Modul statt
-     der vollen Render-Klasse (siehe "share/animations/Sekante-Tangente-3D.js"). -->
-<script async src="https://unpkg.com/es-module-shims@1.5.4/dist/es-module-shims.js"></script>
-<script type="importmap">
-  { "imports": { "three": "https://unpkg.com/three@0.186.0/build/three.module.js" } }
-</script>
+<!-- #: Three.js-Animation für Folie 10 - eigenes schlankes Modul statt der vollen Render-Klasse (siehe
+     "share/animations/Sekante-Tangente-3D.js"); three.js liegt selbst gehostet unter "share/animations/js/". -->
 <script type="module">
-  import { initSecantAnimation } from '../../../share/animations/Sekante-Tangente-3D.js?v=11';
+  import { initSecantAnimation } from '../../../share/animations/Sekante-Tangente-3D.js?v=12';
   initSecantAnimation('secant-animation');
-  import { initAreaStripsAnimation } from '../../../share/animations/Flaeche-Streifen-3D.js?v=10';
+  import { initAreaStripsAnimation } from '../../../share/animations/Flaeche-Streifen-3D.js?v=11';
   initAreaStripsAnimation('area-strips-animation');
 </script>
 <script>
