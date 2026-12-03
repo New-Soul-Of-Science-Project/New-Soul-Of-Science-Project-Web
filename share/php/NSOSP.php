@@ -8,6 +8,7 @@
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
   //           20261203:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Standbild ("print_image") für den Ausdruck und den Parameter "stillImage".
+  //           20261203:  -:  "FrQFT_f_HTML_..." (Seitenkopf und Google-Übersetzer):  Google Analytics vollständig entfernt (auch in "gtag.php", "analyticstracking.php", "GoogleTranlatePatch.js" und den statischen HTML-Seiten).
   //           20261203:  >:  "font_ary" (hier und in allen "*-Data.php"):  Open Sans und Open Sans Condensed kommen jetzt aus "share/fonts/" statt von Google Fonts.
   //           20261203:  >:  "content-archive-list":  Der archive.today-Link setzt zusätzlich den Parameter "stillImage" ("?" und "&" kodiert: "%3FopenAll%26stillImage"), damit die Archivkopie Standbilder statt der Animationen zeigt.
   //           20261203:  >:  "footer-version":  Der Versionslink im Seitenfuß zeigt jetzt auf die Release-Liste mit Sprungmarke (".../releases#release-<Tag>") statt auf ".../releases/tag/<Tag>".
@@ -3208,9 +3209,6 @@
     echo '<!DOCTYPE html>'."\n";  /* #!: Only this, see here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau and here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau#Dokumenttyp-Deklaration */
     echo '<html lang="de">'."\n";  /* #!: lang="de" needed for hyphenation (Silbentrennung)! More see here https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau and here https://www.w3.org/International/questions/qa-lang-why */
     echo '  <head>'."\n";
-    // #: Global site tag (gtag.js) - Google Analytics
-    include_once($Glo_PathRel_back.'../share/php/gtag.php');
-    echo ''."\n";
     // #: Next two meta tags  and title see: https://wiki.selfhtml.org/wiki/HTML/Dokumentstruktur_und_Aufbau
     echo '    <meta charset="utf-8" />'."\n";  // #?: doppled to 'content="text/html; charset=UTF-8"', see below?
     //%! echo '    <meta name="viewport" content="width=device-width, initial-scale=1.0" />'."\n";
@@ -3272,8 +3270,6 @@
     echo '  </head>'."\n";
     echo ''."\n";
     echo '  <body id="colorManagement">'."\n";
-    //%! include $Glo_PathRel_back.'../share/php/analyticstracking.php';
-    //%! include_once($Glo_PathRel_back.'../share/php/analyticstracking.php');
     echo ''."\n";
     echo '    <div id="container" class="container">'."\n";
   }
@@ -3334,7 +3330,7 @@
     echo '  <div id="google_translate_element" class="" style="white-space: normal!important;"></div>'."\n";
     echo '  <script type="text/javascript">'."\n";
     echo 'function googleTranslateElementInit() {'."\n";
-    echo '  new google.translate.TranslateElement({pageLanguage: \'de\', gaTrack: true, gaId: \'UA-5051897-3\'}, \'google_translate_element\');'."\n";
+    echo '  new google.translate.TranslateElement({pageLanguage: \'de\'}, \'google_translate_element\');'."\n";
     echo '}'."\n";
     echo '  </script>'."\n";
     echo '  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>'."\n";

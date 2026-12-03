@@ -16,7 +16,7 @@
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (keine Frameworks)
 - **Formeln:** MathJax für LaTeX-Rendering
 - **Schriftart:** Open Sans (Google Fonts)
-- **Analytics:** Google Analytics (anonymisiert) + Google Tag Manager
+- **Analytics:** keine (Google Analytics wurde im Dezember 2026 entfernt)
 - **Mobile:** Mobile-Detect Library 2.8.24
 - **Deployment:** GitHub-Webhook → `deploy/deploy.sh` → `git pull -ff`
 
