@@ -29,7 +29,7 @@
                             '© 2010–2026 by \\\\'."\n".
                             'Raimund Welsch \\\\'."\n".
                             'is licensed under \\\\'."\n".
-                            '\jump{OM:FrQFT:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
+                            '\jump{OM:nSOSp:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
              litera_url_rel => $Glo_PathRel_back.'../de/Zahlensemantik/Literatur_de.php',
              litera_bibtex_url_rel => $Glo_PathRel_back.'../share/bibtex/zahlensemantik_bibliographie.bib',
            ),

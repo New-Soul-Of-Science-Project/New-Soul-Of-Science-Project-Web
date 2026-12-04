@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 04.12.2026, 20:00h
+  // #: Stand: 04.12.2026, 21:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  !:  "$Glo_g_Site_ary":  'OM:FrQFT:Impressum' heißt jetzt 'OM:nSOSp:Impressum'; das Impressum (mit Datenschutzerklärung und Spenden) gilt für die ganze Website und liegt unter "de/New-Soul-Of-Science-Project/".
   //           20261204:  +:  "$..._g_youtube_ary_...":  Neue Einträge "video_title" (Titel des Videos bei YouTube) und, bei den eigenen Videos, "video_image" (selbst gehostetes Vorschaubild) für den Platzhalter vor dem Laden.
   //           20261204:  +:  Eigene Knöpfe:  Gemeinsames Aussehen mit Hover in "share/css/buttons.css" (Klasse "own-button").
   //           20261204:  >:  Spenden-Knöpfe (Seitenmenü und Impressum):  Eigene Knöpfe statt der Grafiken von PayPal, im Seitenmenü mit der Aufschrift "Crowdfunding"; "share/images/btn_donate_SM.gif" gelöscht.
@@ -213,8 +214,8 @@
                                                    'Ihre Impulskegel verbinden die Wirkungsquanten zu einem geschlossenen String, der so durch einen strukturellen Regelprozess stabilisiert ist.';
   $FrQFT_g_text_WQSWQMenge                     = 'In der Realität sind extrem viele, sehr kleine Wirkungsquanten im String, die sehr nahe beieinander liegen.';
 
-  $NPYo_g_text_LebenDesHorusHermesstab_Orig    = 'Abbild des Lebens, das sehr ähnlich in altägyptischen Darstellungen zu finden ist. Hier mit Hermesstab, im näherem Bezug zum Achtsamkeitsprozess mit zwei Schlangen, wie auch im alten Ägypten. Die beiden Schlangen stellen hier das Gefühl und die Handlung, das (Wahr-)Nehmen/Empfangen und das Geben/Senden des Achtsamkeitsprozesses dar. \color{*Light}{\small{Lizenz: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus}}}';
-  $NPYo_g_text_LebenDesHorusHermesstab_Phoenix = 'Abbild des Lebens, das sehr ähnlich in altägyptischen Darstellungen zu finden ist. Es entsteht unten im Ei der Metamorphose, dem aschefarbenen Dreiviertel-Mond, und entwickelt sich über den Aufstieg der Kundalini-Schlangen aus der Wurzel, dem mütterlichen Schoß, ins Licht der väterlichen Sonne, der Klugheit oder Weisheit, wo es verbrennt und wieder zur Asche wird. So gesehen stellt dieses Bild erstaunlich authentisch den Kreislauf des ›Phönix aus der Asche‹ dar. \color{*Light}{\small{Lizenz: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus}}}';
+  $NPYo_g_text_LebenDesHorusHermesstab_Orig    = 'Abbild des Lebens, das sehr ähnlich in altägyptischen Darstellungen zu finden ist. Hier mit Hermesstab, im näherem Bezug zum Achtsamkeitsprozess mit zwei Schlangen, wie auch im alten Ägypten. Die beiden Schlangen stellen hier das Gefühl und die Handlung, das (Wahr-)Nehmen/Empfangen und das Geben/Senden des Achtsamkeitsprozesses dar. \color{*Light}{\small{Lizenz: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus}}}';
+  $NPYo_g_text_LebenDesHorusHermesstab_Phoenix = 'Abbild des Lebens, das sehr ähnlich in altägyptischen Darstellungen zu finden ist. Es entsteht unten im Ei der Metamorphose, dem aschefarbenen Dreiviertel-Mond, und entwickelt sich über den Aufstieg der Kundalini-Schlangen aus der Wurzel, dem mütterlichen Schoß, ins Licht der väterlichen Sonne, der Klugheit oder Weisheit, wo es verbrennt und wieder zur Asche wird. So gesehen stellt dieses Bild erstaunlich authentisch den Kreislauf des ›Phönix aus der Asche‹ dar. \color{*Light}{\small{Lizenz: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus}}}';
 
   
   // const text = 'text';
@@ -257,7 +258,7 @@
                     'Ich gebe dir \jump{OM:NPYo:Angebote-Veranstaltungen:NaPhilYogaCoaching}{NaPhil-Yoga Coaching} \\\\'."\n".
                     'kombiniert mit Intensive Yoga Unterricht (Power Yoga). \\\\'."\n".
                     '\small{\color{*TitleAdd}{Spende was du kannst oder bringe gerne selbstgemachtes Essen mit. \\\\'."\n".
-                    'Bist du daran interessiert? Dann \jump{OM:FrQFT:Impressum}{melde dich} bei mir.}}'."\n")));
+                    'Bist du daran interessiert? Dann \jump{OM:nSOSp:Impressum}{melde dich} bei mir.}}'."\n")));
   
   
   $SpaLeb_g_zitat_WolfBuentig_Normopathie =
@@ -811,10 +812,10 @@
                                                                   'die im Zentrum unseres Lebens steht.');
   
   $NPYo_g_figure_ary_AugeDesRa                   = array( fig_file_name => 'Naturphilosophie-Yoga/Auge-des-Ra-v01', fig_alt_description => 'Auge des Ra', width => '300px', height => '272px', name => 'set local!',
-                                                         text => 'Hieroglyphe des Sonnengottes Ra (auch Re genannt). Männliches Prinzip, Djet-Zeit. \color{*Light}{\small{Lizenz: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus}}}');
+                                                         text => 'Hieroglyphe des Sonnengottes Ra (auch Re genannt). Männliches Prinzip, Djet-Zeit. \color{*Light}{\small{Lizenz: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus}}}');
   
   $NPYo_g_figure_ary_AugeDesHorus                = array( fig_file_name => 'Naturphilosophie-Yoga/Auge-des-Horus-v01', fig_alt_description => 'Auge des Horus', width => '300px', height => '272px', name => 'set local!',
-                                                         text => 'Hieroglyphe des Himmelsgotts, später Königsgotts, Welten- oder Lichtgotts, Horus. Weibliches Prinzip, Neheh-Zeit. \color{*Light}{\small{Lizenz: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus}}}');
+                                                         text => 'Hieroglyphe des Himmelsgotts, später Königsgotts, Welten- oder Lichtgotts, Horus. Weibliches Prinzip, Neheh-Zeit. \color{*Light}{\small{Lizenz: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus}}}');
   
   $NPYo_g_figure_ary_Hermesstab                  = array( fig_file_name => 'Naturphilosophie-Yoga/Hermesstab-schwarzweisseFluegel-v01', fig_alt_description => 'Hermesstab', width => '380px', height => '500px', name => 'set local!',
                                                          text => '\color{*Bearb}{(Die Kugel sollte entsprechend der Zirbeldrüse die Form einer Zirbelnuss, eines Pinienzapfens, des Zapfens der Zirbelkiefer, bekommen, siehe Ordner Zirbeldrüse.)} Der Hermesstab mit seinen Flügeln steht für Heilung, Weisheit, und wie ich vermute für Erleuchtung und die Beflügelung der Seele und des Geistes durch ein polares Yin-Yang-Prinzip. Im Hermes Trismegistos kommt durch die Verschmelzung des griechischen Gottes Hermes mit dem ägyptischen Gott Thot auch das Wissen und die Philosophie in seine Bedeutung.');
@@ -834,7 +835,7 @@
                                                          text => '\color{*Bearb}{(In Arbeit …)}');
   
   $NPYo_g_figure_ary_LebenDesHorusAsklepiosstab  = array( fig_file_name => 'Naturphilosophie-Yoga/Leben-des-Horus-Asklepiosstab-v02', fig_alt_description => 'Leben des Horus mit Asklepiosstab', width => '660px', height => '600px', name => 'set local!',
-                                                         text => 'Abbild des Lebens, das in vergleichbarer Form in altägyptischen Darstellungen zu finden ist. Hier in einer von mir modernisierten Variante mit Äskulap- oder Asklepiosstab, um einen Bezug zur heutigen Medizin, und auch zum Kundalini-Prozess des Tantra und Yoga, herzustellen. \color{*Light}{\small{Lizenz: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus}}}');
+                                                         text => 'Abbild des Lebens, das in vergleichbarer Form in altägyptischen Darstellungen zu finden ist. Hier in einer von mir modernisierten Variante mit Äskulap- oder Asklepiosstab, um einen Bezug zur heutigen Medizin, und auch zum Kundalini-Prozess des Tantra und Yoga, herzustellen. \color{*Light}{\small{Lizenz: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus}}}');
   
   $NPYo_g_figure_ary_LebenDesHorusHermesstab     = array( fig_file_name => 'Naturphilosophie-Yoga/Leben-des-Horus-Hermesstab-v02', fig_alt_description => 'Leben des Horus mit Hermesstab', width => '660px', height => '600px', name => 'set local!',
                                                          text => $NPYo_g_text_LebenDesHorusHermesstab_Orig);
@@ -978,9 +979,9 @@
                                                                   'Daher ist es wichtig, dass wir unser Bewusstsein und unsere Achtsamkeit üben und die Filter unserer Wahrnehmung klug justieren.');
 
   $SpaLeb_g_figure_ary_KirstenBlockDoppellinkesGesicht  = array( fig_file_name => 'Spannungsspiel-des-Lebens/BLOPL-clip', figFileType => 'jpeg', figPDF_is => false, fig_alt_description => 'Doppellinkes Gesicht von Kirsten Block', width => /* '615px' */'308px', height => /* '669px' */'335px', border => '1px', name => 'set local!',
-                                                         text => 'Doppellinkes Gesicht von Kirsten Block. Die Denk- und Handlungsseite. \color{*Light}{\small{Copyright: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:BilboCalvez}}}');
+                                                         text => 'Doppellinkes Gesicht von Kirsten Block. Die Denk- und Handlungsseite. \color{*Light}{\small{Copyright: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:BilboCalvez}}}');
   $SpaLeb_g_figure_ary_KirstenBlockDoppelrechtesGesicht = array( fig_file_name => 'Spannungsspiel-des-Lebens/BLOCKR-clip', figFileType => 'jpeg', figPDF_is => false, fig_alt_description => 'Doppelrechtes Gesicht von Kirsten Block', width => /* '601px' */'301px', height => /* '670px' */'335px', border => '1px', name => 'set local!',
-                                                         text => 'Doppelrechtes Gesicht von Kirsten Block. Die Gefühlsseite. \color{*Light}{\small{Copyright: \jumpname{OM:FrQFT:Impressum:CopyrightLizenz:BilboCalvez}}}');
+                                                         text => 'Doppelrechtes Gesicht von Kirsten Block. Die Gefühlsseite. \color{*Light}{\small{Copyright: \jumpname{OM:nSOSp:Impressum:CopyrightLizenz:BilboCalvez}}}');
                                                                   
   $SpaLeb_g_figure_ary_KundaliniProzess        = array( fig_file_name => 'Spannungsspiel-des-Lebens/Kundalini-Prozess-v02', fig_alt_description => 'Der Kundalini-Prozess', width => '380px', height => '500px', name => 'set local!',
                                                          text => 'Der Kundalini-Prozess kommt nach dem Yoga Vidja Kundalini Portal aus dem Tantra des Hinduismus und ist auch in den tibetanischen Buddhismus eingegangen.'."\n".
@@ -1180,39 +1181,6 @@
     $ZS_g_Site_ary,
     array(
                           
-  'OM:FrQFT:Impressum' =>
-    array( url_abs => 'https://nsosp.org/de/Quanten-Fluss-Theorie/Impressum_de.php',
-           url_rel => $Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php',
-           titel => 'Impressum - Fraktale Quanten-Fluss-Theorie (FrQFT) - Deutsch',
-           description => 'Impressum von The New Soul Of Science Project; Kontaktdaten des Inhabers.',
-           keywords => '',
-           text_titel_h1 => 'Impressum',
-           text_titel_short => 'Impressum',
-           text_undertitel_h2 => '',
-           text_titel_discr_h3 => '',
-           jump_ary => array(
-                  'OM:FrQFT:Impressum:Inhaberdaten' => array( headline_text => 'Inhaberdaten', headline_text_short => 'Inhaberdaten'),
-                             
-                  'OM:FrQFT:Impressum:Beteiligung' => array( headline_text => 'Beteiligung', headline_text_short => 'Beteiligung'),
-                    'OM:FrQFT:Impressum:Beteiligung:GitHub' => array( headline_text => 'GitHub', headline_text_short => 'GitHub'),
-                             
-                  'OM:FrQFT:Impressum:Netzwerke' => array( headline_text => 'Soziale Netzwerke, Foren', headline_text_short => 'Soziale Netzwerke, Foren'),
-                             
-                  'OM:FrQFT:Impressum:Spenden' => array( headline_text => 'Crowdfunding Spenden', headline_text_short => 'Crowdfunding Spenden'),
-                             
-                  'OM:FrQFT:Impressum:Supporter' => array( headline_text => 'Spender und Unterstützer', headline_text_short => 'Spender und Unterstützer'),
-                             
-                  'OM:FrQFT:Impressum:Haftungshinweis' => array( headline_text => 'Haftungshinweis', headline_text_short => 'Haftungshinweis'),
-                             
-                  'OM:FrQFT:Impressum:Datenschutz' => array( headline_text => 'Datenschutzerklärung', headline_text_short => 'Datenschutz'),
-                             
-                  'OM:FrQFT:Impressum:CopyrightLizenz' => array( headline_text => 'Copyrights und Lizenzen', headline_text_short => 'Copyrights und Lizenzen'),
-                    'OM:FrQFT:Impressum:CopyrightLizenz:Inhalt' => array( headline_text => 'Copyright des Inhalts', headline_text_short => 'Copyright des Inhalts'),
-                    'OM:FrQFT:Impressum:CopyrightLizenz:OpenSansFont' => array( headline_text => 'Open Sans Font', headline_text_short => 'Open Sans Font'),
-                    'OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus' => array( headline_text => 'Eye of Horus', headline_text_short => 'Eye of Horus'),
-                    'OM:FrQFT:Impressum:CopyrightLizenz:BilboCalvez' => array( headline_text => 'Bilbo Calvez'/* , headline_text_short => 'X' */),
-                ),
-         ),
 
   'OM:FrQFT:Ausblick' =>
     array( url_abs => 'https://nsosp.org/de/Quanten-Fluss-Theorie/Ausblick_de.php',
@@ -2228,7 +2196,7 @@
                           'Wolfgang Huß und \\\\'."\n".
                           'Media Line Digital e.K. \\\\'."\n".
                           'is licensed under \\\\'."\n".
-                          '\jump{OM:FrQFT:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
+                          '\jump{OM:nSOSp:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
            litera_url_rel => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Literatur.php',
            litera_bibtex_url_rel => $Glo_PathRel_back.'../share/bibtex/quantum-flow-theory_bibliographie_v8_002.bib',
          )),
@@ -2287,6 +2255,39 @@
            //text_titel_discr_h3 => 'Vereinheitlichte Physik auf Basis eines selbstorganisierten, fraktalen Systems von lichtähnlichen, zu Strings verbundenen Wirkungsquanten.',
            jump_ary => array(
                   // 'OM:nSOSp:Buchprojekt:X' => array( headline_text => 'X', headline_text_short => 'X'),
+                ),
+         ),
+  'OM:nSOSp:Impressum' =>
+    array( url_abs => 'https://nsosp.org/de/New-Soul-Of-Science-Project/Impressum_de.php',
+           url_rel => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php',
+           titel => 'Impressum - New Soul Of Science Project (NSOSP) - Deutsch',
+           description => 'Impressum von The New Soul Of Science Project; Kontaktdaten des Inhabers.',
+           keywords => '',
+           text_titel_h1 => 'Impressum',
+           text_titel_short => 'Impressum',
+           text_undertitel_h2 => '',
+           text_titel_discr_h3 => '',
+           jump_ary => array(
+                  'OM:nSOSp:Impressum:Inhaberdaten' => array( headline_text => 'Inhaberdaten', headline_text_short => 'Inhaberdaten'),
+                             
+                  'OM:nSOSp:Impressum:Beteiligung' => array( headline_text => 'Beteiligung', headline_text_short => 'Beteiligung'),
+                    'OM:nSOSp:Impressum:Beteiligung:GitHub' => array( headline_text => 'GitHub', headline_text_short => 'GitHub'),
+                             
+                  'OM:nSOSp:Impressum:Netzwerke' => array( headline_text => 'Soziale Netzwerke, Foren', headline_text_short => 'Soziale Netzwerke, Foren'),
+                             
+                  'OM:nSOSp:Impressum:Spenden' => array( headline_text => 'Crowdfunding Spenden', headline_text_short => 'Crowdfunding Spenden'),
+                             
+                  'OM:nSOSp:Impressum:Supporter' => array( headline_text => 'Spender und Unterstützer', headline_text_short => 'Spender und Unterstützer'),
+                             
+                  'OM:nSOSp:Impressum:Haftungshinweis' => array( headline_text => 'Haftungshinweis', headline_text_short => 'Haftungshinweis'),
+                             
+                  'OM:nSOSp:Impressum:Datenschutz' => array( headline_text => 'Datenschutzerklärung', headline_text_short => 'Datenschutz'),
+                             
+                  'OM:nSOSp:Impressum:CopyrightLizenz' => array( headline_text => 'Copyrights und Lizenzen', headline_text_short => 'Copyrights und Lizenzen'),
+                    'OM:nSOSp:Impressum:CopyrightLizenz:Inhalt' => array( headline_text => 'Copyright des Inhalts', headline_text_short => 'Copyright des Inhalts'),
+                    'OM:nSOSp:Impressum:CopyrightLizenz:OpenSansFont' => array( headline_text => 'Open Sans Font', headline_text_short => 'Open Sans Font'),
+                    'OM:nSOSp:Impressum:CopyrightLizenz:EyeOfHorus' => array( headline_text => 'Eye of Horus', headline_text_short => 'Eye of Horus'),
+                    'OM:nSOSp:Impressum:CopyrightLizenz:BilboCalvez' => array( headline_text => 'Bilbo Calvez'/* , headline_text_short => 'X' */),
                 ),
          ),
    'OM:nSOSp:Literatur' =>
@@ -2916,7 +2917,7 @@
                           'Wolfgang Huß und \\\\'."\n".
                           'Media Line Digital e.K. \\\\'."\n".
                           'is licensed under \\\\'."\n".
-                          '\jump{OM:FrQFT:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
+                          '\jump{OM:nSOSp:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
            litera_url_rel => $Glo_PathRel_back.'../de/Vereinheitlichte-Relativitaetstheorie/Literatur_de.php',
            litera_bibtex_url_rel => $Glo_PathRel_back.'../share/bibtex/quantum-flow-theory_bibliographie_v8_002.bib',
          )),
@@ -3063,11 +3064,11 @@
       ));
     array_push( $header_menuList, array(
       'text' => 'Kontakt',
-      'href' => $Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten',
+      'href' => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten',
     ));
     array_push( $header_menuList, array(
       'text' => 'Impressum',
-      'href' => $Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php',
+      'href' => $Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php',
     ));
     
     return $header_menuList;
@@ -3304,7 +3305,7 @@
     echo '        <br>'."\n";
     echo '        <br>'."\n";
     //echo '        <p align="left">'."\n";
-    //echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="main-shadow-5-5-20" src="'.$Glo_PathRel_back.'../share/images/Wolfgang-Huss-2013_IMG_1322_beschn_klein_entf.jpg" width="180" height="277" border="0" alt="Wolfgang Hu&szlig; alias Lucius Damian Stardust &copy;2013 Wolfgang Hu&szlig;"> </a>'."\n";
+    //echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten"> <img class="main-shadow-5-5-20" src="'.$Glo_PathRel_back.'../share/images/Wolfgang-Huss-2013_IMG_1322_beschn_klein_entf.jpg" width="180" height="277" border="0" alt="Wolfgang Hu&szlig; alias Lucius Damian Stardust &copy;2013 Wolfgang Hu&szlig;"> </a>'."\n";
     //echo '          <small>'."\n";
     //echo '            <!&copy; 2013 Wolfgang Hu&szlig; alias>Lucius Damian <!Cosmas> Stardust'."\n";
     //echo '            <!Lucius Damian [Cosmas] Stardust (Lichtbringer DerM&auml;chtigeMann [Schmuck-Ordnung-Welt] Sternenstaub)>'."\n";
@@ -3312,7 +3313,7 @@
     //echo '        </p>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '        <p align="left" style="margin-bottom: 4px;">'."\n";
-      echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
+      echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '        </p>'."\n";
       echo '        <p class="navigation-extra-text" align="left">'."\n";
       echo '          '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3355,7 +3356,7 @@
     //%!echo '          <input type="hidden" name="cmd" value="_s-xclick">'."\n";
     //%!echo '          <input type="hidden" name="hosted_button_id" value="R8468ZLUN4UPL">'."\n";
     //%!echo '          <input type="image" src="https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
     echo '        </form>'."\n";
     echo '</div>'."\n";
 
@@ -3376,7 +3377,7 @@
     echo '            <td>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '              <p align="left" style="margin-top: 16px; margin-bottom: -4px;">'."\n";
-      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
+      echo '                <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '              </p>'."\n";
       echo '              <p class="footer-extra-text">'."\n";
       echo '                '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3401,7 +3402,7 @@
     echo '          <li>'."\n";
     if (array_key_exists( author_image_URL, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])) {
       echo '              <p class="footer-extra-text" style="margin-top: 16px; margin-bottom: -4px;">'."\n";
-      echo '                <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
+      echo '                <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten"> <img class="tools-class-fig" src="'.$Glo_PathRel_back.'../share/images/'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_URL]).'" width="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_width]).'" height="'.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_height]).'" border="0" alt="'.htmlspecialchars( $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_image_alt], ENT_QUOTES, 'UTF-8').'"> </a>'."\n";
       echo '              </p>'."\n";
       echo '              <p class="footer-extra-text">'."\n";
       echo '                '.($Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][author_name])."\n";
@@ -3422,9 +3423,9 @@
     echo '        </ul>'."\n";
     echo '        </div>'."\n";
     echo '        <p align="center">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:CopyrightLizenz:Inhalt"'.To_f_hint_attr_html( 'Lizenz des Inhalts: Creative Commons Namensnennung – Keine Bearbeitungen 4.0 International. Details im Impressum.').'>© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0</a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:CopyrightLizenz:Inhalt"'.To_f_hint_attr_html( 'Lizenz des Inhalts: Creative Commons Namensnennung – Keine Bearbeitungen 4.0 International. Details im Impressum.').'>© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten">Impressum</a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten">Impressum</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
     echo '          <a class="footer-version" href="https://github.com/New-Soul-Of-Science-Project/New-Soul-Of-Science-Project-Web/releases#release-v9.47.1-d20261203-t1700" target="_blank"'.To_f_hint_attr_html( 'Version 9.47.1 dieser Website. Öffnet das Release auf GitHub in neuem Fenster.').'>v9.47.1</a>'."\n";
     echo '        </p>'."\n";
@@ -3620,7 +3621,7 @@
     //%!echo '          <input type="hidden" name="cmd" value="_s-xclick">'."\n";
     //%!echo '          <input type="hidden" name="hosted_button_id" value="R8468ZLUN4UPL">'."\n";
     //%!echo '          <input type="image" src="https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
     echo '        </form>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'    </ul>'."\n";
@@ -3691,8 +3692,8 @@
   $NPYo_g_index_SozialeNetzwerkeForenSpenden_ContentList      =
                   array( 'contentlist',
                     array( content_ary => array(
-                      nSOSp_f_tableOfContents_elementAry( 'OM:FrQFT:Impressum:Netzwerke', 'Informiert werden, unterstützen, beteiligen …'),
-                      nSOSp_f_tableOfContents_elementAry( 'OM:FrQFT:Impressum:Spenden', 'Ich freu mich über jede Unterstützung! 💚'),
+                      nSOSp_f_tableOfContents_elementAry( 'OM:nSOSp:Impressum:Netzwerke', 'Informiert werden, unterstützen, beteiligen …'),
+                      nSOSp_f_tableOfContents_elementAry( 'OM:nSOSp:Impressum:Spenden', 'Ich freu mich über jede Unterstützung! 💚'),
                     )));
 
   
