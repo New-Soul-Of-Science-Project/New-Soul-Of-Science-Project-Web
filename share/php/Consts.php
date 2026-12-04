@@ -68,4 +68,6 @@
   const url_abs = 'url_abs';
   const url_rel = 'url_rel';
   const Vid_init = 'Vid_init';
+  const video_image = 'video_image';
+  const video_title = 'video_title';
 ?>

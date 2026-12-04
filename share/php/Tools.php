@@ -4,10 +4,11 @@
   // #: Name:  "Tools.php"
   
   
-  // #: Stand: 04.12.2026, 19:00h
+  // #: Stand: 04.12.2026, 20:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; -: remove, compatible; *: fixed, compatible)
 
+  //           20261204:  +:  "To_f_Paragraph" ("youtube" case):  Der Platzhalter zeigt den Titel des Videos ("video_title") und gegebenenfalls ein Vorschaubild ("video_image").
   //           20261204:  >:  "To_f_Paragraph" ('youtube' case), "To_f_HeaderElements":  Videos werden erst auf Klick von YouTube geladen (Platzhalter und "share/js/YouTube-on-click.js").
   //           20261203:  +:  "$To_g_stillImage", "To_f_Paragraph" ('iframe' case):  The new URL parameter "stillImage" shows an animation as its still image ("print_image") instead of the "iframe", because web archives like archive.today only show a black area. "openAll" may now be combined with other parameters.
   //           20261021:  *:  "To_f_headline_make":  The side menu links did not turn red on hover like all other links: each one got "style=\"color: #505050\"" inline (the "$text_num_color" parameter), and an inline color beats every ":hover" rule in "main.css". The parameter is empty now, the grey and the red hover colour of these links come from "main.css" ("#NavigationMenu table a" / "#NavigationMenu table a:hover") instead.
@@ -2162,10 +2163,17 @@
                       $yt_width  = (int)($value_ary[width]);
                       $yt_height = (int)($value_ary[height]);
                       $yt_watch  = preg_match( '~/embed/([A-Za-z0-9_-]+)~', $value_ary[source], $yt_match) ? 'https://www.youtube.com/watch?v='.$yt_match[1] : $value_ary[source];
-                      echo '            <div class="youtube-placeholder" data-width="'.$yt_width.'" data-height="'.$yt_height.'" style="width: '.$yt_width.'px; max-width: 100%; height: '.$yt_height.'px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 10px; background-color: #EEEEEE; text-align: center;">'."\n";
+                      echo '            <div class="youtube-placeholder" data-width="'.$yt_width.'" data-height="'.$yt_height.'" style="position: relative; overflow: hidden; width: '.$yt_width.'px; max-width: 100%; height: '.$yt_height.'px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 10px; background-color: #EEEEEE; text-align: center;">'."\n";
+                      $yt_image = array_key_exists( video_image, $value_ary);
+                      if ($yt_image)
+                        echo '              <img src="'.htmlspecialchars($value_ary[video_image]).'" alt="" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">'."\n";
+                      echo '              <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px;'.($yt_image ? ' margin-top: auto; padding: 8px 12px; border-radius: 6px; background-color: rgba(255, 255, 255, 0.88);' : '').'">'."\n";
+                      if (array_key_exists( video_title, $value_ary))
+                        echo '              <span style="font-size: 15px; font-weight: 600; color: #222222;">'.htmlspecialchars($value_ary[video_title]).'</span>'."\n";
                       echo '              <button type="button" class="youtube-load own-button own-button-large" data-src="'.htmlspecialchars($value_ary[source]).'">&#9654; Video von YouTube laden</button>'."\n";
                       echo '              <span style="font-size: 11px; color: #505050;">Erst dabei werden Daten an YouTube übertragen.</span>'."\n";
                       echo '              <a href="'.htmlspecialchars($yt_watch).'" target="_blank" style="font-size: 11px;">Auf YouTube ansehen</a>'."\n";
+                      echo '              </div>'."\n";
                       echo '            </div>'."\n";
                       break;
                     case 'iframe':

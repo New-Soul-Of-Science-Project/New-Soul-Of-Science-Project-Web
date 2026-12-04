@@ -4,7 +4,7 @@
 document.addEventListener('click', function (event) {
   var button = event.target.closest ? event.target.closest('.youtube-load') : null;
   if (!button) return;
-  var box = button.parentNode;
+  var box = button.closest('.youtube-placeholder');
   var src = button.getAttribute('data-src');
 
   var frame = document.createElement('iframe');

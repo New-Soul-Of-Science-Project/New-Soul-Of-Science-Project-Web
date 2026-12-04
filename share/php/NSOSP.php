@@ -7,6 +7,7 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  +:  "$..._g_youtube_ary_...":  Neue Einträge "video_title" (Titel des Videos bei YouTube) und, bei den eigenen Videos, "video_image" (selbst gehostetes Vorschaubild) für den Platzhalter vor dem Laden.
   //           20261204:  +:  Eigene Knöpfe:  Gemeinsames Aussehen mit Hover in "share/css/buttons.css" (Klasse "own-button").
   //           20261204:  >:  Spenden-Knöpfe (Seitenmenü und Impressum):  Eigene Knöpfe statt der Grafiken von PayPal, im Seitenmenü mit der Aufschrift "Crowdfunding"; "share/images/btn_donate_SM.gif" gelöscht.
   //           20261204:  +:  "$Glo_g_Site_ary", 'OM:FrQFT:Impressum':  Neuer Abschnitt '...:Datenschutz' (Datenschutzerklärung).
@@ -790,14 +791,14 @@
   // alter Film $FrQFT_g_youtube_ary_Lepton                   = array( source => 'http://www.youtube.com/embed/SFW0iG_D28c?rel=0', width => '420px', height => '426px', name => 'OM:FrQFT:Elementarteilchen:Vid-Lepton',
   // #: Mit Loop. (Parameter siehe 'Tools_vX.php' funktion 'To_f_Paragraph' Parameter "$type = 'youtube'")
   // #!: Derzeit ungenutzt !!! Weil "$FrQFT_g_figure_ary_Lepton_highRes" in Verwendung.
-  $FrQFT_g_youtube_ary_Lepton                   = array( source => 'https://www.youtube-nocookie.com/embed/LsF93WgX9fE?rel=0&loop=1&playlist=LsF93WgX9fE', width => '420px', height => '307px'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $FrQFT_g_youtube_ary_Lepton                   = array( video_title => 'FrQFT - Leptonen-String 3D, elektrisch geladen, 6-wellig neu v01_6', source => 'https://www.youtube-nocookie.com/embed/LsF93WgX9fE?rel=0&loop=1&playlist=LsF93WgX9fE', width => '420px', height => '307px'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Geladenes Lepton mit hypothetischen sechs wellenförmigen Phasen als Näherungsdarstellung. (In Bezug auf die festgelegte Konvention versehentlich ein Antiteilchen in Up-Orientierung.)'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');
   
   // ohne Loop $FrQFT_g_youtube_ary_VakuumElapson            = array( source => 'http://www.youtube.com/embed/XfNlH_aWhrE?rel=0', width => '560', height => '315', name => set local',
   // #: Mit Loop. (Parameter siehe 'Tools_vX.php' funktion 'To_f_Paragraph' Parameter "$type = 'youtube'")
   // #!: Derzeit ungenutzt !!! Weil "$FrQFT_g_figure_ary_VakuumElapson" in Verwendung.
-  $FrQFT_g_youtube_ary_VakuumElapson            = array( source => 'https://www.youtube-nocookie.com/embed/XfNlH_aWhrE?rel=0&loop=1&playlist=XfNlH_aWhrE', width => '560', height => '315', name => 'set local',
+  $FrQFT_g_youtube_ary_VakuumElapson            = array( video_title => 'FrQFT -- Vakuum-Elapsonen-String, mit Wirkungsquanten-Kegel v02', source => 'https://www.youtube-nocookie.com/embed/XfNlH_aWhrE?rel=0&loop=1&playlist=XfNlH_aWhrE', width => '560', height => '315', name => 'set local',
                                                          text => 'Der vereinfachende Film zeigt, wie alle Wirkungsquanten eines Strings miteinander in Wechselwirkung stehen.'."\n".
                                                                   'Die Wechselwirkung zwischen allen Wirkungsquanten ist nur bei einer helixförmigen Spiralgeometrie ihrer Bahn möglich, wenn der String geschlossen ist.'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');
@@ -850,7 +851,7 @@
                                                          text => 'Das Taijitu oder Yin-Yang-Symbol veranschaulicht, dass das Dao eine Einheit hervorbringt, die aus dynamischen Gegensätzen besteht.'."\n".
                                                                   'Durch die dynamischen Gegensätze entsteht die Welt und ihre Natur, die uns Menschen beinhaltet.');
   
-  $NPYo_g_youtube_ary_ChurningTheSeaOfMilk      = array( source => 'https://www.youtube-nocookie.com/embed/Bu9vjNj1sqQ?si=3YDi1CNr3oeqSfWs', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $NPYo_g_youtube_ary_ChurningTheSeaOfMilk      = array( video_title => 'Churning The Sea of Milk? Samudra Manthan Revealed | Praveen Mohan', source => 'https://www.youtube-nocookie.com/embed/Bu9vjNj1sqQ?si=3YDi1CNr3oeqSfWs', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => '›Churning the sea of milk‹ meint ›Das Milchmeer umrühren‹ oder ›Den Milchocean quirlen‹.'."\n".
                                                                    'Dies ist eine zentrale hinduistische Legende, bei der Götter (Devas) und Dämonen (Asuras) gemeinsam den kosmischen Ozean aufwirbelten, um den Nektar der Unsterblichkeit (Amrita) zu gewinnen.'."\n".
                                                                    'Dafür verwendeten sie den Berg Mandara als Quirlstab und die Schlangenkönigin Vasuki als Quirlseil.'."\n".
@@ -858,7 +859,7 @@
                                                                    '');
 
   $NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilk =
-                                                  array( source => 'https://www.youtube-nocookie.com/embed/MItyUwPAjLA?si=cXzh9t8tPMIjJCVp', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+                                                  array( video_title => 'Ayurveda-the Churning of the Ocean of Milk', source => 'https://www.youtube-nocookie.com/embed/MItyUwPAjLA?si=cXzh9t8tPMIjJCVp', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => '›Ayurveda – the Churning of the Ocean of Milk‹ meint ›Ayurveda – Das Umrühren des Milchozeans‹.'."\n".
                                                                    'In diesem Video wird das ›Umrühren des Milchozeans‹ als mythologischer Ursprung des Ayurveda, und damit des Lebens und der Heilung, beschrieben.'."\n".
                                                                    '');
@@ -870,13 +871,13 @@
                                                                    '');
 
   $NPYo_g_youtube_ary_HastDuShivaSchonEinmalSoGesehen =
-                                                  array( source => 'https://www.youtube-nocookie.com/embed/stY3r0bUleI?si=iWhrbvjUEbNvl4uS', width => '315', height => '560'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+                                                  array( video_title => 'Have you ever seen Shiva like this?🤯', source => 'https://www.youtube-nocookie.com/embed/stY3r0bUleI?si=iWhrbvjUEbNvl4uS', width => '315', height => '560'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Der Autor dieses Videos behauptet sogar, dass das englische Wort für Gott, also God oder G-O-D,'."\n".
                                                                    'im hinduistischen Verständnis für Generator, Operator und Destroyer steht.'."\n".
                                                                    '');
   
   $NPYo_g_youtube_ary_SecretSymbolOfShivaExposed =
-                                                  array( source => 'https://www.youtube-nocookie.com/embed/CiIEwN6UVzE?si=tKqW57S_5-Wctgr0', width => '315', height => '560'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+                                                  array( video_title => 'Secret symbol of Shiva exposed!🕉️', source => 'https://www.youtube-nocookie.com/embed/CiIEwN6UVzE?si=tKqW57S_5-Wctgr0', width => '315', height => '560'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Schon Shiva erzählt uns vom Prinzip des Geschlechts, in dem er als Transformator seine weibliche Seite (vornehmlich die Gefühle)'."\n".
                                                                    'mit seiner männlichen (vornehmlich die Handlungen) in Einheit und Einklang bringt.'."\n".
                                                                    '');
@@ -884,21 +885,21 @@
 
 
   $NSOSA_g_youtube_ary_EinLebVerstaendnisYinYang =
-                                                  array( source => 'https://www.youtube-nocookie.com/embed/JV0igRBnQUM?si=H5eGNBVYRx77pKBk', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+                                                  array( video_title => 'Ein lebensnahes Verständnis von Yin und Yang, Sonne und Mond, dem Prinzip des Geschlechts', video_image => $Glo_PathRel_back.'../share/images/YouTube/JV0igRBnQUM.jpg', source => 'https://www.youtube-nocookie.com/embed/JV0igRBnQUM?si=H5eGNBVYRx77pKBk', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Ein lebensnahes Verständnis von Yin und Yang, Sonne und Mond, dem Prinzip des Geschlechts“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
                                                                    'Hier die \jump[https://www.youtube.com/watch?v=JV0igRBnQUM&list=PLagK1_ZceisExXuPb-fg-UbghOBuRC46v]{}{Playliste} zur Reihe.'."\n".
                                                                    '');
   
-  $NSOSA_g_youtube_ary_DemWechselspielVonBewusstsein = array( source => 'https://www.youtube-nocookie.com/embed/jwKjOlLx29k?si=HXVOYuzZZY6xppT0', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $NSOSA_g_youtube_ary_DemWechselspielVonBewusstsein = array( video_title => 'Dem Wechselspiel von Bewusstsein und Unterbewusstsein entspringt unsere Heilung – Psychosomatik', video_image => $Glo_PathRel_back.'../share/images/YouTube/jwKjOlLx29k.jpg', source => 'https://www.youtube-nocookie.com/embed/jwKjOlLx29k?si=HXVOYuzZZY6xppT0', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Dem Wechselspiel von Bewusstsein und Unterbewusstsein entspringt unsere Heilung – Psychosomatik“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
                                                                    'Hier die \jump[https://www.youtube.com/watch?v=JV0igRBnQUM&list=PLagK1_ZceisExXuPb-fg-UbghOBuRC46v]{}{Playliste} zur Reihe.'."\n".
                                                                    '');
   
-  $NSOSA_g_youtube_ary_DieHelixSpirale          = array( source => 'https://www.youtube-nocookie.com/embed/joyy7i-f6Rw?si=hKuo05W4qUvrtq1w', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $NSOSA_g_youtube_ary_DieHelixSpirale          = array( video_title => 'Die Helix-Spirale. Die Zeit in Mythologien, Religionen und Wissenschaft', video_image => $Glo_PathRel_back.'../share/images/YouTube/joyy7i-f6Rw.jpg', source => 'https://www.youtube-nocookie.com/embed/joyy7i-f6Rw?si=hKuo05W4qUvrtq1w', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Die Helix-Spirale. Die Zeit in Mythologien, Religionen und Wissenschaft“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
