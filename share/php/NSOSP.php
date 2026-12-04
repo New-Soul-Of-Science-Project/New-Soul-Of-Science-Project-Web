@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 03.12.2026, 17:00h
+  // #: Stand: 04.12.2026, 19:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  >:  "FrQFT_f_HTML_..." (Google-Übersetzer):  Wird erst auf Klick von Google geladen, siehe "share/js/Translate-on-click.js" (auch in den statischen HTML-Seiten).
   //           20261203:  >:  Release v9.47.1:  "DC.Date", Stand-Angabe und "footer-version" auf den 03.12.2026, 17:00 Uhr.
   //           20261203:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Standbild ("print_image") für den Ausdruck und den Parameter "stillImage".
   //           20261203:  -:  "FrQFT_f_HTML_..." (Seitenkopf und Google-Übersetzer):  Google Analytics vollständig entfernt (auch in "gtag.php", "analyticstracking.php", "GoogleTranlatePatch.js" und den statischen HTML-Seiten).
@@ -3329,12 +3330,8 @@
     // is moved to navigation and back here in file "NSOSP.js"
     echo '<div id="GoogleTranslateNavigation" class="main-google-translate">'."\n";
     echo '  <div id="google_translate_element" class="" style="white-space: normal!important;"></div>'."\n";
-    echo '  <script type="text/javascript">'."\n";
-    echo 'function googleTranslateElementInit() {'."\n";
-    echo '  new google.translate.TranslateElement({pageLanguage: \'de\'}, \'google_translate_element\');'."\n";
-    echo '}'."\n";
-    echo '  </script>'."\n";
-    echo '  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>'."\n";
+    // #: Loads Google's widget only after a click.
+    echo '  <script type="text/javascript" src="'.$Glo_PathRel_back.'../share/js/Translate-on-click.js"></script>'."\n";
     echo '</div>'."\n";
     // patched solution, see: "GoogleTranlatePatch.js"
       // for the second instance of the code see end of content
