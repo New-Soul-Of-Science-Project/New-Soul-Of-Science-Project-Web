@@ -15,6 +15,7 @@ The 'New Soul Of Science Project' website is the most visible part of an initiat
   - [Superial Numbers](#superial-numbers)
   - [Biordinal Numbers](#biordinal-numbers)
   - [Operial-Theory](#operial-theory)
+- a view on the meaning of numbers: [Number Semantics](#number-semantics)
 - and more …
 
 ----
@@ -130,6 +131,24 @@ The predecessors of the limit ordinals. The extension of ordinal numbers to an a
 ### Enlighten the arithmetic
 
 The relationship between counting, the basic arithmetic operations and their expansion. Connect counting, addition, multiplication and the exponent by counting.
+
+----
+
+![Number Semantics](/share/images/Zahlensemantik/Zahlensymantik_header_v01_1.jpg)
+
+## Number Semantics
+
+### (DE: Zahlensemantik)
+
+*by Raimund Welsch*
+
+*On the web: [https://nsosp.org/de/Zahlensemantik](https://nsosp.org/de/Zahlensemantik)*
+
+A theory on the semantics of numbers (in German). The pages are still under construction.
+
+- [Philogie](https://nsosp.org/de/Zahlensemantik/Philogie.php): on the golden ratio φ
+- [Pilogie](https://nsosp.org/de/Zahlensemantik/Pilogie.php): on the number π
+- [Eulogie](https://nsosp.org/de/Zahlensemantik/Eulogie.php): on Euler's number e
 
 ----
 
