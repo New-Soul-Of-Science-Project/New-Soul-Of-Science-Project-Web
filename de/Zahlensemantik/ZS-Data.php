@@ -30,6 +30,8 @@
                             'Raimund Welsch \\\\'."\n".
                             'is licensed under \\\\'."\n".
                             '\jump{OM:nSOSp:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
+             // line at the very bottom of every page; without this entry the one of the project is shown
+             footer_copy_right => '© 2010–2026 by Raimund Welsch is licensed under CC BY-ND 4.0',
              litera_url_rel => $Glo_PathRel_back.'../de/Zahlensemantik/Literatur_de.php',
              litera_bibtex_url_rel => $Glo_PathRel_back.'../share/bibtex/zahlensemantik_bibliographie.bib',
            ),

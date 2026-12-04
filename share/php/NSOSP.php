@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 04.12.2026, 21:00h
+  // #: Stand: 04.12.2026, 23:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  +:  "FrQFT_f_HTML_..." (Seitenfuß), 'footer_copy_right':  Die Copyright-Zeile ganz unten kann je Theorie in der "*-Data.php" gesetzt werden; die Zahlensemantik nennt so Raimund Welsch (neue Konstante in "Consts.php").
   //           20261204:  !:  "$Glo_g_Site_ary":  'OM:FrQFT:Impressum' heißt jetzt 'OM:nSOSp:Impressum'; das Impressum (mit Datenschutzerklärung und Spenden) gilt für die ganze Website und liegt unter "de/New-Soul-Of-Science-Project/".
   //           20261204:  +:  "$..._g_youtube_ary_...":  Neue Einträge "video_title" (Titel des Videos bei YouTube) und, bei den eigenen Videos, "video_image" (selbst gehostetes Vorschaubild) für den Platzhalter vor dem Laden.
   //           20261204:  +:  Eigene Knöpfe:  Gemeinsames Aussehen mit Hover in "share/css/buttons.css" (Klasse "own-button").
@@ -3422,8 +3423,12 @@
     echo '          </li>'."\n";
     echo '        </ul>'."\n";
     echo '        </div>'."\n";
+    // #: Theories of other authors name them here ("footer_copy_right" in their "*-Data.php").
+    $footer_copy_right = array_key_exists( footer_copy_right, $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx])
+                           ? $Glo_g_Site_ary[$Glo_g_Site_activ_GenInfo_idx][footer_copy_right]
+                           : '© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0';
     echo '        <p align="center">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:CopyrightLizenz:Inhalt"'.To_f_hint_attr_html( 'Lizenz des Inhalts: Creative Commons Namensnennung – Keine Bearbeitungen 4.0 International. Details im Impressum.').'>© 1986–2026 by Wolfgang Huß und Media Line Digital e.K. is licensed under CC BY-ND 4.0</a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:CopyrightLizenz:Inhalt"'.To_f_hint_attr_html( 'Lizenz des Inhalts: Creative Commons Namensnennung – Keine Bearbeitungen 4.0 International. Details im Impressum.').'>'.$footer_copy_right.'</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";
     echo '          <a href="'.$Glo_PathRel_back.'../de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten">Impressum</a>'."\n";
     echo '          &nbsp; &nbsp; &#149; &nbsp; &nbsp;'."\n";

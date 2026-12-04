@@ -16,6 +16,7 @@
   const favicons_url_rel_opt = 'favicons_url_rel_opt';
   const Fig_init = 'Fig_init';
   const font_ary = 'font_ary';
+  const footer_copy_right = 'footer_copy_right';
   const header_bgcolor = 'header_bgcolor';
   const header_links_marginLeft = 'header_links_marginLeft';
   const header_pict_alt = 'header_pict_alt';
