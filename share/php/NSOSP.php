@@ -7,6 +7,7 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  >:  "$FrQFT_g_youtube_ary_Lepton", "$FrQFT_g_youtube_ary_VakuumElapson":  Jetzt ebenfalls über "youtube-nocookie.com" (datensparsamer Modus).
   //           20261204:  >:  "FrQFT_f_HTML_..." (Google-Übersetzer):  Wird erst auf Klick von Google geladen, siehe "share/js/Translate-on-click.js" (auch in den statischen HTML-Seiten).
   //           20261203:  >:  Release v9.47.1:  "DC.Date", Stand-Angabe und "footer-version" auf den 03.12.2026, 17:00 Uhr.
   //           20261203:  +:  "$SupNum_g_iframe_ary_FlaecheStreifen":  Standbild ("print_image") für den Ausdruck und den Parameter "stillImage".
@@ -786,14 +787,14 @@
   // alter Film $FrQFT_g_youtube_ary_Lepton                   = array( source => 'http://www.youtube.com/embed/SFW0iG_D28c?rel=0', width => '420px', height => '426px', name => 'OM:FrQFT:Elementarteilchen:Vid-Lepton',
   // #: Mit Loop. (Parameter siehe 'Tools_vX.php' funktion 'To_f_Paragraph' Parameter "$type = 'youtube'")
   // #!: Derzeit ungenutzt !!! Weil "$FrQFT_g_figure_ary_Lepton_highRes" in Verwendung.
-  $FrQFT_g_youtube_ary_Lepton                   = array( source => 'https://www.youtube.com/embed/LsF93WgX9fE?rel=0&loop=1&playlist=LsF93WgX9fE', width => '420px', height => '307px'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $FrQFT_g_youtube_ary_Lepton                   = array( source => 'https://www.youtube-nocookie.com/embed/LsF93WgX9fE?rel=0&loop=1&playlist=LsF93WgX9fE', width => '420px', height => '307px'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Geladenes Lepton mit hypothetischen sechs wellenförmigen Phasen als Näherungsdarstellung. (In Bezug auf die festgelegte Konvention versehentlich ein Antiteilchen in Up-Orientierung.)'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');
   
   // ohne Loop $FrQFT_g_youtube_ary_VakuumElapson            = array( source => 'http://www.youtube.com/embed/XfNlH_aWhrE?rel=0', width => '560', height => '315', name => set local',
   // #: Mit Loop. (Parameter siehe 'Tools_vX.php' funktion 'To_f_Paragraph' Parameter "$type = 'youtube'")
   // #!: Derzeit ungenutzt !!! Weil "$FrQFT_g_figure_ary_VakuumElapson" in Verwendung.
-  $FrQFT_g_youtube_ary_VakuumElapson            = array( source => 'https://www.youtube.com/embed/XfNlH_aWhrE?rel=0&loop=1&playlist=XfNlH_aWhrE', width => '560', height => '315', name => 'set local',
+  $FrQFT_g_youtube_ary_VakuumElapson            = array( source => 'https://www.youtube-nocookie.com/embed/XfNlH_aWhrE?rel=0&loop=1&playlist=XfNlH_aWhrE', width => '560', height => '315', name => 'set local',
                                                          text => 'Der vereinfachende Film zeigt, wie alle Wirkungsquanten eines Strings miteinander in Wechselwirkung stehen.'."\n".
                                                                   'Die Wechselwirkung zwischen allen Wirkungsquanten ist nur bei einer helixförmigen Spiralgeometrie ihrer Bahn möglich, wenn der String geschlossen ist.'."\n".
                                                                   '\const{FrQFT_g_text_WQSWQMenge}');

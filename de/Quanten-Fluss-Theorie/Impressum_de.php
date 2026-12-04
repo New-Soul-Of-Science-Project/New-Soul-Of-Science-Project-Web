@@ -262,13 +262,6 @@
                     'Vor der Erwägung einer Abmahnung, nehmen sie bitte Kontakt mit mir auf, um zu klären, wie mögliche Probleme auf dieser Website ohne großen Kostenaufwand behoben werden können. \\\\'."\n".
                     'Es gilt ausschließlich das Recht der Bundesrepublik Deutschland. Gerichtsstand ist Hamburg.'."\n".
                     ''))),
-                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Haftungshinweis:XXX', text =>
-                      
-                'Alternative Streitbeilegung', subline =>
-                  '')),
-                  array( 'text', array( text => array(
-                    'Die Europäische Kommission stellt eine Plattform für die außergerichtliche Online-Streitbeilegung (OS-Plattform) bereit, aufrufbar unter \\url{https://ec.europa.eu/odr}.'."\n".
-                    ''))),
               )
           ); ?>
 
@@ -303,17 +296,22 @@
                       
                 'Open Sans Font')),
                   array( 'text', array( text => array(
-                    'Der überwiegende Teil dieser Internetseite ist im wunderbaren und frei verfügbaren Font Open Sans gestaltet.'."\n"))),
+                    'Der überwiegende Teil dieser Internetseite ist im wunderbaren und frei verfügbaren Font Open Sans gestaltet.'."\n".
+                    'Die Schriftdateien liegen auf dem Server dieser Website, sie werden nicht von Google geladen.'."\n"))),
                   array( 'text', array( text => array(
                     'Homepage: \\jump[https://www.opensans.com]{}{opensans.com}'."\n"))),
                   array( 'text', array( text => array(
-                    '\\bold{License:}'."\n"))),
+                    '\\bold{License Open Sans:}'."\n"))),
                   array( 'text', array( text => array(
-                    'Copyright 2010 Steve Matteson'."\n"))),
+                    'Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)'."\n"))),
                   array( 'text', array( text => array(
-                    '    \\url{http://www.apache.org/licenses/LICENSE-2.0}'."\n"))),
+                    'SIL Open Font License, Version 1.1: \\url{https://openfontlicense.org}'."\n"))),
                   array( 'text', array( text => array(
-                    'Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.'."\n"))),
+                    '\\bold{License Open Sans Condensed:}'."\n"))),
+                  array( 'text', array( text => array(
+                    'Digitized data copyright © 2011, Google Corporation.'."\n"))),
+                  array( 'text', array( text => array(
+                    'Apache License, Version 2.0: \\url{http://www.apache.org/licenses/LICENSE-2.0}'."\n"))),
                       
                   array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:CopyrightLizenz:EyeOfHorus', text =>
                       
