@@ -19,7 +19,7 @@
                       
                   array( 'text', array( text => array(
                     'Ich bin dabei mein Angebot zum NaPhil-Yoga, zum \jump{OM:SpaLeb:Home}{›Spannungsspiel des Lebens‹} und zur \jump{OM:FrQFT:Home}{Quanten-Fluss-Theorie} aufzubauen.'."\n".
-                    'Findest du nicht, was du dir vorstellst und hast Anregungen für mich oder eine Nachfrage, dann nehme gerne \jump{OM:FrQFT:Impressum}{Kontakt} mit mir auf.'."\n"))),
+                    'Findest du nicht, was du dir vorstellst und hast Anregungen für mich oder eine Nachfrage, dann nehme gerne \jump{OM:nSOSp:Impressum}{Kontakt} mit mir auf.'."\n"))),
                       
                   array( 'jumplist', array(
                       //array(  jump_name => 'OM:SpaLeb:X'),
@@ -80,7 +80,7 @@
                     'X'."\n"))),*/
                       
                   array( 'jumplist', array(
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
               )
           ); ?>
@@ -105,7 +105,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:SpaLeb:Meetup-Yoga-Meets-Wissenschaft', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   array( 'text', array( text => array(
@@ -136,7 +136,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:NPYo:Meetup-LGBT-Spiritual-Hamburg', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   array( 'text', array( text => array(
@@ -167,7 +167,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:FrQFT:Meetup-Physik-Neu-Sehen-Ergruenden', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   array( 'text', array( text => array(
@@ -210,7 +210,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:SpaLeb:Vor-Physik-Achtsamkeit-und-Yoga', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   array( 'text', array( text => array(
@@ -254,7 +254,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:SpaLeb:Vor-PerspektivW-AmbiguitaetsT-Entscheid-Demokra', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   array( 'text', array( text => array(
@@ -287,7 +287,7 @@
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:NPYo:WS-Achtsamkeitsprozess-WoPhysikAufYogaTrifft', title_site => 'Details'),
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
                       
                   /*array( 'text', array( text => array(

@@ -145,8 +145,8 @@
                   array( 'text', array( text => array(
                     'Dies ist die Startseite der kompletten Arbeit.'."\n".
                     'Bitte wähle den direkten Zugang zu den einzelnen Themen über das nachfolgende \\jump{OM:VRT:Home:Inhalt}{Inhaltsverzeichnis}.'."\n",
-                      'Bei Nachfragen und Interesse an einer \\jump{OM:FrQFT:Impressum:Netzwerke}{Diskussion}, \\jump{OM:FrQFT:Impressum:Netzwerke}{Kritik} oder \\jump{OM:FrQFT:Impressum:Beteiligung}{Beteiligung} lade ich herzlich ein \\jump{OM:FrQFT:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
-                    'Auch eine Unterstützung durch \\jump{OM:FrQFT:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
+                      'Bei Nachfragen und Interesse an einer \\jump{OM:nSOSp:Impressum:Netzwerke}{Diskussion}, \\jump{OM:nSOSp:Impressum:Netzwerke}{Kritik} oder \\jump{OM:nSOSp:Impressum:Beteiligung}{Beteiligung} lade ich herzlich ein \\jump{OM:nSOSp:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
+                    'Auch eine Unterstützung durch \\jump{OM:nSOSp:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
                   /*array( 'text', array( text => array(
                     '\\italic{Bitte beachte, dass diese Seiten im Aufbau befindlich sind. Es sind weder alle entwickelten Ideen eingepflegt, noch sind alle Texte vollständig.'."\n".
                     'Sollte letzteres der Fall sein, so sind \\color{*Bearb}{violette} Markierungen angebracht.'."\n".

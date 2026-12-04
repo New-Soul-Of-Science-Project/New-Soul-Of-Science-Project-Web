@@ -225,8 +225,8 @@
                     'Dies ist die Startseite der kompletten Arbeit.'."\n".
                     'Bitte wähle den direkten Zugang zu den einzelnen Themen über das nachfolgende \jump{OM:SupNum:Home:Inhalt}{Inhaltsverzeichnis}.'."\n".
                     'Die \jump{OM:SupNum:Einleitung}{Einleitung} zu den Superial-Zahlen bietet einen Überblick über die grundlegende Herleitung.'."\n".
-                    'Bei Nachfragen und Interesse an einer Diskussion, Kritik oder Beteiligung lade ich herzlich ein \jump{OM:FrQFT:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
-                    'Auch eine Unterstützung durch \jump{OM:FrQFT:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
+                    'Bei Nachfragen und Interesse an einer Diskussion, Kritik oder Beteiligung lade ich herzlich ein \jump{OM:nSOSp:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
+                    'Auch eine Unterstützung durch \jump{OM:nSOSp:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                         // #: Text so auch auf der Seite "OM:NPYo:Home". Durch eine Konstante ersetzen, in der der Hinweis auf den Haftungsausschluss durch eine Wild-Card der aktuellen Seite ersetzt ist. Z.B. "!:Haftungsausschluss".

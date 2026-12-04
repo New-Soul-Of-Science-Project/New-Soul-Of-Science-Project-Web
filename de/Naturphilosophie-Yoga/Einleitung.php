@@ -1292,7 +1292,7 @@
                                            
                 'Individuelle Buchung')),
                   array( 'text', array( text => array(
-                    'Buchungen zu den Themen ›Naturphilosophie-Yoga‹ und \\jump{OM:SpaLeb:Home}{›Spannungsspiel des Lebens‹} für Vorträge, Beratungen und Anleitungen sowie für individuelles Training bitte unter: \\jump{OM:FrQFT:Impressum}{0173.6226091}'."\n"))),
+                    'Buchungen zu den Themen ›Naturphilosophie-Yoga‹ und \\jump{OM:SpaLeb:Home}{›Spannungsspiel des Lebens‹} für Vorträge, Beratungen und Anleitungen sowie für individuelles Training bitte unter: \\jump{OM:nSOSp:Impressum}{0173.6226091}'."\n"))),
                       
                   array( 'jumplist', array(
                       //array(  jump_name => 'OM:NPYo:Einleitung:GeschenkVerlust'),

@@ -1,0 +1,39 @@
+/* #: The site's own simple buttons: donation ("NSOSP.php", imprint), translator ("Translate-on-click.js")
+      and video placeholder ("Tools.php"). The size is set per use. */
+
+.own-button {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 19px;
+  padding: 0 8px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  color: #222222;
+  background-color: #EEEEEE;
+  border: 1px solid #888888;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.own-button:hover,
+.own-button:focus-visible,
+a:focus-visible > .own-button {
+  background-color: #FFFFFF;
+  border-color: #333333;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+}
+
+.own-button:active {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transform: translateY(0);
+}
+
+.own-button-large {
+  font-size: 15px;
+  line-height: normal;
+  padding: 8px 16px;
+}
