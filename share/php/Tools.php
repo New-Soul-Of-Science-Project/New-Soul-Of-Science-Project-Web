@@ -2163,7 +2163,7 @@
                       $yt_height = (int)($value_ary[height]);
                       $yt_watch  = preg_match( '~/embed/([A-Za-z0-9_-]+)~', $value_ary[source], $yt_match) ? 'https://www.youtube.com/watch?v='.$yt_match[1] : $value_ary[source];
                       echo '            <div class="youtube-placeholder" data-width="'.$yt_width.'" data-height="'.$yt_height.'" style="width: '.$yt_width.'px; max-width: 100%; height: '.$yt_height.'px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 10px; background-color: #EEEEEE; text-align: center;">'."\n";
-                      echo '              <button type="button" class="youtube-load" data-src="'.htmlspecialchars($value_ary[source]).'" style="font-size: 16px; padding: 8px 14px; cursor: pointer;">&#9654; Video von YouTube laden</button>'."\n";
+                      echo '              <button type="button" class="youtube-load own-button own-button-large" data-src="'.htmlspecialchars($value_ary[source]).'">&#9654; Video von YouTube laden</button>'."\n";
                       echo '              <span style="font-size: 11px; color: #505050;">Erst dabei werden Daten an YouTube übertragen.</span>'."\n";
                       echo '              <a href="'.htmlspecialchars($yt_watch).'" target="_blank" style="font-size: 11px;">Auf YouTube ansehen</a>'."\n";
                       echo '            </div>'."\n";

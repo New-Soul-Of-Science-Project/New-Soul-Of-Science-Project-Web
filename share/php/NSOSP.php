@@ -3,10 +3,13 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 04.12.2026, 19:00h
+  // #: Stand: 04.12.2026, 20:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261204:  +:  Eigene Knöpfe:  Gemeinsames Aussehen mit Hover in "share/css/buttons.css" (Klasse "own-button").
+  //           20261204:  >:  Spenden-Knöpfe (Seitenmenü und Impressum):  Eigene Knöpfe statt der Grafiken von PayPal, im Seitenmenü mit der Aufschrift "Crowdfunding"; "share/images/btn_donate_SM.gif" gelöscht.
+  //           20261204:  +:  "$Glo_g_Site_ary", 'OM:FrQFT:Impressum':  Neuer Abschnitt '...:Datenschutz' (Datenschutzerklärung).
   //           20261204:  >:  "$FrQFT_g_youtube_ary_Lepton", "$FrQFT_g_youtube_ary_VakuumElapson":  Jetzt ebenfalls über "youtube-nocookie.com" (datensparsamer Modus).
   //           20261204:  >:  "FrQFT_f_HTML_..." (Google-Übersetzer):  Wird erst auf Klick von Google geladen, siehe "share/js/Translate-on-click.js" (auch in den statischen HTML-Seiten).
   //           20261203:  >:  Release v9.47.1:  "DC.Date", Stand-Angabe und "footer-version" auf den 03.12.2026, 17:00 Uhr.
@@ -1199,6 +1202,8 @@
                   'OM:FrQFT:Impressum:Supporter' => array( headline_text => 'Spender und Unterstützer', headline_text_short => 'Spender und Unterstützer'),
                              
                   'OM:FrQFT:Impressum:Haftungshinweis' => array( headline_text => 'Haftungshinweis', headline_text_short => 'Haftungshinweis'),
+                             
+                  'OM:FrQFT:Impressum:Datenschutz' => array( headline_text => 'Datenschutzerklärung', headline_text_short => 'Datenschutz'),
                              
                   'OM:FrQFT:Impressum:CopyrightLizenz' => array( headline_text => 'Copyrights und Lizenzen', headline_text_short => 'Copyrights und Lizenzen'),
                     'OM:FrQFT:Impressum:CopyrightLizenz:Inhalt' => array( headline_text => 'Copyright des Inhalts', headline_text_short => 'Copyright des Inhalts'),
@@ -3254,6 +3259,7 @@
     echo '          -->'."\n";
     echo '    </script>'."\n";
     echo '    <link rel="stylesheet" type="text/css" href="'.$Glo_PathRel_back.'../share/css/main.css" media="screen" />'."\n";
+    echo '    <link rel="stylesheet" type="text/css" href="'.$Glo_PathRel_back.'../share/css/buttons.css" />'."\n";
     echo '    <link rel="stylesheet" type="text/css" href="'.$Glo_PathRel_back.'../share/css/reset.yui.css" media="print" />'."\n";
     echo '    <link rel="stylesheet" type="text/css" href="'.$Glo_PathRel_back.'../share/css/font.yui.css" media="print" />'."\n";
     echo '    <link rel="stylesheet" type="text/css" href="'.$Glo_PathRel_back.'../share/css/grid.af-33.css" media="print" />'."\n";
@@ -3345,11 +3351,10 @@
 
     echo '<div class="main-paypal">'."\n";
     echo '        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" style="">'."\n";
-    echo '          <sup>Crowdfunding:</sup> '."\n";
     //%!echo '          <input type="hidden" name="cmd" value="_s-xclick">'."\n";
     //%!echo '          <input type="hidden" name="hosted_button_id" value="R8468ZLUN4UPL">'."\n";
     //%!echo '          <input type="image" src="https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <img src="'.$Glo_PathRel_back.'../share/images/btn_donate_SM.gif" width="86px" height="21px" alt="Spenden"> </a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
     echo '        </form>'."\n";
     echo '</div>'."\n";
 
@@ -3611,11 +3616,10 @@
     echo $offset.'      </li>'."\n";
     echo $offset.'      <li>'."\n";
     echo '        <form class="main-paypal-content" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" style="display: inline;">'."\n";
-    echo '          <sup>Crowdfunding:</sup> '."\n";
     //%!echo '          <input type="hidden" name="cmd" value="_s-xclick">'."\n";
     //%!echo '          <input type="hidden" name="hosted_button_id" value="R8468ZLUN4UPL">'."\n";
     //%!echo '          <input type="image" src="https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">'."\n";
-    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <img src="'.$Glo_PathRel_back.'../share/images/btn_donate_SM.gif" width="86px" height="21px" alt="Spenden"> </a>'."\n";
+    echo '          <a href="'.$Glo_PathRel_back.'../de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Spenden"> <span class="own-button">Crowdfunding</span> </a>'."\n";
     echo '        </form>'."\n";
     echo $offset.'      </li>'."\n";
     echo $offset.'    </ul>'."\n";

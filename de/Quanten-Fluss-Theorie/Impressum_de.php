@@ -213,8 +213,7 @@
                     '<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">'."\n".
                     '  <input type="hidden" name="cmd" value="_s-xclick">'."\n".
                     '  <input type="hidden" name="hosted_button_id" value="R8468ZLUN4UPL">'."\n".
-                    '  <input type="image" src="https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">'."\n".
-                    '  <img alt="" border="0" src="https://www.paypalobjects.com/de_DE/i/scr/pixel.gif" width="1" height="1">'."\n".
+                    '  <button type="submit" name="submit" class="own-button own-button-large">Mit PayPal spenden</button>'."\n".
                     '</form>'."\n"))),
               )
           ); ?>
@@ -261,6 +260,95 @@
                     '\\\\'."\n".
                     'Vor der Erwägung einer Abmahnung, nehmen sie bitte Kontakt mit mir auf, um zu klären, wie mögliche Probleme auf dieser Website ohne großen Kostenaufwand behoben werden können. \\\\'."\n".
                     'Es gilt ausschließlich das Recht der Bundesrepublik Deutschland. Gerichtsstand ist Hamburg.'."\n".
+                    ''))),
+              )
+          ); ?>
+
+		    	<!  • Datenschutz  >
+          <?php $Sc_g_equation_auto_num = 0; ?>
+          <?php To_f_Chapter_v1( $Sc_g_Text_replace_ary, $Sc_g_Text_replace_preg_ary, '          ', 'showContent',
+            'OM:FrQFT:Impressum:Datenschutz',
+              '', 'Sc_f_Paragraph',
+                array(
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Verantwortlich')),
+                  array( 'text', array( text => array(
+                    'Verantwortlich für die Datenverarbeitung auf dieser Website ist: \\\\'."\n".
+                    'Media Line Digital e.K., Inhaber Wolfgang Huß \\\\'."\n".
+                    'Steinburger Straße 38, 22527 Hamburg, Deutschland'."\n",
+                    'Die Kontaktdaten findest du bei den \\jump{OM:FrQFT:Impressum:Inhaberdaten}{Inhaberdaten}.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Das Wichtigste in Kürze')),
+                  array( 'text', array( text => array(
+                    'Diese Website verwendet keine Analyse- oder Werbedienste und setzt selbst keine Cookies.'."\n".
+                    'Es gibt kein Kontaktformular, keinen Newsletter und keine Benutzerkonten.'."\n".
+                    'Schriften, Programmbibliotheken und 3D-Animationen werden vom Server dieser Website geladen.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Hosting und Server-Protokolle')),
+                  array( 'text', array( text => array(
+                    'Die Website wird für uns von Webcraft-Media (Ulf Gebhardt), Alsbacher Straße 22, 64673 Zwingenberg, Deutschland betrieben.'."\n".
+                    'Der Server läuft bei der Hetzner Online GmbH in Deutschland.'."\n",
+                    'Beim Aufruf einer Seite überträgt dein Browser technisch notwendige Daten, die in Protokollen des Servers gespeichert werden können:'."\n".
+                      'IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse, zuvor besuchte Seite sowie Angaben zu Browser und Betriebssystem.'."\n".
+                      'Dies dient dem sicheren und störungsfreien Betrieb der Website.'."\n".
+                      'Rechtsgrundlage ist unser berechtigtes Interesse daran (Artikel 6 Absatz 1 Buchstabe f der Datenschutz-Grundverordnung).'."\n",
+                    'Speicherdauer der Protokolle: \\color{*Bearb}{(Noch mit dem Hoster zu klären: Umfang der gespeicherten IP-Adresse und Löschfrist)}'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Google-Übersetzer')),
+                  array( 'text', array( text => array(
+                    'Der Google-Übersetzer wird erst geladen, wenn du auf den Knopf ›Google Translate‹ klickst.'."\n".
+                    'Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.'."\n".
+                    'Dabei erhält Google unter anderem deine IP-Adresse und die Inhalte der zu übersetzenden Seite; Daten können auch in die USA übertragen werden.'."\n".
+                    'Wählst du eine Sprache, speichert der Übersetzer diese Wahl in einem Cookie namens ›googtrans‹.'."\n".
+                    'Solange dieses Cookie vorhanden ist, wird der Übersetzer auf den folgenden Seiten ohne erneuten Klick geladen.'."\n".
+                    'Rechtsgrundlage ist deine Einwilligung durch den Klick (Artikel 6 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung).'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Videos von YouTube')),
+                  array( 'text', array( text => array(
+                    'Videos von YouTube werden erst geladen, wenn du sie anklickst, und zwar im erweiterten Datenschutzmodus (›youtube-nocookie.com‹).'."\n".
+                    'Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.'."\n".
+                    'Mit dem Klick erhält Google unter anderem deine IP-Adresse; Daten können auch in die USA übertragen werden.'."\n".
+                    'Rechtsgrundlage ist deine Einwilligung durch den Klick (Artikel 6 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung).'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'PayPal')),
+                  array( 'text', array( text => array(
+                    'Für Spenden kannst du PayPal nutzen. Anbieter ist die PayPal (Europe) S.à r.l. et Cie, S.C.A., 22–24 Boulevard Royal, 2449 Luxemburg.'."\n".
+                      'Der Spenden-Knopf ist ein eigener Knopf dieser Website, beim Öffnen der Seite erhält PayPal also keine Daten.'."\n".
+                      'Klickst du auf den Knopf, wirst du zu PayPal weitergeleitet, und es gelten die Datenschutzbestimmungen von PayPal.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Spenden und Liste der Unterstützer')),
+                  array( 'text', array( text => array(
+                    'Wenn du spendest, verarbeiten wir die dabei übermittelten Angaben, um die Spende zuzuordnen und gesetzliche Aufbewahrungspflichten zu erfüllen.'."\n".
+                    'Namen erscheinen in der Liste der Spender und Unterstützer nur mit Einwilligung.'."\n".
+                    'Du kannst die Einwilligung jederzeit für die Zukunft widerrufen, dann entfernen wir den Eintrag.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Kontakt per E-Mail oder Telefon')),
+                  array( 'text', array( text => array(
+                    'Wenn du uns schreibst oder anrufst, verarbeiten wir deine Angaben, um dein Anliegen zu beantworten.'."\n".
+                    'Wir löschen sie, wenn sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Links zu anderen Websites')),
+                  array( 'text', array( text => array(
+                    'Links, zum Beispiel zu Facebook, GitHub, zur WayBack Machine oder zu archive.today, übertragen erst beim Anklicken Daten an diese Anbieter.'."\n".
+                    'Dort gelten deren Datenschutzbestimmungen.'."\n".
+                    ''))),
+                  array( 'headline', array( jump_name => 'OM:FrQFT:Impressum:Datenschutz:X', text =>
+                      'Deine Rechte')),
+                  array( 'text', array( text => array(
+                    'Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit'."\n".
+                    'sowie das Recht, einer Verarbeitung zu widersprechen, die auf berechtigtem Interesse beruht.'."\n".
+                    'Eine erteilte Einwilligung kannst du jederzeit für die Zukunft widerrufen.'."\n",
+                    'Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, in Hamburg beim'."\n".
+                      'Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit.'."\n",
+                    'Stand: Dezember 2026'."\n".
                     ''))),
               )
           ); ?>

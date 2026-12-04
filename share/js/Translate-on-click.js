@@ -4,6 +4,15 @@
 // the widget is loaded right away, so the translation stays active on the following pages.
 // Non-ASCII characters are written as escapes, because some old static pages are not UTF-8 encoded.
 (function () {
+  // the old static pages do not link the button styles themselves
+  var self = document.currentScript;
+  if (self && !document.querySelector('link[href*="css/buttons.css"]')) {
+    var style = document.createElement('link');
+    style.rel = 'stylesheet';
+    style.href = self.src.replace(/js\/Translate-on-click\.js.*$/, 'css/buttons.css');
+    document.head.appendChild(style);
+  }
+
   var box = document.getElementById('google_translate_element');
   if (!box) return;
 
@@ -24,10 +33,9 @@
 
   var button = document.createElement('button');
   button.type = 'button';
-  button.className = 'notranslate';
+  button.className = 'notranslate own-button';
   button.textContent = 'Google Translate';
-  button.title = 'Lädt den Übersetzer von Google. Erst dabei werden Daten an Google übertragen.';
-  button.style.cssText = 'font-size: inherit; white-space: nowrap; cursor: pointer;';
+  button.title = 'L\u00e4dt den \u00dcbersetzer von Google. Erst dabei werden Daten an Google \u00fcbertragen.';
   button.addEventListener('click', load);
   box.appendChild(button);
 })();
