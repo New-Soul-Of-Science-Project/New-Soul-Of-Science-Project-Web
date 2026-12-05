@@ -7,6 +7,8 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261205:  +:  "$NPYo_g_youtube_ary_SamudraManthanTeil1" bis "...Teil4":  Vierteilige Video-Reihe für 'OM:NPYo:Anker-im-Milchocean'.
+  //           20261205:  !:  "$NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilkHinduMetho" (Video bei YouTube nicht mehr abrufbar) ist ersetzt durch "$NPYo_g_youtube_ary_TheStoryOfSamudraManthan".
   //           20261205:  >:  "FrQFT_f_HTML_..." (Meta-Element "author"):  Ohne E-Mail-Adresse, damit sie nicht lesbar im Quelltext steht (auch in den statischen HTML-Seiten); für Besucher setzt "nospam.js" die Adresse mit "@" zusammen.
   //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
   //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningMilkOceanEastGallery":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
@@ -872,10 +874,9 @@
                                                                    'In diesem Video wird das ›Umrühren des Milchozeans‹ als mythologischer Ursprung des Ayurveda, und damit des Lebens und der Heilung, beschrieben.'."\n".
                                                                    '');
 
-  $NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilkHinduMetho =
-                                                  array( source => 'https://www.youtube-nocookie.com/embed/oLM176M10HI?si=g5U0S30el9pawjD6', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
-                                                         text => '›The Churning of the Ocean of Milk | Hindu Mythology‹ meint ›Das Umrühren des Milchozeans‹.'."\n".
-                                                                   'In diesem Video wird das ›Umrühren des Milchozeans‹ als kosmologische Schöpfungsgeschichte dargestellt.'."\n".
+  $NPYo_g_youtube_ary_TheStoryOfSamudraManthan =
+                                                  array( video_title => 'The Story of Samudra Manthan | Churning Of Ocean', source => 'https://www.youtube-nocookie.com/embed/BZYTAkkrgMY', width => '560', height => '315', name => 'set local',
+                                                         text => 'Die Geschichte von ›Samudra Manthan‹, dem ›Umrühren des Milchozeans‹.'."\n".
                                                                    '');
 
   $NPYo_g_youtube_ary_SamudraManthanTrailer =
@@ -897,6 +898,27 @@
   $NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage =
                                                   array( video_title => 'Churning of the Sea of Milk', source => 'https://www.youtube-nocookie.com/embed/M2uclY2mmdw', width => '560', height => '315', name => 'set local',
                                                          text => 'Video von Dr. Christine Page zum ›Umrühren des Milchozeans‹.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_SamudraManthanTeil1 =
+                                                  array( video_title => 'Samudra Manthan Part 1: Battle for Immortality & The Rise of Divine KURMA Avatar', source => 'https://www.youtube-nocookie.com/embed/d1FI9nLDMJU', width => '560', height => '315', name => 'set local',
+                                                         text => 'Teil 1 von 4: Der Kampf um die Unsterblichkeit und der Aufstieg des göttlichen Avatars Kurma.'."\n".
+                                                                   'Gesprochen wird Hindi, mit deutschen und englischen Untertiteln. Die Reihe ist nach Angabe des Kanals mit künstlicher Intelligenz erstellt.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_SamudraManthanTeil2 =
+                                                  array( video_title => 'Samudra Manthan Part 2: How Maa Tara Saved Mahadev from Halahal', source => 'https://www.youtube-nocookie.com/embed/2sShp3PNlYA', width => '560', height => '315', name => 'set local',
+                                                         text => 'Teil 2 von 4: Wie Maa Tara Mahadev (Shiva) vor dem Gift Halahala rettet.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_SamudraManthanTeil3 =
+                                                  array( video_title => 'Samudra Manthan Part 3: Cosmic Reunion of Lakshmi Narayan and Emergence of Ratnas', source => 'https://www.youtube-nocookie.com/embed/aZfh27Y3uVQ', width => '560', height => '315', name => 'set local',
+                                                         text => 'Teil 3 von 4: Die Wiedervereinigung von Lakshmi und Narayana und das Erscheinen der Schätze (Ratnas).'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_SamudraManthanTeil4 =
+                                                  array( video_title => 'The Final Battle for Immortality: How Devas Got the Amrit?', source => 'https://www.youtube-nocookie.com/embed/8LUPxK2s4tY', width => '560', height => '315', name => 'set local',
+                                                         text => 'Teil 4 von 4: Die Götter erhalten das Amrita, den Nektar der Unsterblichkeit, durch Vishnu in Gestalt der Mohini.'."\n".
                                                                    '');
 
   $NPYo_g_youtube_ary_HastDuShivaSchonEinmalSoGesehen =

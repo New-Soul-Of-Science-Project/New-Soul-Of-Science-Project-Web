@@ -554,8 +554,12 @@
                     '\color{*Bearb}{(In Arbeit …)}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Vortext:YouTube-ChurningTheSeaOfMilk}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilk}'."\n",
-                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheStoryOfSamudraManthan}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil1}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil2}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil3}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil4}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningSeaOfMilkGalleryAngkorWat}'."\n",
                       '\color{*Bearb}{(In Arbeit …)}'."\n".
                     ''))),
@@ -568,7 +572,7 @@
                     ''))),
 
                   array( 'youtube',
-                    array_merge( $NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilkHinduMetho, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho'))),
+                    array_merge( $NPYo_g_youtube_ary_TheStoryOfSamudraManthan, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheStoryOfSamudraManthan'))),
 
                   array( 'text', array( text => array(
                     '\color{*Bearb}{(In Arbeit …)}'."\n".
@@ -580,6 +584,18 @@
                   array( 'text', array( text => array(
                     '\color{*Bearb}{(In Arbeit …)}'."\n".
                     ''))),
+
+                  array( 'youtube',
+                    array_merge( $NPYo_g_youtube_ary_SamudraManthanTeil1, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil1'))),
+
+                  array( 'youtube',
+                    array_merge( $NPYo_g_youtube_ary_SamudraManthanTeil2, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil2'))),
+
+                  array( 'youtube',
+                    array_merge( $NPYo_g_youtube_ary_SamudraManthanTeil3, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil3'))),
+
+                  array( 'youtube',
+                    array_merge( $NPYo_g_youtube_ary_SamudraManthanTeil4, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil4'))),
 
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:NPYo:Anker-im-Milchocean:Vishnu'),

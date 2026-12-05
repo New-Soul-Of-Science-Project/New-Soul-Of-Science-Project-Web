@@ -84,8 +84,12 @@
 
         'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans' => array( headline_text => 'Das Umrühren des Milchoceans'/*, headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilk' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
-            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheStoryOfSamudraManthan' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil1' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil2' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil3' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil4' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
 
         'OM:NPYo:Anker-im-Milchocean:Vishnu' => array( headline_text => 'Vishnu'/*, headline_text_short => 'X' */),
 
