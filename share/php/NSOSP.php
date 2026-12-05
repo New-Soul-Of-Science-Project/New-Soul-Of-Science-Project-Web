@@ -3,10 +3,14 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 04.12.2026, 23:00h
+  // #: Stand: 05.12.2026, 18:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
+  //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningMilkOceanEastGallery":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
+  //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningSeaOfMilkGalleryAngkorWat":  Neues Video des World Monuments Fund für 'OM:NPYo:Anker-im-Milchocean'.
+  //           20261205:  +:  "$NPYo_g_youtube_ary_SamudraManthanTrailer":  Neues Video für 'OM:NPYo:Anker-im-Milchocean', Trailer zum Dokumentarfilm über das Umrühren des Milchozeans.
   //           20261204:  >:  "$Glo_g_Site_ary", 'author_contact':  Die E-Mail-Adresse ist jetzt "wh at nsosp.org". Das gilt auch für das Meta-Element "author" und die bisherige Adresse "info" (auch in den statischen HTML-Seiten).
   //           20261204:  +:  "FrQFT_f_HTML_..." (Seitenfuß), 'footer_copy_right':  Die Copyright-Zeile ganz unten kann je Theorie in der "*-Data.php" gesetzt werden; die Zahlensemantik nennt so Raimund Welsch (neue Konstante in "Consts.php").
   //           20261204:  !:  "$Glo_g_Site_ary":  'OM:FrQFT:Impressum' heißt jetzt 'OM:nSOSp:Impressum'; das Impressum (mit Datenschutzerklärung und Spenden) gilt für die ganze Website und liegt unter "de/New-Soul-Of-Science-Project/".
@@ -871,6 +875,27 @@
                                                   array( source => 'https://www.youtube-nocookie.com/embed/oLM176M10HI?si=g5U0S30el9pawjD6', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => '›The Churning of the Ocean of Milk | Hindu Mythology‹ meint ›Das Umrühren des Milchozeans‹.'."\n".
                                                                    'In diesem Video wird das ›Umrühren des Milchozeans‹ als kosmologische Schöpfungsgeschichte dargestellt.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_SamudraManthanTrailer =
+                                                  array( video_title => 'Trailer - Samudra Manthan (The Churning of the Ocean) by Kamal Swaroop', source => 'https://www.youtube-nocookie.com/embed/2A_qIvtBgRI', width => '560', height => '315', name => 'set local',
+                                                         text => 'Trailer zu einem Dokumentarfilm von Kamal Swaroop über ›Samudra Manthan‹, das ›Umrühren des Milchozeans‹.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_ChurningSeaOfMilkGalleryAngkorWat =
+                                                  array( video_title => 'Studying the Churning of the Sea of Milk Gallery at Angkor Wat', source => 'https://www.youtube-nocookie.com/embed/k_RNXQnOoPA', width => '560', height => '315', name => 'set local',
+                                                         text => 'Der World Monuments Fund untersucht in Angkor Wat die Galerie mit dem Relief vom ›Umrühren des Milchozeans‹.'."\n".
+                                                                   'Siehe auch die \jump[https://www.wmf.org/videos/studying-churning-sea-milk-gallery][][_blank]{}{Seite des World Monuments Fund}.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_ChurningMilkOceanEastGallery =
+                                                  array( video_title => 'Churning the milk ocean on the south wing of the east gallery, Angkor Wat temple.', source => 'https://www.youtube-nocookie.com/embed/G9-AS8TLDRY', width => '560', height => '315', name => 'set local',
+                                                         text => 'Dokumentarvideo über das ›Umrühren des Milchozeans‹ im Südflügel der Ostgalerie des Tempels Angkor Wat.'."\n".
+                                                                   '');
+
+  $NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage =
+                                                  array( video_title => 'Churning of the Sea of Milk', source => 'https://www.youtube-nocookie.com/embed/M2uclY2mmdw', width => '560', height => '315', name => 'set local',
+                                                         text => 'Video von Dr. Christine Page zum ›Umrühren des Milchozeans‹.'."\n".
                                                                    '');
 
   $NPYo_g_youtube_ary_HastDuShivaSchonEinmalSoGesehen =
