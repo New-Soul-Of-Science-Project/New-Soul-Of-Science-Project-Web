@@ -556,7 +556,7 @@
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilk}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho}'."\n",
                       'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer}'."\n",
-                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-ChurningSeaOfMilkGalleryAngkorWat}'."\n",
+                      'Video \jumpname{OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningSeaOfMilkGalleryAngkorWat}'."\n",
                       '\color{*Bearb}{(In Arbeit …)}'."\n".
                     ''))),
 
@@ -576,13 +576,6 @@
 
                   array( 'youtube',
                     array_merge( $NPYo_g_youtube_ary_SamudraManthanTrailer, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer'))),
-
-                  array( 'text', array( text => array(
-                    '\color{*Bearb}{(In Arbeit …)}'."\n".
-                    ''))),
-
-                  array( 'youtube',
-                    array_merge( $NPYo_g_youtube_ary_ChurningSeaOfMilkGalleryAngkorWat, array( name => 'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-ChurningSeaOfMilkGalleryAngkorWat'))),
 
                   array( 'text', array( text => array(
                     '\color{*Bearb}{(In Arbeit …)}'."\n".
@@ -668,6 +661,9 @@
 
                   array( 'youtube',
                     array_merge( $NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage, array( name => 'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningOfTheSeaOfMilkChristinePage'))),
+
+                  array( 'youtube',
+                    array_merge( $NPYo_g_youtube_ary_ChurningSeaOfMilkGalleryAngkorWat, array( name => 'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningSeaOfMilkGalleryAngkorWat'))),
 
                   /* array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:HaTha:WirZweiWesen:X', text =>
                                            

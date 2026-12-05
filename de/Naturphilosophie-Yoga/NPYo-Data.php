@@ -86,13 +86,13 @@
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilk' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
-            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-ChurningSeaOfMilkGalleryAngkorWat' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
 
         'OM:NPYo:Anker-im-Milchocean:Vishnu' => array( headline_text => 'Vishnu'/*, headline_text_short => 'X' */),
 
         'OM:NPYo:Anker-im-Milchocean:AngkorWat' => array( headline_text => 'Angkor Wat'/*, headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningMilkOceanEastGallery' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningOfTheSeaOfMilkChristinePage' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningSeaOfMilkGalleryAngkorWat' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
       ),
     ),
     'OM:NPYo:Energie-Esoterik-Spiritualitaet' => array(
