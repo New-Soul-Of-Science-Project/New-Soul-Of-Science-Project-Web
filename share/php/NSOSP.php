@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 05.12.2026, 18:00h
+  // #: Stand: 05.12.2026, 21:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261205:  >:  "FrQFT_f_HTML_..." (Meta-Element "author"):  Ohne E-Mail-Adresse, damit sie nicht lesbar im Quelltext steht (auch in den statischen HTML-Seiten); für Besucher setzt "nospam.js" die Adresse mit "@" zusammen.
   //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningOfTheSeaOfMilkChristinePage":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
   //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningMilkOceanEastGallery":  Neues Video für den Abschnitt 'OM:NPYo:Anker-im-Milchocean:AngkorWat'.
   //           20261205:  +:  "$NPYo_g_youtube_ary_ChurningSeaOfMilkGalleryAngkorWat":  Neues Video des World Monuments Fund für 'OM:NPYo:Anker-im-Milchocean'.
@@ -3263,7 +3264,7 @@
     // the same bug class already found and fixed for link hints/footnotes ("To_f_hint_attr_html").
     echo '    <meta name="description"        content="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][description])), ENT_QUOTES, 'UTF-8').'">'."\n";
     echo '    <meta name="keywords"           content="'.htmlspecialchars( strip_tags( To_f_Text_replace_html( $To_g_Text_replace_ary, $To_g_Text_replace_preg_ary, $Glo_g_Site_ary[$Glo_g_Site_activ][keywords])), ENT_QUOTES, 'UTF-8').'">'."\n";
-    echo '    <meta name="author"             content="Wolfgang Huss, wh@nsosp.org">'."\n";
+    echo '    <meta name="author"             content="Wolfgang Huss">'."\n";
     echo '    <meta name="DC.Publisher"       content="MEDIA LINE DIGITAL e.K., info@media-line-digital.de">'."\n";
     echo '    <meta name="DC.Date"            content="2026-12-03T17:00+01:00"><!-- Zeitstempel Beispiel: 01.08.2001, 12:00 Uhr, +1 Std. zu Greenwich -->'."\n";
     echo '    <meta name="DC.Identifier"      content="'.($Glo_g_Site_ary[$Glo_g_Site_activ][url_abs]).'" scheme="DCTERMS.URI">'."\n";
