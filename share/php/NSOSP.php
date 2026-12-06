@@ -7,6 +7,7 @@
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261206:  >:  "video_image" (die drei eigenen Videos):  Die Vorschaubilder in "share/images/YouTube/" haben jetzt sprechende Namen statt der YouTube-Kennung.
   //           20261206:  >:  "$SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm", 'text':  Die Potenzen mit dem Exponenten ω sind als Primpotenzen mit Index "#" geschrieben.
   //           20261205:  +:  "$NPYo_g_youtube_ary_SamudraManthanTeil1" bis "...Teil4":  Vierteilige Video-Reihe für 'OM:NPYo:Anker-im-Milchocean'.
   //           20261205:  !:  "$NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilkHinduMetho" (Video bei YouTube nicht mehr abrufbar) ist ersetzt durch "$NPYo_g_youtube_ary_TheStoryOfSamudraManthan".
@@ -937,21 +938,21 @@
 
 
   $NSOSA_g_youtube_ary_EinLebVerstaendnisYinYang =
-                                                  array( video_title => 'Ein lebensnahes Verständnis von Yin und Yang, Sonne und Mond, dem Prinzip des Geschlechts', video_image => $Glo_PathRel_back.'../share/images/YouTube/JV0igRBnQUM.jpg', source => 'https://www.youtube-nocookie.com/embed/JV0igRBnQUM?si=H5eGNBVYRx77pKBk', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+                                                  array( video_title => 'Ein lebensnahes Verständnis von Yin und Yang, Sonne und Mond, dem Prinzip des Geschlechts', video_image => $Glo_PathRel_back.'../share/images/YouTube/Vortrag-Yin-Yang-Sonne-Mond-Prinzip-des-Geschlechts-Vorschaubild.jpg', source => 'https://www.youtube-nocookie.com/embed/JV0igRBnQUM?si=H5eGNBVYRx77pKBk', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Ein lebensnahes Verständnis von Yin und Yang, Sonne und Mond, dem Prinzip des Geschlechts“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
                                                                    'Hier die \jump[https://www.youtube.com/watch?v=JV0igRBnQUM&list=PLagK1_ZceisExXuPb-fg-UbghOBuRC46v]{}{Playliste} zur Reihe.'."\n".
                                                                    '');
   
-  $NSOSA_g_youtube_ary_DemWechselspielVonBewusstsein = array( video_title => 'Dem Wechselspiel von Bewusstsein und Unterbewusstsein entspringt unsere Heilung – Psychosomatik', video_image => $Glo_PathRel_back.'../share/images/YouTube/jwKjOlLx29k.jpg', source => 'https://www.youtube-nocookie.com/embed/jwKjOlLx29k?si=HXVOYuzZZY6xppT0', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $NSOSA_g_youtube_ary_DemWechselspielVonBewusstsein = array( video_title => 'Dem Wechselspiel von Bewusstsein und Unterbewusstsein entspringt unsere Heilung – Psychosomatik', video_image => $Glo_PathRel_back.'../share/images/YouTube/Vortrag-Bewusstsein-Unterbewusstsein-Heilung-Psychosomatik-Vorschaubild.jpg', source => 'https://www.youtube-nocookie.com/embed/jwKjOlLx29k?si=HXVOYuzZZY6xppT0', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Dem Wechselspiel von Bewusstsein und Unterbewusstsein entspringt unsere Heilung – Psychosomatik“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
                                                                    'Hier die \jump[https://www.youtube.com/watch?v=JV0igRBnQUM&list=PLagK1_ZceisExXuPb-fg-UbghOBuRC46v]{}{Playliste} zur Reihe.'."\n".
                                                                    '');
   
-  $NSOSA_g_youtube_ary_DieHelixSpirale          = array( video_title => 'Die Helix-Spirale. Die Zeit in Mythologien, Religionen und Wissenschaft', video_image => $Glo_PathRel_back.'../share/images/YouTube/joyy7i-f6Rw.jpg', source => 'https://www.youtube-nocookie.com/embed/joyy7i-f6Rw?si=hKuo05W4qUvrtq1w', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
+  $NSOSA_g_youtube_ary_DieHelixSpirale          = array( video_title => 'Die Helix-Spirale. Die Zeit in Mythologien, Religionen und Wissenschaft', video_image => $Glo_PathRel_back.'../share/images/YouTube/Vortrag-Helix-Spirale-Zeit-Mythologien-Religionen-Wissenschaft-Vorschaubild.jpg', source => 'https://www.youtube-nocookie.com/embed/joyy7i-f6Rw?si=hKuo05W4qUvrtq1w', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => 'Vortrag „Die Helix-Spirale. Die Zeit in Mythologien, Religionen und Wissenschaft“'."\n".
                                                                    'in der \jump[https://menschlichwirtschaften.de/akademie/]{}{Akademie} von \jump[https://menschlichwirtschaften.de]{}{Menschlich Wirtschaften eG}.'."\n".
                                                                    'Vortragsreihe \jump[https://menschlichwirtschaften.de/initiativen/hermes-trismegistos-weisheit-in-die-gegenwart-bringen/]{}{„Hermes Trismegistos’ Weisheit in die Gegenwart bringen und selbstwirksam entfalten – Akademie, Vortragsreihe“}.'."\n".
