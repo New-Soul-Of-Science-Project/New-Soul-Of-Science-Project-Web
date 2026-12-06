@@ -28,6 +28,7 @@ RedirectPermanent /de/Fraktale-Quanten-Fluss-Theorie_Heisenbergsche-Unschaerfere
 RedirectPermanent /de/Fraktale-Quanten-Fluss-Theorie_Leptonen-Elektron-Positron-Myon-Tauon-Neutrino_de.html /de/Quanten-Fluss-Theorie/Leptonen-Modell-Elektron-Positron-Myon-Tauon-Neutrino_de.php
 RedirectPermanent /de/Fraktale-Quanten-Fluss-Theorie_Literatur_de.html /de/Quanten-Fluss-Theorie/Literatur_de.php
 RedirectPermanent /de/Gravitonen-Fluss-Theorie-Deutsch.html /de/Quanten-Fluss-Theorie/index.php
-RedirectPermanent /de/Impressum-Deutschland.html /de/Quanten-Fluss-Theorie/Impressum_de.php
+RedirectPermanent /de/Quanten-Fluss-Theorie/Impressum_de.php /de/New-Soul-Of-Science-Project/Impressum_de.php
+RedirectPermanent /de/Impressum-Deutschland.html /de/New-Soul-Of-Science-Project/Impressum_de.php
 
 RedirectPermanent /eng/Graviton-Flow-Theory-English.html /de/Quanten-Fluss-Theorie/index.php

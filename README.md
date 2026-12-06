@@ -15,6 +15,7 @@ The 'New Soul Of Science Project' website is the most visible part of an initiat
   - [Superial Numbers](#superial-numbers)
   - [Biordinal Numbers](#biordinal-numbers)
   - [Operial-Theory](#operial-theory)
+- a view on the meaning of numbers: [Number Semantics](#number-semantics)
 - and more …
 
 ----
@@ -133,6 +134,24 @@ The relationship between counting, the basic arithmetic operations and their exp
 
 ----
 
+![Number Semantics](/share/images/Zahlensemantik/Zahlensymantik_header_v01_1.jpg)
+
+## Number Semantics
+
+### (DE: Zahlensemantik)
+
+*by Raimund Welsch*
+
+*On the web: [https://nsosp.org/de/Zahlensemantik](https://nsosp.org/de/Zahlensemantik)*
+
+A theory on the semantics of numbers (in German). The pages are still under construction.
+
+- [Philogie](https://nsosp.org/de/Zahlensemantik/Philogie.php): on the golden ratio φ
+- [Pilogie](https://nsosp.org/de/Zahlensemantik/Pilogie.php): on the number π
+- [Eulogie](https://nsosp.org/de/Zahlensemantik/Eulogie.php): on Euler's number e
+
+----
+
 ![New Soul Of Science Academy](/share/images/NSOSA/NSOSA_header_v01_1_x6.jpg)
 
 ## New Soul Of Science Academy
@@ -150,6 +169,8 @@ Where possible, I am happy if we can also put our knowledge into practice and im
 
 ## License
 
-© Copyright 1986–2026 of the [New Soul Of Science Project](https://nsosp.org) website by [Wolfgang Huß and Media Line Digital e.K.](https://nsosp.org/de/Quanten-Fluss-Theorie/Impressum_de.php#OM:FrQFT:Impressum:Inhaberdaten) is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0). ![CC](/share/images/Copyright/cc.7a093a7d-smal-for-GitHub.png) ![iconby](/share/images/Copyright/by.f6aa22c4-smal-for-GitHub.png) ![iconnd](/share/images/Copyright/nd.64831b7b-smal-for-GitHub.png)
+© Copyright 1986–2026 of the [New Soul Of Science Project](https://nsosp.org) website by [Wolfgang Huß and Media Line Digital e.K.](https://nsosp.org/de/New-Soul-Of-Science-Project/Impressum_de.php#OM:nSOSp:Impressum:Inhaberdaten) is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0). ![CC](/share/images/Copyright/cc.7a093a7d-smal-for-GitHub.png) ![iconby](/share/images/Copyright/by.f6aa22c4-smal-for-GitHub.png) ![iconnd](/share/images/Copyright/nd.64831b7b-smal-for-GitHub.png)
+
+The theory “Zahlensemantik” (`de/Zahlensemantik/`) is by Raimund Welsch and is licensed under the same license.
 
 Unless required by applicable law or agreed to in writing, the content of this repository is published under the above license is distributed on an "AS IS" basis, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.

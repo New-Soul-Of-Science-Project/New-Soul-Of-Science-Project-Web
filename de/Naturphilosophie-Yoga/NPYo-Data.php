@@ -26,7 +26,7 @@
         'Wolfgang Huß und \\\\'."\n".
         'Media Line Digital e.K. \\\\'."\n".
         'is licensed under \\\\'."\n".
-        '\\jump{OM:FrQFT:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
+        '\\jump{OM:nSOSp:Impressum:CopyrightLizenz:Inhalt}{CC BY-ND 4.0}',
       litera_url_rel => $Glo_PathRel_back.'../de/Naturphilosophie-Yoga/Literatur_de.php',
       litera_bibtex_url_rel => $Glo_PathRel_back.'../share/bibtex/quantum-flow-theory_bibliographie_v8_002.bib',
     )),
@@ -84,11 +84,19 @@
 
         'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans' => array( headline_text => 'Das Umrühren des Milchoceans'/*, headline_text_short => 'X' */),
             'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilk' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
-            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheChurningOfTheOceanOfMilkHinduMetho' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-TheStoryOfSamudraManthan' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTrailer' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil1' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil2' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil3' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:Umruehren-des-Milchoceans:YouTube-SamudraManthanTeil4' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
 
         'OM:NPYo:Anker-im-Milchocean:Vishnu' => array( headline_text => 'Vishnu'/*, headline_text_short => 'X' */),
 
         'OM:NPYo:Anker-im-Milchocean:AngkorWat' => array( headline_text => 'Angkor Wat'/*, headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningMilkOceanEastGallery' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningOfTheSeaOfMilkChristinePage' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
+            'OM:NPYo:Anker-im-Milchocean:AngkorWat:YouTube-ChurningSeaOfMilkGalleryAngkorWat' => array( headline_text => 'Video '.(++$FrQFT_g_Vid_idx),/* headline_text_short => 'X' */),
       ),
     ),
     'OM:NPYo:Energie-Esoterik-Spiritualitaet' => array(

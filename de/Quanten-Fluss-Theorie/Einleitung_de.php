@@ -1045,7 +1045,7 @@
                     'und die elektroschwache Wechselwirkung die quantitative Vereinheitlichung leistet.'."\n",
                       '\color{*Entwick}{Ich animiere den interessierten Leser, dieses Ziel mit mir gemeinsam zu verwirklichen.'."\n".
                     'Oder biete Ihnen alternativ meine Mithilfe dabei an.'."\n".
-                    '\jump{OM:FrQFT:Impressum:Beteiligung}{Melden Sie sich gerne bei mir.}}'."\n".
+                    '\jump{OM:nSOSp:Impressum:Beteiligung}{Melden Sie sich gerne bei mir.}}'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:FrQFT:Einleitung:Fundierung:X', text =>
                                            

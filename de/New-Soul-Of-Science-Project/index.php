@@ -72,7 +72,7 @@
                     'dass wir Menschen eine Abzweigung am Scheideweg nehmen, die unsere Menschheitsfamilie überleben lässt.'."\n".
                     'Lassen wir diese Prinzipien zur Wirkung kommen, dann werden sie uns auf längere Sicht eine bessere Zukunft bringen.'."\n"))),
                   array( 'text', array( text => array(
-                    '\\jump{OM:FrQFT:Impressum:Spenden}{Unterstütze das ›New Soul Of Science Project‹} und helfe mit, unser Leben interessanter und das Leben auf unserem Planeten Erde lebenswerter zu machen.'."\n"))),
+                    '\\jump{OM:nSOSp:Impressum:Spenden}{Unterstütze das ›New Soul Of Science Project‹} und helfe mit, unser Leben interessanter und das Leben auf unserem Planeten Erde lebenswerter zu machen.'."\n"))),
                       
                   array( 'jumplist', array(
                       array(  jump_name => 'OM:nSOSp:Home:Forschungsstand'),
