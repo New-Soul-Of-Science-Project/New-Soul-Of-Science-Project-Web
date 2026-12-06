@@ -3,10 +3,11 @@
   // #: Name:  "NSOSP.php"
   
   
-  // #: Stand: 05.12.2026, 21:00h
+  // #: Stand: 06.12.2026, 17:00h
 
   // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+  //           20261206:  >:  "$SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm", 'text':  Die Potenzen mit dem Exponenten ω sind als Primpotenzen mit Index "#" geschrieben.
   //           20261205:  +:  "$NPYo_g_youtube_ary_SamudraManthanTeil1" bis "...Teil4":  Vierteilige Video-Reihe für 'OM:NPYo:Anker-im-Milchocean'.
   //           20261205:  !:  "$NPYo_g_youtube_ary_TheChurningOfTheOceanOfMilkHinduMetho" (Video bei YouTube nicht mehr abrufbar) ist ersetzt durch "$NPYo_g_youtube_ary_TheStoryOfSamudraManthan".
   //           20261205:  >:  "FrQFT_f_HTML_..." (Meta-Element "author"):  Ohne E-Mail-Adresse, damit sie nicht lesbar im Quelltext steht (auch in den statischen HTML-Seiten); für Besucher setzt "nospam.js" die Adresse mit "@" zusammen.
@@ -1090,9 +1091,9 @@
 
   $SupNum_g_iframe_ary_sGeomKonstrukt3D_Primturm = array( source => $Glo_PathRel_back.'../share/animations/Zwei-Konstruktionen-von-s-3D.html?konstruktion=primturm', width => '660px', height => '450px', name => 'set local',
                                                          text => 'Die Animation zeigt die Lücken der reinen Primzahltürme:'."\n".
-                                                                 'Die Zweierteilung bis \lm{ 2^{ω} } trifft den Punkt \lm{ \frac{ 1 }{ 3 } } nie, die Dreierteilung bis \lm{ 3^{ω} } den Punkt \lm{ \frac{ 1 }{ 5 } } nicht,'."\n".
+                                                                 'Die Zweierteilung bis \lm{ 2_{\#}^{ω} } trifft den Punkt \lm{ \frac{ 1 }{ 3 } } nie, die Dreierteilung bis \lm{ 3_{\#}^{ω} } den Punkt \lm{ \frac{ 1 }{ 5 } } nicht,'."\n".
                                                                  'und selbst die Vereinigung beider Teilungen lässt \lm{ \frac{ 1 }{ 6 } } aus.'."\n".
-                                                                 'Erst die Rhythmen \lm{ 6 }, \lm{ 12 }, \lm{ 18 } und \lm{ 36 } des Produkts \lm{ 2^{ω} \cdot 3^{ω} } treffen \lm{ \frac{ 1 }{ 6 } }.',
+                                                                 'Erst die Rhythmen \lm{ 6 }, \lm{ 12 }, \lm{ 18 } und \lm{ 36 } des Produkts \lm{ 2_{\#}^{ω} \cdot 3_{\#}^{ω} } treffen \lm{ \frac{ 1 }{ 6 } }.',
                                                          print_image => $Glo_PathRel_back.'../share/images/SN/Zwei-Konstruktionen-von-s-3D-Primturm-print.png',
                                                          print_image_alt => 'Die Lücken der Primzahltürme: 1/6 fehlt in der Vereinigung der Zweier- und Dreierteilung, interaktive 3D-Animation');
 
