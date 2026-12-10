@@ -339,6 +339,14 @@ export function initAchillesAnimation(containerId, options = {}) {
       const txt = 'A' + sub(n) + ' = ' + (notation === 'prim' ? markerPrimeFraction(b, n) : markerFraction(b, n)) + ' · ' + D + ' m', tw = ctx.measureText(txt).width;
       if (Math.abs(px - lastLabelX) > tw + 14) { ctx.fillText(txt, px + 2, GY - 86); lastLabelX = px; }
     }
+    // Startfähnchen A₀ bei 0 m (Start des Achilles), Bezugspunkt aller Ortsangaben
+    const x0 = sx(0);
+    if (x0 > -40 && x0 < W + 40) {
+      ctx.strokeStyle = '#6b6b6b'; ctx.fillStyle = '#6b6b6b'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(x0, GY); ctx.lineTo(x0, GY - 78); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x0, GY - 78); ctx.lineTo(x0 + 26, GY - 69); ctx.lineTo(x0, GY - 60); ctx.closePath(); ctx.fill();
+      ctx.fillText('A₀ = 0 m', x0 + 2, GY - 86);
+    }
     if (view === 'wirklichkeit') { // Überholpunkt
       const px = sx(xOver);
       ctx.strokeStyle = '#d4a017'; ctx.fillStyle = '#d4a017'; ctx.lineWidth = 4;
