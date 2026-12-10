@@ -12,6 +12,7 @@ import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=2';
 
 // --- Modell -----------------------------------------------------------------------------------------------------------
 const D = 100;               // m Vorsprung der Schildkröte
+const PRINT_T = 19.8;        // s Zeit t des Standbilds in der Druckansicht ("?print-pdf")
 const V_A = 10;              // m/s Geschwindigkeit von Achilles
 const SPEED = 1.5;           // Wiedergabe: 1 s Rennen dauert 1/1,5 s
 const HOLD = 1.5;            // s Ruhe am Ende vor dem Neustart
@@ -207,7 +208,8 @@ export function initAchillesAnimation(containerId, options = {}) {
   panel.innerHTML = '<div style="margin-bottom:6px;">Ansicht</div>';
   const btnWrap = document.createElement('div');
   panel.appendChild(btnWrap);
-  let notation = 'bruch';   // Schreibweise der Marken: 'bruch' (gekürzte Brüche) oder 'prim' (Primzahlpotenzen)
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
+  let notation = printView ? 'prim' : 'bruch';   // Schreibweise der Marken: 'bruch' (gekürzte Brüche) oder 'prim' (Primzahlpotenzen)
   const VIEWS = [['wirklichkeit', 'Wirklichkeit'], ['zenon', 'Zenons Ansicht']];
   const buttons = VIEWS.map(([id, label]) => {
     const b = document.createElement('button');
@@ -269,7 +271,7 @@ export function initAchillesAnimation(containerId, options = {}) {
   slider.style.cssText = 'position:absolute; left:12px; right:12px; bottom:6px; width:calc(100% - 24px); accent-color:#cc3333;';
   container.appendChild(slider);
 
-  let clock = 0, running = false, rafId = null, lastNow = 0, tweenRaf = null;
+  let clock = printView ? PRINT_T : 0, running = false, rafId = null, lastNow = 0, tweenRaf = null;
 
   function setView(v) {
     if (v === view) return;
@@ -415,7 +417,7 @@ export function initAchillesAnimation(containerId, options = {}) {
   // #: Nur während die Folie sichtbar ist laufen lassen (reveal.js markiert sie mit "present").
   function syncWithSlide() {
     const section = container.closest('section');
-    if (section && section.classList.contains('present')) start(); else stop();
+    if (!printView && section && section.classList.contains('present')) start(); else stop();
     renderFrame();
   }
   // #: Der Browser (vor allem Safari) kann den Inhalt einer Zeichenfläche verwerfen, wenn man zwischendurch woanders war
