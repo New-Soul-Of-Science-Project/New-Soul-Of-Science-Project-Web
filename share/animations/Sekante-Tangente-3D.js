@@ -22,6 +22,7 @@ const H_MAX = 0.5;             // #: bewusst kleiner als vorher (war 1.3) - sieh
                                 // (fast doppelt so großer Füllgrad der Box), ohne die eigentliche
                                 // Pointe (Sekante läuft bei h->0 sichtbar gegen Tangente) zu verlieren
 const H_MIN = 0.015;
+const PRINT_H = 0.130;         // Schritt h im Standbild der Druckansicht ("?print-pdf")
 const CYCLE_SECONDS = 4.5;    // Zeit für ein Schrumpfen von H_MAX auf H_MIN (Autoplay)
 const HOLD_SECONDS = 1.2;     // Pause bei kleinstem h, bevor der Autoplay-Zyklus neu beginnt
 
@@ -460,9 +461,10 @@ export function initSecantAnimation(containerId) {
   // laufend mit der Klasse "present"), spart Rechenleistung auf allen anderen Folien und
   // startet/pausiert beim Folienwechsel automatisch mit. Verlassen der Folie setzt außerdem die
   // manuelle Reglersteuerung zurück, beim erneuten Betreten läuft der Autoplay wieder normal an.
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
   function syncWithSlide() {
     const section = container.closest('section');
-    if (section && section.classList.contains('present')) { start(); }
+    if (!printView && section && section.classList.contains('present')) { start(); }
     else { stop(); manual = false; }
   }
   // #: "window.Reveal" existiert hier normalerweise NICHT - die Animation läuft heute über
@@ -480,6 +482,8 @@ export function initSecantAnimation(containerId) {
 
   // initiale statische Anzeige, bevor der erste Frame läuft (z.B. falls Autoplay noch nicht
   // gestartet ist, weil die Folie beim Laden nicht sichtbar ist)
-  updateScene(H_MAX);
+  const initialH = printView ? PRINT_H : H_MAX;
+  slider.value = String((Math.log(initialH) - LOG_MAX) / (LOG_MIN - LOG_MAX));
+  updateScene(initialH);
   renderer.render(scene, camera);
 }

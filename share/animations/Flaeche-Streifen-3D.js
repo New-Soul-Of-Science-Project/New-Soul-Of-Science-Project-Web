@@ -14,6 +14,7 @@ import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=1';
 const N_START = 4;            // Anzahl der Streifen am Anfang
 const DOUBLINGS = 6;          // 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256
 const N_MAX = N_START * Math.pow(2, DOUBLINGS);
+const PRINT_STRIPS = 16;      // Anzahl der Streifen im Standbild der Druckansicht ("?print-pdf")
 const DOUBLING_SECONDS = 1.3; // Dauer pro Verdopplung (Ruhephase + Teilen)
 const SPLIT_START = 0.4;      // Anteil der Dauer, in dem die Streifen zunächst ruhig stehen bleiben
 const HOLD_END_SECONDS = 2.2; // Pause bei der feinsten Unterteilung, bevor die Schleife neu beginnt
@@ -301,9 +302,10 @@ export function initAreaStripsAnimation(containerId) {
 
   // #: Läuft nur, solange die reveal.js-Folie sichtbar ist (Klasse "present"); beim Verlassen wird
   // die manuelle Steuerung zurückgesetzt, damit beim erneuten Betreten wieder der Autoplay läuft.
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
   function syncWithSlide() {
     const section = container.closest('section');
-    if (section && section.classList.contains('present')) { start(); }
+    if (!printView && section && section.classList.contains('present')) { start(); }
     else { stop(); manual = false; }
   }
   syncWithSlide();
@@ -314,6 +316,8 @@ export function initAreaStripsAnimation(containerId) {
     start();
   }
 
-  updateScene(0);
+  const initialU = printView ? Math.log2(PRINT_STRIPS / N_START) : 0;
+  slider.value = String(initialU / DOUBLINGS);
+  updateScene(initialU);
   renderer.render(scene, camera);
 }
