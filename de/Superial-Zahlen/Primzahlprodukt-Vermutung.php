@@ -3486,7 +3486,18 @@
                       array( display => 'on',  latex => '{  \Rightarrow  \frac{ \s }{ n }  \in  \mathbb{S}_{\N}  \subset  \mathbb{N}_{\infty}  }'),
                     ))),
                   array( 'text', array( text => array(
-                    'gelten und damit dieser Bruch ganzzahlig sein, wie bekannt.'."\n".
+                    'gelten und damit dieser Bruch ganzzahlig sein, wie bekannt.'."\n",
+                      'Dahinter steht der Gedanke der Normierung.'."\n".
+                    'Wir wollen auf einem festen, unendlich feinen Raster der Weite \lm{ \s^{-1} } schreiten, das alle endlichen Teilungsmöglichkeiten bietet.'."\n".
+                    'Jede natürliche Zahl \lm{ n } beschreibt dabei eine Teilung im Endlichen, nämlich \lm{ n } Schritte.'."\n".
+                    'Um auf dem feinen Raster zu landen, muss jeder dieser \lm{ n } Schritte aus \lm{ \frac{ \s }{ n } } feinen Schritten bestehen.'."\n".
+                    'Der Bruch \lm{ \frac{ \s }{ n } } ist also der ergänzende Gegenpart, der aus \lm{ n } ganzen Schritten die feine Norm einhält.'."\n".
+                    'Beispiel Teilung durch sechs: Für \lm{ n = 6 = 2 \cdot 3 } besteht jeder der sechs Schritte aus \lm{ \frac{ \s }{ 6 } } feinen Schritten,'."\n".
+                    'und sechs davon ergeben zusammen \lm{ \s } feine Schritte, also die Einheit Eins.'."\n".
+                    'Wegen \lm{ n \cdot \frac{ \s }{ n } = \s } bleibt dieser Gegenpart in gekürzter Form allerdings verborgen, genau wie oben beim Muster der Vielfachen der Primzahlen.'."\n".
+                    'Er wird sichtbar, wenn wir das Kürzen unterlassen.'."\n",
+                      'So gelangen wir von einer variablen ganzzahligen \lm{ n }-Norm im Endlichen zu einer festen \lm{ \s }-Norm, oder \lm{ \s^{-1} }-Norm, als Einheit im Finiten wie im Infinitesimalen.'."\n".
+                    'Siehe dazu auch den Vortrag \jump['.$Glo_PathRel_back.'../de/Superial-Zahlen/Vortraege/Vortrag-DieSuperialZahlenEinfuehrung-2-WieLangIstDerMomentInZenonsPfeilflug.html]{}{›Wie lang ist der Moment in Zenons Pfeilflug?‹}, in dem diese Teilungen am Rennen von Achilles und der Schildkröte entwickelt werden.'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:SupNum:Primzahlprodukt-Vermutung:InterpretationBeweis:Verwandtschaft-Primzahlen-pythagoreische-Tripel', text =>
                       
