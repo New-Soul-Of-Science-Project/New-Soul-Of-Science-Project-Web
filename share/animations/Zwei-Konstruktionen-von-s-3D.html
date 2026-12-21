@@ -12,6 +12,11 @@
       /* zusätzlicher seitlicher Rand, damit der (recht lange) Untertitel nicht bis dicht an den
          Bildrand läuft - main.css gibt #info nur 10px Padding, das reicht hier nicht */
       #info h2 { line-height: 1.4; margin: 0 0 10px 0; padding: 0 15px; }
+      /* Potenz mit Index "#" (Basis, Exponent oben, "#" darunter), wie 2_{#}^{ω} in der Formelschreibweise */
+      .pw { display: inline-block; position: relative; width: 0.8em; height: 1em; }
+      .pw span { position: absolute; left: 0.05em; font-size: 0.7em; line-height: 1; }
+      .pw .pw-up { top: -0.3em; }
+      .pw .pw-dn { top: 0.8em; }
     </style>
   </head>
   <body>
@@ -177,13 +182,13 @@
       --------------------*/
       const primSequence = [
         { rows: [ 2, 4, 8, 16, 32 ], gap: { p: 1, q: 3 },
-          subtitle: 'Wiederholtes Halbieren bis 2<sup>ω</sup> trifft nur Brüche mit einer Zweierpotenz im Nenner – 1/3 ist nie dabei' },
+          subtitle: 'Wiederholtes Halbieren bis 2<span class="pw"><span class="pw-up">ω</span><span class="pw-dn">#</span></span> trifft nur Brüche mit einer Zweierpotenz im Nenner – 1/3 ist nie dabei' },
         { rows: [ 3, 9, 27, 81 ], gap: { p: 1, q: 5 }, resetGround: true,
-          subtitle: 'Auch die Dreierteilung bis 3<sup>ω</sup> hat Lücken: 1/5 hat keine Dreierpotenz im Nenner und wird nie getroffen' },
+          subtitle: 'Auch die Dreierteilung bis 3<span class="pw"><span class="pw-up">ω</span><span class="pw-dn">#</span></span> hat Lücken: 1/5 hat keine Dreierpotenz im Nenner und wird nie getroffen' },
         { rows: [], gap: { p: 1, q: 6 }, addTowers: [ { base: 2, n: 5 } ], startLabel: '2⁵ ∪ 3⁴',
           subtitle: 'Selbst die Vereinigung beider Teilungen lässt 1/6 aus – 6 teilt weder eine Zweier- noch eine Dreierpotenz' },
         { rows: [ 6, 12, 18, 36 ], keepGap: true, foundAt: 6, final: true,
-          subtitle: 'Erst das Produkt 2<sup>ω</sup> · 3<sup>ω</sup> mit den Rhythmen 6, 12, 18, 36 … fängt auch 1/6 ein' },
+          subtitle: 'Erst das Produkt 2<span class="pw"><span class="pw-up">ω</span><span class="pw-dn">#</span></span> · 3<span class="pw"><span class="pw-up">ω</span><span class="pw-dn">#</span></span> mit den Rhythmen 6, 12, 18, 36 … fängt auch 1/6 ein' },
       ]
       let primPhase = 0
       let primHolding = false // true: Schritt fertig, die Marke steht, bis zum nächsten Schritt

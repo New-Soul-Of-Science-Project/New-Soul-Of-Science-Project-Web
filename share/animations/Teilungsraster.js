@@ -21,6 +21,8 @@ const GROW_MS = 700;                  // Wachsen der neuen Teilstriche
 const LENS_GAPS = 24;                 // etwa so viele Teile zeigt die Lupe
 const SLIDER_AREA = 34;               // px unten für den Regler
 const FONT = '"Open Sans", Arial, sans-serif';
+// Standbild in der Druckansicht ("?print-pdf"): gewählte Primzahlen und Zahl n (die gesuchte Stelle bleibt 1/3)
+const PRINT_PRIMES = [2, 5, 7], PRINT_N = 7;
 
 // --- Hilfen -----------------------------------------------------------------------------------------------------------
 const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
@@ -333,7 +335,7 @@ export function initRasterAnimation(containerId) {
   function syncWithSlide() {
     const section = container.closest('section');
     const now = !!(section && section.classList.contains('present'));
-    if (now && !present) { stop(); setPrimes(PRIMES.slice()); start(); }
+    if (now && !present && !printView) { stop(); setPrimes(PRIMES.slice()); start(); }
     if (!now) stop();
     present = now;
     renderFrame();
@@ -344,7 +346,9 @@ export function initRasterAnimation(containerId) {
   window.addEventListener('pageshow', () => renderFrame());
   if (typeof IntersectionObserver === 'function') new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) renderFrame(); }).observe(container);
   new ResizeObserver(() => { if (container.clientWidth > 0) renderFrame(); }).observe(container);
-  setPrimes(active);
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
+  setPrimes(printView ? PRINT_PRIMES.slice() : active);
+  if (printView) step = sequence.ns.indexOf(PRINT_N) + 1;
   if (window.Reveal && typeof window.Reveal.on === 'function') {
     window.Reveal.on('slidechanged', syncWithSlide);
     window.Reveal.on('ready', syncWithSlide);

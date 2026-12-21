@@ -97,7 +97,7 @@
                     'Ich erkläre Ihnen meine Ideen einfacher, als Sie veilliecht vermuten.'."\n".
                     'Durch meine lange Beschäftigung mit Alltagssituationen und dem Erklären der Zusammenhänge für verschiedenste Menschen, habe ich viele Bilder'."\n".
                     'dafür entwickelt, das ›Spannungsspiel des Lebens‹ anschaulich zu machen.'."\n".
-                    'Sollte mir dies trotzdessen einmal nicht so gut oder gerade besonders gut gelungen sein, dann freue ich mich auf Ihr \\jump{OM:FrQFT:Impressum:Inhaberdaten}{Feedback}.'."\n"*/))),
+                    'Sollte mir dies trotzdessen einmal nicht so gut oder gerade besonders gut gelungen sein, dann freue ich mich auf Ihr \\jump{OM:nSOSp:Impressum:Inhaberdaten}{Feedback}.'."\n"*/))),
                       
                   array( 'headline', array( jump_name => 'OM:SpaLeb:Home:Vortext:XXX', text =>
                                            
@@ -106,8 +106,8 @@
                     'Dies ist die Startseite der kompletten Arbeit.'."\n".
                     'Bitte wähle den direkten Zugang zu den einzelnen Themen über das nachfolgende \\jump{OM:SpaLeb:Home:Inhalt}{Inhaltsverzeichnis}.'."\n".
                     'Die \\jump{OM:SpaLeb:Einleitung}{Einleitung} zum ›Spannungsspiel des Lebens‹ bietet einen Überblick über die grundlegende Herleitung.'."\n".
-                    'Bei Nachfragen und Interesse an einer Diskussion, Kritik oder Beteiligung lade ich herzlich ein \\jump{OM:FrQFT:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
-                    'Auch eine Unterstützung durch \\jump{OM:FrQFT:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
+                    'Bei Nachfragen und Interesse an einer Diskussion, Kritik oder Beteiligung lade ich herzlich ein \\jump{OM:nSOSp:Impressum:Inhaberdaten}{Kontakt} aufzunehmen.'."\n".
+                    'Auch eine Unterstützung durch \\jump{OM:nSOSp:Impressum:Spenden}{Spenden} ist herzlich willkommen.'."\n"))),
                       
                   array( 'text', array( Shape => 'italic', text => array(
                         // #: Text so auch auf der Seite "OM:NPYo:Home". Durch eine Konstante ersetzen, in der der Hinweis auf den Haftungsausschluss durch eine Wild-Card der aktuellen Seite ersetzt ist. Z.B. "!:Haftungsausschluss".

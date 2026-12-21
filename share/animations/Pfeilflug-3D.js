@@ -213,6 +213,7 @@ const FUTURE = 2;             // zusätzliche blasse Kopien in der Zukunft, je e
 const START_EXTRA = 0.10 * FUTURE / GHOSTS;   // s, die der Regler vor dem Start beginnt (größtes Zeitfenster × FUTURE / GHOSTS): am Anfang sind alle Kopien beieinander
 const SLOW = 0.2;             // Zeitlupe: 1 s Pfeilflug dauert 5 s
 const PRE = 0.12, HOLD = 0.5; // s (Simulationszeit) Ruhe vor dem Abschuss / nach dem Treffer
+const PRINT_T = 0.30;         // s Flugzeit t des Standbilds in der Druckansicht ("?print-pdf")
 
 export function initArrowAnimation(containerId) {
   const container = document.getElementById(containerId);
@@ -365,7 +366,8 @@ export function initArrowAnimation(containerId) {
   container.appendChild(slider);
 
   // Zustand: clock = Simulationszeit der Schleife (Ruhe, Flug, Ruhe)
-  let clock = PRE + 0.18 * T, running = false, rafId = null, lastNow = 0;
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
+  let clock = PRE + (printView ? PRINT_T : 0.18 * T), running = false, rafId = null, lastNow = 0;
 
   function renderFrame() {
     const t = Math.min(Math.max(clock - PRE, 0), T);
@@ -453,7 +455,7 @@ export function initArrowAnimation(containerId) {
   // #: Nur während die Folie sichtbar ist laufen lassen (reveal.js markiert sie mit "present").
   function syncWithSlide() {
     const section = container.closest('section');
-    if (section && section.classList.contains('present')) start(); else stop();
+    if (!printView && section && section.classList.contains('present')) start(); else stop();
     renderFrame();
   }
   resetView(stateAt(clock - PRE).x, stateAt(clock - PRE).y);

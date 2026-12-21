@@ -347,7 +347,7 @@
                     Title => 'Eure Beteiligung', ParagraphList => array(
                   array( 'text', array( text => array(
                     'Fallen euch noch andere Attribut-Pärchen ein?'."\n".
-                    'Dann \\jump{OM:FrQFT:Impressum:Inhaberdaten}{schreibt mir} gerne.'."\n"))),
+                    'Dann \\jump{OM:nSOSp:Impressum:Inhaberdaten}{schreibt mir} gerne.'."\n"))),
                     ))),
                       
                   array( 'text', array( text => array(

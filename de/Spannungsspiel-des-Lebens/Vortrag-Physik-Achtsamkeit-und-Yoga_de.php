@@ -832,7 +832,7 @@
                     'XXX'."\n"))),
                       
                   array( 'jumplist', array(
-                      array(  jump_name => 'OM:FrQFT:Impressum', title_site => 'Kontakt'),
+                      array(  jump_name => 'OM:nSOSp:Impressum', title_site => 'Kontakt'),
                     )),
               )
           ); */ ?>

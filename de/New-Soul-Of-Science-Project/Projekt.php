@@ -28,7 +28,7 @@
                     'Es handelt sich also quasi um ein Lebenswerk.'."\n",
                       'Zusätzlich zur Internetseite ist angedacht, das gefundene Wissen sowohl in Videos als auch in'."\n".
                     'Buchform zu veröffentlichen.'."\n".
-                    'Wer Lust hat, hieran mitzuwirken, nehme gerne \jump{OM:FrQFT:Impressum:Inhaberdaten}{Kontakt} mit mir auf.'."\n".
+                    'Wer Lust hat, hieran mitzuwirken, nehme gerne \jump{OM:nSOSp:Impressum:Inhaberdaten}{Kontakt} mit mir auf.'."\n".
                     ''))),
                       
                   array( 'jumplist', array(

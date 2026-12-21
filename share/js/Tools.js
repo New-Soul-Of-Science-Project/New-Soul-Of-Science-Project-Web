@@ -2,10 +2,12 @@
 // #: Name:  "Tools.js"
 
 
-// #: Stand: 19.10.2026, 13:00h
+// #: Stand: 05.12.2026, 21:00h
 
 // #: History: (!: changed, incompatible; >: developed, compatible but is a real change; +: new, compatible; *: fixed, compatible)
 
+//          20261205:  +:  "To_f_hint_init":  Erzeugt die E-Mail-Links ("convertMailtoSpans" in "nospam.js") schon vorher, damit auch sie den eigenen Tooltip bekommen.
+//          20261204:  *:  "To_f_hint_rectForPoint":  Der Tooltip eines Überschriften-Umschalters ("ein-/ausblenden") stand am linken Rand statt über der Überschrift.
 //          20261019:  *:  "To_f_hint_init":  The actual cause of Wolfgang's stray "ausblenden" tooltip, visible right after loading a page via a jump-mark link (e.g. "...#...:Ableitung"): the browser itself moves focus to the target chapter heading (or its hide toggle) when jumping to it, and that apparently still counts as ":focus-visible" even though nobody actually navigated there by keyboard - so our existing "focus" listener dutifully showed its tooltip for a jump nobody asked to see a tooltip for. New "To_g_hint_userInteracted" flag, set once on the page's first real "mousedown"/"keydown"/"touchstart", gates the "focus" listener - a "focus" occurring before any such interaction (i.e. one caused by the browser itself, not the person) no longer shows the tooltip. Genuine Tab-key navigation still works, since its "keydown" sets the flag before the resulting "focus" event fires.
 //          20261019:  *:  "To_f_hint_show":  Separately, the virtual reference element's "getBoundingClientRect" returned a single rect captured once at show-time instead of calling "To_f_hint_rectForPoint" again on every call - "autoUpdate" re-runs "computePosition" on scroll/resize as intended, but kept getting back that same frozen, now-stale rect every time, so a shown tooltip never actually followed along while the page kept scrolling (e.g. into its restored scroll position). Fixed by calling "To_f_hint_rectForPoint" inside the "getBoundingClientRect" closure itself, so every reposition check gets the element's current, live position - worth keeping regardless of the "focus" fix above, since the same staleness could occur from ordinary scrolling while a tooltip is shown by hover or genuine keyboard focus.
 //          20261018:  +:  "To_f_hint_init", "To_f_hint_show", "To_f_hint_hide", "To_f_hint_scheduleShow", "To_f_hint_scheduleHide":  New - the site's own tooltip for every link with a hint (both "To_f_replace_callback__latexcommand__jump" and "To_f_anchor_Jump_html" in Tools.php now write the hint into "data-hint" instead of "title", see Tools.php 20261018 entry), because native "title" cannot render a hint containing a MathJax formula. Shown on hover (~300ms delay) and on keyboard focus (":focus-visible" only, not every "focus", so a mouse click on the link does not show it a second time on top of the hover), positioned with the self-hosted Floating UI ("share/js/floating-ui/", "offset"/"flip"/"shift"/"arrow" + "autoUpdate"). One shared tooltip element is reused for every trigger; its content is set from "data-hint" and retypeset per formula via "MathJax.typesetPromise" ("typesetClear" first, since the same node is reused). Hides on mouseleave (small delay so moving the mouse from the trigger onto the tooltip itself does not close it), blur, click, and Escape.
@@ -819,6 +821,9 @@ function To_f_hint_init()
   // gesetzten Formeln darstellen (siehe "To_f_hint_attr_html" in Tools.php, schreibt den Hinweis
   // zusätzlich als reinen Text nach "title", als Fallback ohne JavaScript). "title" wird hier
   // entfernt, sonst erschienen beide Tooltips gleichzeitig übereinander.
+  // #: Die E-Mail-Links entstehen sonst erst beim Laden-Ereignis ("nospam.js"), also zu spät für den Tooltip.
+  if (typeof convertMailtoSpans === 'function') convertMailtoSpans();
+
   var triggers = document.querySelectorAll('[data-hint]');
   if (!triggers.length) return;
 
@@ -888,6 +893,15 @@ function To_f_hint_scheduleShow( el, x, y)
 // verankert. Ohne Koordinaten (z.B. bei Tastatur-Fokus) wird das erste Fragment verwendet.
 function To_f_hint_rectForPoint( el, x, y)
 {
+  // #: Umschließt der Link eine ganze Überschrift (Ein-/Ausblenden-Umschalter), entsteht vor und nach
+  // dem Block je ein leeres Zeilen-Fragment am linken Rand - dort landete das Tooltip. Hier zählt
+  // deshalb der Bereich, den der Text der Überschrift wirklich einnimmt.
+  var heading = el.firstElementChild;
+  if (heading && /^H[1-6]$/.test(heading.tagName)) {
+    var range = document.createRange();
+    range.selectNodeContents(heading);
+    return range.getBoundingClientRect();
+  }
   var rects = el.getClientRects();
   if (!rects.length) return el.getBoundingClientRect();
   if (x == null || y == null) return rects[0];

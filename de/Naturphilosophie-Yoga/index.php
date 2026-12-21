@@ -74,7 +74,7 @@
                     'Nachfolgend möchte ich Gedanken vermitteln und Anregungen geben, wie das Wissen um das ›Spannungsspiel des Lebens‹ und seine Bilder mit Yoga und'."\n".
                     'seinen Asanas zusammenhängen und ins Yoga integriert werden können.'."\n",
                       'Zu den Themen NaPhil-Yoga und ›Spannungsspiel des Lebens‹ baue ich ein \\jump{OM:NPYo:Angebote-Veranstaltungen}{Angebot} von gegebenenfalls regelmäßigen und buchbaren Veranstaltungen auf.'."\n".
-                    'Du kannst mich dafür und auch für Einzelunterricht und Gruppenunterricht im Yoga \\jump{OM:FrQFT:Impressum}{anfragen}.'."\n".
+                    'Du kannst mich dafür und auch für Einzelunterricht und Gruppenunterricht im Yoga \\jump{OM:nSOSp:Impressum}{anfragen}.'."\n".
                     'Auch, wenn du Interesse an weiterer Information oder einer Diskussion der Themen hast, freu ich mich von dir zu hören.'."\n"))),
                   array( 'headline', array( jump_name => 'OM:NPYo:Home:Vortext:X', text =>
                       

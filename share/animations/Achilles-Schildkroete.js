@@ -12,6 +12,7 @@ import { addPlayControl, whenSized } from './Animation-Werkzeuge.js?v=2';
 
 // --- Modell -----------------------------------------------------------------------------------------------------------
 const D = 100;               // m Vorsprung der Schildkröte
+const PRINT_T = 19.8;        // s Zeit t des Standbilds in der Druckansicht ("?print-pdf")
 const V_A = 10;              // m/s Geschwindigkeit von Achilles
 const SPEED = 1.5;           // Wiedergabe: 1 s Rennen dauert 1/1,5 s
 const HOLD = 1.5;            // s Ruhe am Ende vor dem Neustart
@@ -207,7 +208,8 @@ export function initAchillesAnimation(containerId, options = {}) {
   panel.innerHTML = '<div style="margin-bottom:6px;">Ansicht</div>';
   const btnWrap = document.createElement('div');
   panel.appendChild(btnWrap);
-  let notation = 'bruch';   // Schreibweise der Marken: 'bruch' (gekürzte Brüche) oder 'prim' (Primzahlpotenzen)
+  const printView = /[?&]print-pdf/.test(window.location.search);   // Druckansicht: festes Standbild, kein Abspielen
+  let notation = printView ? 'prim' : 'bruch';   // Schreibweise der Marken: 'bruch' (gekürzte Brüche) oder 'prim' (Primzahlpotenzen)
   const VIEWS = [['wirklichkeit', 'Wirklichkeit'], ['zenon', 'Zenons Ansicht']];
   const buttons = VIEWS.map(([id, label]) => {
     const b = document.createElement('button');
@@ -269,7 +271,7 @@ export function initAchillesAnimation(containerId, options = {}) {
   slider.style.cssText = 'position:absolute; left:12px; right:12px; bottom:6px; width:calc(100% - 24px); accent-color:#cc3333;';
   container.appendChild(slider);
 
-  let clock = 0, running = false, rafId = null, lastNow = 0, tweenRaf = null;
+  let clock = printView ? PRINT_T : 0, running = false, rafId = null, lastNow = 0, tweenRaf = null;
 
   function setView(v) {
     if (v === view) return;
@@ -339,6 +341,14 @@ export function initAchillesAnimation(containerId, options = {}) {
       const txt = 'A' + sub(n) + ' = ' + (notation === 'prim' ? markerPrimeFraction(b, n) : markerFraction(b, n)) + ' · ' + D + ' m', tw = ctx.measureText(txt).width;
       if (Math.abs(px - lastLabelX) > tw + 14) { ctx.fillText(txt, px + 2, GY - 86); lastLabelX = px; }
     }
+    // Startfähnchen A₀ bei 0 m (Start des Achilles), Bezugspunkt aller Ortsangaben
+    const x0 = sx(0);
+    if (x0 > -40 && x0 < W + 40) {
+      ctx.strokeStyle = '#6b6b6b'; ctx.fillStyle = '#6b6b6b'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(x0, GY); ctx.lineTo(x0, GY - 78); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x0, GY - 78); ctx.lineTo(x0 + 26, GY - 69); ctx.lineTo(x0, GY - 60); ctx.closePath(); ctx.fill();
+      ctx.fillText('A₀ = 0 m', x0 + 2, GY - 86);
+    }
     if (view === 'wirklichkeit') { // Überholpunkt
       const px = sx(xOver);
       ctx.strokeStyle = '#d4a017'; ctx.fillStyle = '#d4a017'; ctx.lineWidth = 4;
@@ -407,7 +417,7 @@ export function initAchillesAnimation(containerId, options = {}) {
   // #: Nur während die Folie sichtbar ist laufen lassen (reveal.js markiert sie mit "present").
   function syncWithSlide() {
     const section = container.closest('section');
-    if (section && section.classList.contains('present')) start(); else stop();
+    if (!printView && section && section.classList.contains('present')) start(); else stop();
     renderFrame();
   }
   // #: Der Browser (vor allem Safari) kann den Inhalt einer Zeichenfläche verwerfen, wenn man zwischendurch woanders war
