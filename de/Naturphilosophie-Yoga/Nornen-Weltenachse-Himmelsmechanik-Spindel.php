@@ -17,7 +17,8 @@
                     '• Historische Tragfähigkeit der einzelnen Zuordnungen unabhängig prüfen (Platon, Die Mühle des Hamlet, Maya, Rahu und Ketu).',
                     '• Primärliteratur einfügen: Platon, Politeia, Mythos des Er; Santillana und von Dechend, Die Mühle des Hamlet.',
                     '• Hypothese zu den Sternbildern in Angkor Thom prüfen.',
-                    '• Ägypten-Angaben prüfen (Thuban, 0,07 Grad, Simultan-Transit-Methode nach Kate Spence, Sternenschächte, Irminsul-Zitat) und Primärliteratur einfügen.',
+                    '• Ägypten-Angaben am 27.12.2026 per Websuche geprüft und korrigiert; Primärliteratur (Spence, Rawlins und Pickering, Belmonte, Rudolf von Fulda) einfügen.',
+                    '• Weiter prüfen: Maya (Wakah Chan, Sak Be; McDonald sieht im Weltenbaum die Seerose), Rahu und Ketu, Himmelsnägel, Grotti und Sampo.',
                     '• Überschneidung des Ägypten-Abschnitts mit der Ägypten-Seite klären.',
                     ))),
 
@@ -190,11 +191,12 @@
                     'wie die nordische Grotti-Mühle oder den finnischen Sampo.'."\n",
                       'Neben der täglichen Himmelsrotation spielt darin insbesondere die Präzession der Erdachse eine Rolle,'."\n".
                     'die langsame Veränderung der Ausrichtung der Weltenachse.'."\n".
-                    'Die Erdachse steht nicht völlig starr im Raum, sondern beschreibt wie ein leicht schräg laufender Kreisel in rund 25.772 Jahren einen großen Kreis am Himmel.'."\n".
+                    'Die Erdachse steht nicht völlig starr im Raum, sondern beschreibt wie ein leicht schräg laufender Kreisel in rund 25.800 Jahren (je nach Quelle 25.772 bis 25.920) einen großen Kreis am Himmel.'."\n".
                     'Dadurch wandert der Himmelsnordpol langsam durch verschiedene Sternbilder und Polarsterne,'."\n".
                     'etwa von \italic{Thuban} im Drachen zur Zeit der Pyramiden hin zu unserem heutigen \italic{Polaris}.'."\n".
                     'Im Mythos wurde sie als Lockern oder Zerbrechen der Weltachse erzählt, als Bild für den Übergang zwischen Weltzeitaltern und kosmische Umbrüche wie Ragnarök.'."\n",
                       'Auch das Quirlen des Milchoceans und die nordische Weltmühle werden in diesem Zusammenhang betrachtet.'."\n".
+                    'Die These ist umstritten: Die Entdeckung der Präzession wird üblicherweise Hipparchos um 128 vor Christus zugeschrieben, und die Beweisführung des Buches gilt als nicht zwingend.'."\n".
                     '\color{*Bearb}{(Primärliteratur einfügen!)}'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
@@ -227,9 +229,11 @@
                     'Von der Mythologie führe ich den Gedanken in die Architektur weiter.'."\n".
                     'In der Tempelstadt Angkor Thom, nördlich von \jump{OM:NPYo:Anker-im-Milchocean:AngkorWat}{Angkor Wat}, wurde dieser Mythos im zwölften Jahrhundert in Stein übersetzt.'."\n".
                     'Steinerne Dammwege führen über die Wassergräben zu den Stadttoren.'."\n".
-                    'Sie sind auf beiden Seiten von je 54 Devas und 54 Asuras flankiert, insgesamt also 108 Figuren, die gemeinsam den Körper der vielköpfigen Naga-Schlange Vasuki halten (siehe \jumpname{OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor}).'."\n",
-                      'Besonders am Südtor säumen sie den Damm, und das Tor selbst bildet den Berg Mandara.'."\n".
-                    'Wer die Brücke betritt, schreitet mitten durch den kosmischen Quirlvorgang.'."\n".
+                    'Jeder dieser Dämme ist auf der einen Seite von 54 Devas und auf der anderen von 54 Asuras flankiert, insgesamt also 108 Figuren, die gemeinsam den Körper der vielköpfigen Naga-Schlange halten, die ich als Vasuki lese (siehe \jumpname{OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor}).'."\n",
+                      'Die fünf Tore stammen aus der Zeit Jayavarmans VII., am vollständigsten erhalten ist die Figurenreihe am Südtor.'."\n".
+                    'Nach meinem Verständnis steht das Tor für den Berg Mandara, und wer die Brücke betritt, schreitet mitten durch den kosmischen Quirlvorgang.'."\n",
+                      'Diese Deutung ist nicht die einzige:'."\n".
+                    'Manche sehen in den Figuren auch Wächter, die das Heilige vom Profanen trennen.'."\n".
                     ''))),
 
                   array( 'figure',
@@ -270,7 +274,7 @@
                   array( 'bulletlist', array( bullet_ary => array(
                     'Die Nord-Süd-Achse ist der Nil: Wasser, Fruchtbarkeit, Unvergänglichkeit.',
                     'Die Ost-West-Achse ist der Lauf der Sonne: Geburt im Osten, Tod und Übergang in die Unterwelt \italic{Duat} im Westen.',
-                    'Große Tempelanlagen wie Karnak oder Luxor wurden gezielt im rechten Winkel zum Nil ausgerichtet, auf den Schnittpunkt zwischen irdischer Lebensachse und himmlischer Sonnenbahn.',
+                    'Die Hauptachse des Tempels von Karnak liegt in Ost-West-Richtung, also quer zum Nil, und wird mit dem Sonnenlauf in Verbindung gebracht, vor allem mit dem Sonnenaufgang zur Wintersonnenwende. Die Achse des Luxor-Tempels verläuft dagegen ungefähr parallel zum Fluss.',
                     ))),
                   array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
                   'Die „Sterne ohne Tod“ und die Pyramiden von Gizeh', subline =>
@@ -279,14 +283,17 @@
                     'Alle übrigen Sterne gehen im Osten auf und im Westen unter, die Sterne rund um den Himmelsnordpol jedoch kreisen jede Nacht über dem Nordhorizont, ohne jemals unterzugehen.'."\n".
                     'Die Ägypter nannten sie \italic{Ichemu-sek}, „diejenigen, die keine Vernichtung kennen“.'."\n".
                     'In den Pyramidentexten gilt es als höchstes Ziel des verstorbenen Pharaos, in den Norden aufzusteigen und selbst einer dieser unvergänglichen Sterne zu werden.'."\n",
-                      'Zur Bauzeit der Großen Pyramide um 2550 vor Christus stand nicht unser heutiger Polarstern im Zentrum, sondern \italic{Thuban} (\italic{Alpha Draconis}) im Sternbild Drache,'."\n".
-                    'eingebettet zwischen dem Großen Wagen, bei den Ägyptern der „Stierschenkel“ (\italic{Mesechetiu}), und dem Kleinen Wagen.'."\n",
-                      'Die Seiten der Cheops-Pyramide weichen um weniger als 0,07 Grad, etwa drei bis vier Bogenminuten, vom wahren Norden ab.'."\n".
-                    'Nach der Simultan-Transit-Methode von Kate Spence nutzten ägyptische Astronomen ein Senkblei genau in dem Moment,'."\n".
+                      'Zur Bauzeit der Großen Pyramide um 2550 vor Christus stand nicht unser heutiger Polarstern am Himmelsnordpol, sondern \italic{Thuban} (\italic{Alpha Draconis}) im Sternbild Drache lag dem Pol am nächsten (die größte Annäherung war um 2787 vor Christus),'."\n".
+                    'eingebettet zwischen dem Großen Wagen, bei den Ägyptern der „Stierschenkel“ (\italic{Meskhetiu}), und dem Kleinen Wagen.'."\n",
+                      'Die Seiten der Cheops-Pyramide weichen nur um wenige Bogenminuten (etwa drei bis vier, je nach Quelle bis sechs) vom wahren Norden ab.'."\n".
+                    'Wie die Ägypter so genau nach Norden ausrichteten, ist umstritten.'."\n".
+                    'Nach der Simultan-Transit-Methode von Kate Spence (2000) nutzten sie ein Senkblei genau in dem Moment,'."\n".
                     'als die zwei Zirkumpolarsterne \italic{Kochab} und \italic{Mizar} auf gegenüberliegenden Seiten des Pols exakt senkrecht übereinander standen.'."\n".
-                    'Auch die nördlichen „Sternenschächte“ aus der Königskammer zielten direkt auf Thuban.'."\n",
+                    'Rawlins und Pickering (2001) setzen dagegen auf Thuban und \italic{10 Draconis}, und Belmonte auf \italic{Phecda} und \italic{Megrez}.'."\n",
+                      'Der nördliche „Sternenschacht“ der Königskammer wird häufig auf Thuban bezogen.'."\n".
+                    'Ob die Schächte astronomisch gemeint waren, ist jedoch nicht gesichert, und beobachten ließ sich durch sie kaum etwas.'."\n",
                       'Auf Langzeitbelichtungen über Gizeh wird diese Mechanik unmittelbar sichtbar:'."\n".
-                    'Die Sterne zeichnen geschlossene, konzentrische Lichtkreise um einen ruhenden Mittelpunkt über der Pyramidenspitze, eine visuelle Darstellung der Spindel am Nordhimmel.'."\n".
+                    'Die Sterne zeichnen geschlossene, konzentrische Lichtkreise um den ruhenden Himmelsnordpol, eine visuelle Darstellung der Spindel am Nordhimmel.'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
                   'Der Djed-Pfeiler als Gegenstück zur Irminsul', subline =>
@@ -296,7 +303,8 @@
                     'Der Djed bedeutet „Dauer“ und „Beständigkeit“. Er ist eine Säule mit meist vier waagerechten Ringen am oberen Ende, ursprünglich vielleicht ein Getreidebündel oder ein gekerbter Baumstamm.'."\n".
                     'Er stützt die vier Himmelsrichtungen, sichert die Weltordnung (\italic{Maat}) und gilt als Rückgrat des Osiris.'."\n",
                       'Die Irminsul, die „All-Säule“, ist ein hoher bearbeiteter Baumstamm oder eine Säule unter freiem Himmel.'."\n".
-                    'Sie trägt das All (\italic{universalis columna, quasi sustinens omnia}, so Rudolf von Fulda) und ist mit Wodan oder Odin sowie mit Tiwaz oder Ziu verbunden und eng mit Yggdrasil verwandt.'."\n",
+                    'Rudolf von Fulda beschreibt sie um 863 bis 865 in seiner \italic{Translatio sancti Alexandri} als \italic{universalis columna, quasi sustinens omnia}, als Säule, die gleichsam das All trägt.'."\n".
+                    'Ihre Verbindung zu Wodan oder Odin und zu Tiwaz oder Ziu sowie ihre Verwandtschaft mit Yggdrasil sind Deutungen, die nicht belegt und teils umstritten sind.'."\n",
                       'Im ägyptischen Staatsritual zog der Pharao den liegenden Djed-Pfeiler mit Seilen feierlich in die Senkrechte,'."\n".
                     'als Symbol dafür, dass Osiris auferstanden ist, die Weltachse stabil steht und das Chaos (\italic{Isfet}) gebannt bleibt.'."\n".
                     ''))),
