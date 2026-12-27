@@ -897,6 +897,40 @@
                                                                  'Fotograf: KhalidAlzeyoudi, 2025. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Bayon_Temple_Exterior_View.jpg][][_blank]{}{Wikimedia Commons, Bayon Temple Exterior View.jpg}.'."\n".
                                                                  'Der Gemeinfreiheit gewidmet: \jump[https://creativecommons.org/publicdomain/zero/1.0/][][_blank]{}{CC0 1.0}. Verkleinerte Wiedergabe.');
 
+  $NPYo_g_figure_ary_PolhoeheBreitengrad = array( fig_file_name => 'Naturphilosophie-Yoga/Polhoehe-Breitengrad_v01', figFileType => 'svg', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Die Höhe des Himmelsnordpols an vier geografischen Breitengraden', width => '660px', height => '193px', name => 'set local!',
+                                                         text => 'Schematische Darstellung der Polhöhe: Am Nordpol ist die Himmelsachse senkrecht, bei 60° nördlicher Breite steht sie 60° über dem Nordhorizont, in Gizeh etwa 30°, am Äquator 0°.'."\n".
+                                                                 'Quelle: Schaubild nach meiner Beobachtung, mit ChatGPT erstellt; ohne externe Bildquelle.');
+
+  $NPYo_g_figure_ary_NornenThoma = array( fig_file_name => 'Naturphilosophie-Yoga/Nornen-Thoma-1889_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Die drei Nornen von Hans Thoma', width => '400px', height => '518px', name => 'set local!',
+                                                         text => 'Hans Thoma (1839–1924): „Die Nornen“, 1889. Künstlerische Interpretation des 19. Jahrhunderts.'."\n".
+                                                                 'Quelle: \jump[https://www.kunsthalle-karlsruhe.de/kunstwerke/Hans-Thoma/Die-Nornen/DDBF7146462DF22C5213DBAC3C427289/][][_blank]{}{Staatliche Kunsthalle Karlsruhe}, über \jump[https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Die_Nornen_(1889)_-_Staatliche_Kunsthalle_Karlsruhe.jpg][][_blank]{}{Wikimedia Commons}.'."\n".
+                                                                 'Gemälde gemeinfrei; die digitale Reproduktion ist laut Commons ebenfalls gemeinfrei, gekennzeichnet mit der \jump[https://creativecommons.org/publicdomain/mark/1.0/][][_blank]{}{Public Domain Mark 1.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_MilchstrasseParanalESO = array( fig_file_name => 'Naturphilosophie-Yoga/Milchstrasse-Paranal-ESO_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Das Band der Milchstraße als Bogen über dem Paranal-Observatorium', width => '660px', height => '201px', name => 'set local!',
+                                                         text => '„Panorama of the Southern Sky“: die Milchstraße als Bogen über dem Paranal-Observatorium in Chile, Panorama aus mehreren Aufnahmen.'."\n".
+                                                                 'Bildnachweis: ESO/H.H. Heyer. Quelle: \jump[https://www.eso.org/public/images/vlt-mw-potw/][][_blank]{}{ESO, Panorama of the Southern Sky}, über \jump[https://commons.wikimedia.org/wiki/File:Panorama_of_the_Southern_Sky.jpg][][_blank]{}{Wikimedia Commons}.'."\n".
+                                                                 'Nicht gemeinfrei; Lizenz: \jump[https://creativecommons.org/licenses/by/4.0/][][_blank]{}{CC BY 4.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_PalenqueBlaetterkreuztempel = array( fig_file_name => 'Naturphilosophie-Yoga/Palenque-Blaetterkreuztempel_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Weltbaum-Motiv im Tempel des Blätterkreuzes in Palenque', width => '660px', height => '440px', name => 'set local!',
+                                                         text => 'Zentralbild im Tempel des Blätterkreuzes, Palenque (Chiapas, Mexiko). Im Zentrum steht ein pflanzlich gestaltetes Weltbaum-Motiv.'."\n".
+                                                                 'Fotograf: Anagoria, 31.12.2013. Quelle: \jump[https://commons.wikimedia.org/wiki/File:2013-12-31_Palenque_Kreuzgruppe_Blätterkreuztempel_Zentralbild_anagoria.JPG][][_blank]{}{Wikimedia Commons}. Ikonografische Einordnung: \jump[https://research.famsi.org/schele_list.php?num_pages=14&rowstart=30&search=tablet&tab=schele&title=Schele+Drawing+Collection][][_blank]{}{FAMSI, Schele Drawing Collection}.'."\n".
+                                                                 'Nicht gemeinfrei; Lizenz: \jump[https://creativecommons.org/licenses/by/3.0/][][_blank]{}{CC BY 3.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_GizehCheopsPyramide = array( fig_file_name => 'Naturphilosophie-Yoga/Gizeh-Cheops-Pyramide_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Die Cheops-Pyramide in Gizeh', width => '660px', height => '413px', name => 'set local!',
+                                                         text => 'Die Große Pyramide (Cheops-Pyramide) in Gizeh, Ägypten.'."\n".
+                                                                 'Fotograf: kallerna, 2010. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza.jpg][][_blank]{}{Wikimedia Commons, Great Pyramid of Giza.jpg}.'."\n".
+                                                                 'Nicht gemeinfrei; Lizenz: \jump[https://creativecommons.org/licenses/by-sa/3.0/][][_blank]{}{CC BY-SA 3.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_DjedAmulettMet = array( fig_file_name => 'Naturphilosophie-Yoga/Djed-Amulett-Met_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Altägyptisches Djed-Pfeiler-Amulett', width => '320px', height => '431px', name => 'set local!',
+                                                         text => 'Djed-Pfeiler-Amulett, Fayence, 664–332 vor Christus, Inventarnummer 34.6.2.'."\n".
+                                                                 'Quelle: \jump[https://www.metmuseum.org/art/collection/search/550987][][_blank]{}{The Metropolitan Museum of Art, Amulet: Djed Column}, über \jump[https://commons.wikimedia.org/wiki/File:Amulet-_Djed_Column_MET_DP279158.jpg][][_blank]{}{Wikimedia Commons}.'."\n".
+                                                                 'Open Access, der Gemeinfreiheit gewidmet: \jump[https://creativecommons.org/publicdomain/zero/1.0/][][_blank]{}{CC0 1.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_AbydosSethosDjed = array( fig_file_name => 'Naturphilosophie-Yoga/Abydos-Sethos-Djed_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Sethos I. richtet den Djed-Pfeiler auf', width => '400px', height => '494px', name => 'set local!',
+                                                         text => 'Relief der Aufrichtung des Djed-Pfeilers durch Sethos I. vor Isis, Tempel von Abydos.'."\n".
+                                                                 'Fotograf: Olaf Tausch, 6.3.2011. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Abydos_Tempelrelief_Sethos_I._20.JPG][][_blank]{}{Wikimedia Commons, Abydos Tempelrelief Sethos I. 20.JPG}.'."\n".
+                                                                 'Nicht gemeinfrei; Lizenz: \jump[https://creativecommons.org/licenses/by/3.0/][][_blank]{}{CC BY 3.0}. Verkleinerte Wiedergabe.');
+
   $NPYo_g_youtube_ary_ChurningTheSeaOfMilk      = array( video_title => 'Churning The Sea of Milk? Samudra Manthan Revealed | Praveen Mohan', source => 'https://www.youtube-nocookie.com/embed/Bu9vjNj1sqQ?si=3YDi1CNr3oeqSfWs', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => '›Churning the sea of milk‹ meint ›Das Milchmeer umrühren‹ oder ›Den Milchocean quirlen‹.'."\n".
                                                                    'Dies ist eine zentrale hinduistische Legende, bei der Götter (Devas) und Dämonen (Asuras) gemeinsam den kosmischen Ozean aufwirbelten, um den Nektar der Unsterblichkeit (Amrita) zu gewinnen.'."\n".

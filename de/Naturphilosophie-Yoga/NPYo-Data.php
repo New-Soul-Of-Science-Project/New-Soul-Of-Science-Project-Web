@@ -183,13 +183,20 @@
       jump_ary => array(
         'OM:NPYo:Nornen-Weltenachse-Spindel:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
 
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-PolhoeheBreitengrad' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-NornenThoma' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-WeltenachseZeitfaden' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SternspurenPolaris' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SternspurenBaeume' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorWatRelief' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SamudraManthanGouache' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-MilchstrasseParanalESO' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-PalenqueBlaetterkreuztempel' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
           'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-BayonTempel' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-GizehCheopsPyramide' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-DjedAmulettMet' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AbydosSethosDjed' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
       ),
     ),
     'OM:NPYo:Spiritualitaet-Psychologie' => array(
