@@ -153,10 +153,12 @@
                     ))),
 
                   array( 'text', array( text => array(
-                    '\color{*Bearb}{(In Arbeit …)}'."\n".
+                    'Wie sich die Milchstraße, der Weltenbaum und die Drehung des Sternenhimmels um die Weltenachse zueinander verhalten, beschreibe ich auf der Seite'."\n".
+                    '\jump{OM:NPYo:Nornen-Weltenachse-Spindel}{›Die Nornen, ihre Spindel und ihr Spinnen am Weltenbaum‹}.'."\n",
+                      '\color{*Bearb}{(In Arbeit …)}'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Anker-im-Milchocean:Vortext:X', text =>
-                                           
+
                 'Die Lotusblüte', subline =>
                   '')),
                   array( 'text', array( text => array(

@@ -7,17 +7,18 @@
       <?php FrQFT_f_Div_Header( '      '); ?>
 
 
-      <?php FrQFT_f_Div_WrapperBegin( '      ', 'OM:NPYo:Trimurti'); ?>
+      <?php FrQFT_f_Div_WrapperBegin( '      ', 'OM:NPYo:Yin-Yang-heiliges-Kind'); ?>
 
 
           <?php To_f_Paragraph_list( $Sc_g_Text_replace_ary, $Sc_g_Text_replace_preg_ary, '                ',
                 array(
                   array( 'notice', array( Display => 'hideContent', text => array(
-                    // '\bold{X}',
+                    // '›X‹',
                     '• Historische Tragfähigkeit der einzelnen Zuordnungen unabhängig prüfen (Platon, Die Mühle des Hamlet, Maya, Rahu und Ketu).',
                     '• Primärliteratur einfügen: Platon, Politeia, Mythos des Er; Santillana und von Dechend, Die Mühle des Hamlet.',
                     '• Hypothese zu den Sternbildern in Angkor Thom prüfen.',
-                    '• Verbindung zur Seite über die Nornen, Hekate und die Trimurti ausarbeiten.',
+                    '• Ägypten-Angaben prüfen (Thuban, 0,07 Grad, Simultan-Transit-Methode nach Kate Spence, Sternenschächte, Irminsul-Zitat) und Primärliteratur einfügen.',
+                    '• Überschneidung des Ägypten-Abschnitts mit der Ägypten-Seite klären.',
                     ))),
 
                   array( 'text', array( text => array(
@@ -44,10 +45,15 @@
                     'Denn die Sterne und Planeten drehen sich dann um den Baum als Achse.'."\n".
                     ''))),
                   array( 'text', array( text => array(
-                    'Damit eröffnet sich eine andere Betrachtungsweise des Weltenbaumes:'."\n".
+                    'In der nordischen Mythologie verbindet die Weltenesche Yggdrasil die drei Ebenen des Kosmos: Unterwelt, Mittelwelt Midgard und Oberwelt Asgard.'."\n".
+                    'Der Stamm steht für die unsichtbare Drehachse (\italic{Axis mundi}), um die sich das gesamte Firmament wie ein gigantisches Rad oder eine Spindel dreht.'."\n".
+                    'Die weit verzweigte Baumkrone bildet das Himmelsgewölbe, das auf dieser Achse ruht und von ihr getragen wird.'."\n",
+                      'Auf der Nordhalbkugel scheinen sich beim Blick nach Norden alle Sterne im Laufe der Nacht auf konzentrischen Kreisbahnen um einen einzigen ruhenden Punkt zu bewegen,'."\n".
+                    'den Himmelsnordpol, der heute durch den Polarstern \italic{Polaris} markiert wird.'."\n",
+                      'Damit eröffnet sich eine andere Betrachtungsweise des Weltenbaumes:'."\n".
                     'Yggdrasil wäre nicht lediglich ein abstraktes mythologisches Symbol für die Ordnung der Welt,'."\n".
                     'sondern möglicherweise das Abbild einer unmittelbar beobachtbaren astronomischen Wirklichkeit.'."\n",
-                      'Entscheidend ist die Verbindung zwischen der ruhenden Achse und dem sich um sie drehenden Himmel – und damit das Bild einer \bold{kosmischen Spindel}.'."\n".
+                      'Entscheidend ist die Verbindung zwischen der ruhenden Achse und dem sich um sie drehenden Himmel – und damit das Bild einer \italic{kosmischen Spindel}.'."\n".
                     ''))),
 
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
@@ -58,9 +64,9 @@
                     'An den Wurzeln Yggdrasils befinden sich die drei Nornen:'."\n".
                     ''))),
                   array( 'bulletlist', array( bullet_ary => array(
-                    '\bold{Urd}: das Vergangene, das Gewordene.',
-                    '\bold{Verdandi}: das Gegenwärtige, das Werdende.',
-                    '\bold{Skuld}: das Zukünftige, das noch Werden-Sollende.',
+                    '\italic{Urd}: das Vergangene, das Gewordene.',
+                    '\italic{Verdandi}: das Gegenwärtige, das Werdende.',
+                    '\italic{Skuld}: das Zukünftige, das noch Werden-Sollende.',
                     ))),
                   array( 'text', array( text => array(
                     'Wenn der Weltenbaum die Himmelsachse verkörpert und der Himmel um diese Achse rotiert,'."\n".
@@ -73,7 +79,7 @@
                   array( 'text', array( text => array(
                     'Die Spindel verbindet dabei zwei unterschiedliche Erscheinungsformen der Zeit:'."\n".
                     'die zyklische Wiederkehr der Himmelsbewegungen und den fortlaufenden Faden der individuellen Geschichte.'."\n".
-                    '\bold{Die kreisende Bewegung bringt einen linearen Faden hervor.}'."\n",
+                    '\italic{Die kreisende Bewegung bringt einen linearen Faden hervor.}'."\n",
                       'Der Himmel wäre in diesem Bild gleichsam das kosmische Uhrwerk, dessen Bewegung das Verstreichen der Zeit sichtbar macht.'."\n".
                     ''))),
 
@@ -98,7 +104,7 @@
                     'entstehen konzentrische, weiß leuchtende Kreisbahnen.'."\n",
                       'Sie lassen an das kosmische Auge, das Spinnennetz, das Labyrinth und das Mandala denken.'."\n".
                     'Meine eigene Assoziation führte jedoch in eine andere Kultur und zu einem ganz bestimmten Mythos:'."\n".
-                    'dem \bold{Quirlen des Milchoceans} (englisch \italic{Churning of the Ocean of Milk}, Sanskrit \italic{Samudra Manthan}) und seiner monumentalen Darstellung in Angkor Wat.'."\n".
+                    'dem \jump{OM:NPYo:Anker-im-Milchocean}{›Quirlen des Milchoceans‹} (englisch \italic{Churning of the Ocean of Milk}, Sanskrit \italic{Samudra Manthan}) und seiner monumentalen Darstellung in Angkor Wat.'."\n".
                     ''))),
 
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
@@ -130,12 +136,12 @@
                     'Die beiden mythologischen Bilder lassen sich nun unmittelbar gegenüberstellen:'."\n".
                     ''))),
                   array( 'bulletlist', array( bullet_ary => array(
-                    '\bold{Yggdrasil} entspricht dem \bold{Berg Mandara}.',
-                    'Der \bold{Weltenbaum} entspricht dem \bold{Weltenberg und Quirl}.',
-                    'Die \bold{Spindelbewegung} entspricht der \bold{Quirlbewegung}.',
-                    'Die \bold{Schicksalsfäden} entsprechen den \bold{leuchtenden Sternenbahnen}.',
-                    'Das \bold{Himmelsgewölbe} entspricht dem \bold{kosmischen Milchocean}.',
-                    'Die \bold{Weltenachse} entspricht der \bold{Erdrotationsachse}.',
+                    '›Yggdrasil‹ entspricht dem ›Berg Mandara‹.',
+                    'Der ›Weltenbaum‹ entspricht dem ›Weltenberg und Quirl‹.',
+                    'Die ›Spindelbewegung‹ entspricht der ›Quirlbewegung‹.',
+                    'Die ›Schicksalsfäden‹ entsprechen den ›leuchtenden Sternenbahnen‹.',
+                    'Das ›Himmelsgewölbe‹ entspricht dem ›kosmischen Milchocean‹.',
+                    'Die ›Weltenachse‹ entspricht der ›Erdrotationsachse‹.',
                     ))),
                   array( 'text', array( text => array(
                     'Hinzu kommt meine Identifikation der Schlange Vasuki mit dem leuchtenden Band der Milchstraße,'."\n".
@@ -180,10 +186,13 @@
                   array( 'text', array( text => array(
                     'Giorgio de Santillana und Hertha von Dechend entwickelten 1969 in ihrem Werk \italic{Die Mühle des Hamlet} die These,'."\n".
                     'dass zahlreiche alte Mythen astronomisches Wissen verschlüsselt überliefern.'."\n".
-                    'Viele Kulturen hätten den rotierenden Sternenhimmel nicht nur als Baum oder Spindel, sondern als riesige \bold{Weltmühle} beschrieben,'."\n".
+                    'Viele Kulturen hätten den rotierenden Sternenhimmel nicht nur als Baum oder Spindel, sondern als riesige ›Weltmühle‹ beschrieben,'."\n".
                     'wie die nordische Grotti-Mühle oder den finnischen Sampo.'."\n",
                       'Neben der täglichen Himmelsrotation spielt darin insbesondere die Präzession der Erdachse eine Rolle,'."\n".
-                    'die langsame Veränderung der Ausrichtung der Weltenachse über einen Zeitraum von rund 26.000 Jahren.'."\n".
+                    'die langsame Veränderung der Ausrichtung der Weltenachse.'."\n".
+                    'Die Erdachse steht nicht völlig starr im Raum, sondern beschreibt wie ein leicht schräg laufender Kreisel in rund 25.772 Jahren einen großen Kreis am Himmel.'."\n".
+                    'Dadurch wandert der Himmelsnordpol langsam durch verschiedene Sternbilder und Polarsterne,'."\n".
+                    'etwa von \italic{Thuban} im Drachen zur Zeit der Pyramiden hin zu unserem heutigen \italic{Polaris}.'."\n".
                     'Im Mythos wurde sie als Lockern oder Zerbrechen der Weltachse erzählt, als Bild für den Übergang zwischen Weltzeitaltern und kosmische Umbrüche wie Ragnarök.'."\n",
                       'Auch das Quirlen des Milchoceans und die nordische Weltmühle werden in diesem Zusammenhang betrachtet.'."\n".
                     '\color{*Bearb}{(Primärliteratur einfügen!)}'."\n".
@@ -192,9 +201,13 @@
                   'Weltenbäume und Himmelsschlangen der Maya', subline =>
                     '')),
                   array( 'text', array( text => array(
-                    'Auch bei den Maya verschmolzen Weltenbaum, Schlange und Milchstraße.'."\n".
-                    'Stand die Milchstraße senkrecht am Nachthimmel, war sie der aufgerichtete Ceiba-Weltenbaum \italic{Wakah Chan};'."\n".
-                    'wölbte sie sich flach über den Himmel, erschien sie als doppelköpfige Kosmische Schlange,'."\n".
+                    'Auch in Mesoamerika entwickelten die Maya, unabhängig von den eurasischen Traditionen, eine verblüffend ähnliche Himmelsgeografie.'."\n".
+                    'Ihr Weltenbaum \italic{Wakah Chan}, der aufgerichtete Himmel, steht im Zentrum der Welt und stützt das Firmament.'."\n",
+                      'Die Milchstraße deuteten sie als himmlische Straße, den \italic{Sak Be} („Weißer Weg“), als kosmischen Fluss oder als gewaltige Himmelsschlange.'."\n".
+                    'Je nach Jahreszeit richtet sich das Band der Milchstraße am Nachthimmel fast senkrecht auf.'."\n".
+                    'In diesen Momenten verschmelzen Weltenbaum und Milchstraße optisch zu einer einzigen leuchtenden Säule zwischen Erde und Zenit,'."\n".
+                    'als Ceiba-Weltenbaum.'."\n",
+                      'Wölbte sie sich flach über den Himmel, erschien sie als doppelköpfige Kosmische Schlange,'."\n".
                     'während ihre dunkle Staubspalte als Tor zur Unterwelt galt.'."\n".
                     ''))),
                   array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
@@ -212,9 +225,11 @@
                   'Die begehbare Milchstraße')),
                   array( 'text', array( text => array(
                     'Von der Mythologie führe ich den Gedanken in die Architektur weiter.'."\n".
-                    'In der Tempelstadt Angkor Thom, nördlich von Angkor Wat, führen steinerne Dammwege über die Wassergräben zu den Stadttoren.'."\n".
-                    'Sie sind auf beiden Seiten von je 54 Devas und 54 Asuras flankiert, die gemeinsam den Körper der Naga-Schlange Vasuki halten (siehe \jumpname{OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor}).'."\n".
-                    'Zusammen ergeben sie die Zahl 108.'."\n".
+                    'In der Tempelstadt Angkor Thom, nördlich von \jump{OM:NPYo:Anker-im-Milchocean:AngkorWat}{Angkor Wat}, wurde dieser Mythos im zwölften Jahrhundert in Stein übersetzt.'."\n".
+                    'Steinerne Dammwege führen über die Wassergräben zu den Stadttoren.'."\n".
+                    'Sie sind auf beiden Seiten von je 54 Devas und 54 Asuras flankiert, insgesamt also 108 Figuren, die gemeinsam den Körper der vielköpfigen Naga-Schlange Vasuki halten (siehe \jumpname{OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor}).'."\n",
+                      'Besonders am Südtor säumen sie den Damm, und das Tor selbst bildet den Berg Mandara.'."\n".
+                    'Wer die Brücke betritt, schreitet mitten durch den kosmischen Quirlvorgang.'."\n".
                     ''))),
 
                   array( 'figure',
@@ -233,6 +248,73 @@
                     'Weiterführend halte ich für möglich, dass die an der Schlange ziehenden Wesen bestimmten Sternbildern entsprechen.'."\n".
                     'Der zentrale Tempel als Weltenberg, die Schlange, die Götter und die Prozessionswege wären demnach Bestandteile eines architektonisch nachgebildeten Kosmos.'."\n".
                     '\color{*Bearb}{(Hypothese, noch nicht geprüft.)}'."\n".
+                    ''))),
+
+                  array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
+
+                'Das Alte Ägypten: Nil, unsterbliche Sterne und Djed-Pfeiler', subline =>
+                  'Eine duale Achsenordnung aus irdischer und himmlischer Geografie')),
+                  array( 'text', array( text => array(
+                    'Im Alten Ägypten verbanden sich Flusslandschaft, Sonnenlauf und Sternenhimmel zu einer \jump{OM:NPYo:Aegypten-Mythologie-Geographie}{dualen Achsenordnung}, die ich auf einer eigenen Seite ausführlicher behandle.'."\n".
+                    '\color{*Bearb}{(Die folgenden Angaben stammen aus der Recherche und sind noch nicht unabhängig geprüft.)}'."\n".
+                    ''))),
+                  array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
+                  'Die Nord-Süd-Achse: der Nil als Spiegel der Milchstraße', subline =>
+                    '')),
+                  array( 'text', array( text => array(
+                    'Da der Nil von Süden nach Norden fließt, orientierte sich das gesamte ägyptische Weltbild an dieser Linie.'."\n".
+                    'Der irdische Strom besaß ein direktes Gegenstück am Firmament, einen himmlischen Nil, der häufig mit der Milchstraße gleichgesetzt wurde und auf dem der Sonnengott Re in seiner Barke fuhr.'."\n",
+                      'Ägypten liegt näher am Äquator als der hohe Norden, die Sonne zieht dort hoch über den Himmel.'."\n".
+                    'So entstand ein zweidimensionales Achsenkreuz:'."\n".
+                    ''))),
+                  array( 'bulletlist', array( bullet_ary => array(
+                    'Die Nord-Süd-Achse ist der Nil: Wasser, Fruchtbarkeit, Unvergänglichkeit.',
+                    'Die Ost-West-Achse ist der Lauf der Sonne: Geburt im Osten, Tod und Übergang in die Unterwelt \italic{Duat} im Westen.',
+                    'Große Tempelanlagen wie Karnak oder Luxor wurden gezielt im rechten Winkel zum Nil ausgerichtet, auf den Schnittpunkt zwischen irdischer Lebensachse und himmlischer Sonnenbahn.',
+                    ))),
+                  array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
+                  'Die „Sterne ohne Tod“ und die Pyramiden von Gizeh', subline =>
+                    '')),
+                  array( 'text', array( text => array(
+                    'Alle übrigen Sterne gehen im Osten auf und im Westen unter, die Sterne rund um den Himmelsnordpol jedoch kreisen jede Nacht über dem Nordhorizont, ohne jemals unterzugehen.'."\n".
+                    'Die Ägypter nannten sie \italic{Ichemu-sek}, „diejenigen, die keine Vernichtung kennen“.'."\n".
+                    'In den Pyramidentexten gilt es als höchstes Ziel des verstorbenen Pharaos, in den Norden aufzusteigen und selbst einer dieser unvergänglichen Sterne zu werden.'."\n",
+                      'Zur Bauzeit der Großen Pyramide um 2550 vor Christus stand nicht unser heutiger Polarstern im Zentrum, sondern \italic{Thuban} (\italic{Alpha Draconis}) im Sternbild Drache,'."\n".
+                    'eingebettet zwischen dem Großen Wagen, bei den Ägyptern der „Stierschenkel“ (\italic{Mesechetiu}), und dem Kleinen Wagen.'."\n",
+                      'Die Seiten der Cheops-Pyramide weichen um weniger als 0,07 Grad, etwa drei bis vier Bogenminuten, vom wahren Norden ab.'."\n".
+                    'Nach der Simultan-Transit-Methode von Kate Spence nutzten ägyptische Astronomen ein Senkblei genau in dem Moment,'."\n".
+                    'als die zwei Zirkumpolarsterne \italic{Kochab} und \italic{Mizar} auf gegenüberliegenden Seiten des Pols exakt senkrecht übereinander standen.'."\n".
+                    'Auch die nördlichen „Sternenschächte“ aus der Königskammer zielten direkt auf Thuban.'."\n",
+                      'Auf Langzeitbelichtungen über Gizeh wird diese Mechanik unmittelbar sichtbar:'."\n".
+                    'Die Sterne zeichnen geschlossene, konzentrische Lichtkreise um einen ruhenden Mittelpunkt über der Pyramidenspitze, eine visuelle Darstellung der Spindel am Nordhimmel.'."\n".
+                    ''))),
+                  array( 'headline', array( headlineTag => 'h5', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
+                  'Der Djed-Pfeiler als Gegenstück zur Irminsul', subline =>
+                    '')),
+                  array( 'text', array( text => array(
+                    'Neben dem Nil als horizontaler Achse kannte Ägypten mit dem \italic{Djed-Pfeiler} auch eine vertikale Weltensäule, die der germanischen \italic{Irminsul} vergleichbar ist.'."\n".
+                    'Der Djed bedeutet „Dauer“ und „Beständigkeit“. Er ist eine Säule mit meist vier waagerechten Ringen am oberen Ende, ursprünglich vielleicht ein Getreidebündel oder ein gekerbter Baumstamm.'."\n".
+                    'Er stützt die vier Himmelsrichtungen, sichert die Weltordnung (\italic{Maat}) und gilt als Rückgrat des Osiris.'."\n",
+                      'Die Irminsul, die „All-Säule“, ist ein hoher bearbeiteter Baumstamm oder eine Säule unter freiem Himmel.'."\n".
+                    'Sie trägt das All (\italic{universalis columna, quasi sustinens omnia}, so Rudolf von Fulda) und ist mit Wodan oder Odin sowie mit Tiwaz oder Ziu verbunden und eng mit Yggdrasil verwandt.'."\n",
+                      'Im ägyptischen Staatsritual zog der Pharao den liegenden Djed-Pfeiler mit Seilen feierlich in die Senkrechte,'."\n".
+                    'als Symbol dafür, dass Osiris auferstanden ist, die Weltachse stabil steht und das Chaos (\italic{Isfet}) gebannt bleibt.'."\n".
+                    ''))),
+
+                  array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
+
+                'Eine gemeinsame Grunderfahrung', subline =>
+                  'Die Weltachse in vier Kulturkreisen')),
+                  array( 'bulletlist', array( bullet_ary => array(
+                    'Nordisch und germanisch: die Weltenesche Yggdrasil und die Säule Irminsul; Drehachse zum Polarstern, die Himmelsmühle \italic{Grotti}.',
+                    'Hinduistisch: der Berg Mandara als Quirlstab; die Schlange Vasuki, die Milchstraße, quirlt den Milchocean.',
+                    'Maya: der Weltenbaum Wakah Chan; die Milchstraße als \italic{Sak Be}, der „Weiße Weg“, oder als Himmelsschlange.',
+                    'Altägyptisch: der Nil, der Urberg oder die Pyramide und der Djed-Pfeiler; der himmlische Nil der Milchstraße und die unsterblichen Sterne um den Pol.',
+                    ))),
+                  array( 'text', array( text => array(
+                    'Ob als lebendiger Baum, geschnitzte Säule, steinerne Pyramide oder heiliger Strom:'."\n".
+                    'Über Kontinente und Jahrtausende hinweg übersetzten Menschen offenbar dieselbe nächtliche Himmelsbeobachtung in ihre Mythen und Bauwerke,'."\n".
+                    'das Zusammenspiel aus der ruhenden Polachse, der ewigen Drehung der unvergänglichen Sterne und dem leuchtenden Band der Milchstraße.'."\n".
                     ''))),
 
                   array( 'headline', array( headlineTag => 'h3', jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:X', text =>
@@ -261,8 +343,7 @@
                     ''))),
 
                   array( 'jumplist', array(
-                      array(  jump_name => 'OM:NPYo:Trimurti', type => 'back'),
-                      array(  jump_name => 'OM:NPYo:Anker-im-Milchocean'),
+                      array(  jump_name => 'OM:NPYo:Aegypten-Mythologie-Geographie'),
                     )),
               )
           ); ?>

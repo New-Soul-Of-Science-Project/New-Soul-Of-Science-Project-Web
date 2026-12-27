@@ -7,7 +7,7 @@
       <?php FrQFT_f_Div_Header( '      '); ?>
 
 
-      <?php FrQFT_f_Div_WrapperBegin( '      ', 'OM:NPYo:Yin-Yang-heiliges-Kind'); ?>
+      <?php FrQFT_f_Div_WrapperBegin( '      ', 'OM:NPYo:Nornen-Weltenachse-Spindel'); ?>
 
 
           <?php To_f_Paragraph_list( $Sc_g_Text_replace_ary, $Sc_g_Text_replace_preg_ary, '                ',
@@ -48,7 +48,8 @@
                   array( 'text', array( text => array(
                     'Der Nil ist wie ein Rückgrat – eine Schlange – des Lebens, das parallel zur Weltenachse pulsiert.'."\n".
                     'Auch symbolisiert durch den Weltenbaum – das Djed –, der den Himmel stützt.\footnote{\color{*Bearb}{(Primärliteratur einfügen!)}}'."\n".
-                    'Er ist eine Wirbelsäule der Welt, des Universums, um die sich alles dreht: das gesamte Leben und sogar Sonne und Mond.'."\n".
+                    'Er ist eine Wirbelsäule der Welt, des Universums, um die sich alles dreht: das gesamte Leben und sogar Sonne und Mond.'."\n",
+                      'Der Vergleich mit dem nordischen Weltenbaum Yggdrasil, den Nornen und der Spindel des Himmels findet sich auf der Seite \jump{OM:NPYo:Nornen-Weltenachse-Spindel}{›Die Nornen, ihre Spindel und ihr Spinnen am Weltenbaum‹}.'."\n".
                     ''))),
 
                   array( 'headline', array( headlineTag => 'h4', jump_name => 'OM:NPYo:Aegypten-Mythologie-Geographie:Vortext:X', text =>

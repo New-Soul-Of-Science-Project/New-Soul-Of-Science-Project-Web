@@ -34,7 +34,7 @@
                     ''))),
 
                   array( 'jumplist', array(
-                      array(  jump_name => 'OM:NPYo:Aegypten-Mythologie-Geographie'),
+                      array(  jump_name => 'OM:NPYo:Nornen-Weltenachse-Spindel'),
                     )),
                 )
           ); ?>
