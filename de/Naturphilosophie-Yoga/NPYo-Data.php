@@ -170,6 +170,28 @@
         'OM:NPYo:HaTha:HerstellungBalance' => array( headline_text => 'Herstellung der Balance', headline_text_short => 'Herstellung der Balance'),
       ),
     ),
+    'OM:NPYo:Nornen-Weltenachse-Spindel' => array(
+      url_abs => 'https://nsosp.org/de/Naturphilosophie-Yoga/Nornen-Weltenachse-Himmelsmechanik-Spindel.php',
+      url_rel => $Glo_PathRel_back.'../de/Naturphilosophie-Yoga/Nornen-Weltenachse-Himmelsmechanik-Spindel.php',
+      titel => 'Die Nornen, ihre Spindel und ihr Spinnen am Weltenbaum, der Weltenachse der Himmelsmechanik - Naturphilosophie-Yoga (NaPhil-Yoga) - Deutsch',
+      description => 'Eine nächtliche Eingebung: Der Weltenbaum als ruhende Achse, um die sich der Himmel dreht, der Himmel als Spindel, die Sternenbahnen als leuchtende Fäden des Schicksals – und das Quirlen des Milchoceans als verwandtes Bild.',
+      keywords => '',
+      text_titel_h1 => 'Die Nornen, ihre Spindel und ihr Spinnen am Weltenbaum, der Weltenachse der Himmelsmechanik',
+      text_titel_short => 'Die Nornen, ihre Spindel und ihr Spinnen am Weltenbaum',
+      text_undertitel_h2 => 'Der Weltenbaum als ruhende Achse des rotierenden Himmels, die Sternenbahnen als leuchtende Fäden der Zeit',
+      text_titel_discr_h3 => 'Eine nächtliche Eingebung über den Zusammenhang zwischen dem nordischen Weltenbaum Yggdrasil, den drei Nornen und der beobachtbaren Himmelsmechanik, und die sich daran anschließende Spurensuche bis zum Quirlen des Milchoceans in Angkor Wat',
+      jump_ary => array(
+        'OM:NPYo:Nornen-Weltenachse-Spindel:<init>' => array( Ani_init => ($FrQFT_g_Ani_idx = 0), Fig_init => ($FrQFT_g_Fig_idx = 0), Vid_init => ($FrQFT_g_Vid_idx = 0)),
+
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-WeltenachseZeitfaden' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SternspurenPolaris' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SternspurenBaeume' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorWatRelief' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-SamudraManthanGouache' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-AngkorThomSuedtor' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+          'OM:NPYo:Nornen-Weltenachse-Spindel:Vortext:Fig-BayonTempel' => array( headline_text => 'Abbildung '.(++$FrQFT_g_Fig_idx),/* headline_text_short => 'X' */),
+      ),
+    ),
     'OM:NPYo:Spiritualitaet-Psychologie' => array(
       url_abs => 'https://nsosp.org/de/Naturphilosophie-Yoga/Spiritualitaet-und-Psychologie.php',
       url_rel => $Glo_PathRel_back.'../de/Naturphilosophie-Yoga/Spiritualitaet-und-Psychologie.php',

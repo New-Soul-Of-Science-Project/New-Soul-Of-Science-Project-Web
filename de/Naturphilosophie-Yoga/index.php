@@ -146,6 +146,7 @@
                                 description => 'Der Blaue Lotus am Nil verhält sich wie der Sonnengruß und die Reinigung – Erleuchtung, Auskristallisieren und Materialisierung, der Weg von der Milch zur Butter zum Ghee'),
                       nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:Stein-der-Weisen'),
                       nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:Trimurti'),
+                      nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:Nornen-Weltenachse-Spindel'),
                       nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:Chakras-Kabbala-Tarot'),
                       nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:Anker-im-Milchocean'),
                       nSOSp_f_tableOfContents_elementAry( 'OM:NPYo:ExistenzLeichtigkeit'),

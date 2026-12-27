@@ -863,6 +863,40 @@
                                                          text => 'Das Taijitu oder Yin-Yang-Symbol veranschaulicht, dass das Dao eine Einheit hervorbringt, die aus dynamischen Gegensätzen besteht.'."\n".
                                                                   'Durch die dynamischen Gegensätze entsteht die Welt und ihre Natur, die uns Menschen beinhaltet.');
   
+  $NPYo_g_figure_ary_WeltenachseHimmelsrotationZeitfaden = array( fig_file_name => 'Naturphilosophie-Yoga/Weltenachse-Himmelsrotation-Zeitfaden_v01', figFileType => 'svg', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Weltenbaum als ruhende Achse, um die der Himmel rotiert, mit Zeitfaden und den drei Nornen Urd, Verdandi und Skuld', width => '660px', height => '505px', name => 'set local!',
+                                                         text => 'Schematische Darstellung der Grundidee: Der Weltenbaum steht als ruhende Achse unter dem Himmelspol, der Himmel rotiert um ihn, und aus der Drehung entsteht der Zeitfaden, den die drei Nornen Urd, Verdandi und Skuld spinnen.'."\n".
+                                                                 'Quelle: Schaubild nach meiner Eingebung, mit ChatGPT erstellt; ohne externe Bildquelle.');
+
+  $NPYo_g_figure_ary_SternspurenUmPolaris       = array( fig_file_name => 'Naturphilosophie-Yoga/Sternspuren-um-Polaris_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Konzentrische Sternspuren um den Himmelsnordpol bei Polaris', width => '500px', height => '498px', name => 'set local!',
+                                                         text => 'Sternspuren um Polaris, Langzeitbelichtung von über sieben Stunden, Nord-Arizona, 1982.'."\n".
+                                                                 'Fotograf: LCGS Russ. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Circumpolar_AZ81.jpg][][_blank]{}{Wikimedia Commons, Circumpolar AZ81.jpg}.'."\n".
+                                                                 'Lizenz: \jump[https://creativecommons.org/licenses/by-sa/3.0/][][_blank]{}{CC BY-SA 3.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_SternspurenUeberBaeumen    = array( fig_file_name => 'Naturphilosophie-Yoga/Sternspuren-ueber-Baeumen_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Sternspuren über Bäumen', width => '660px', height => '380px', name => 'set local!',
+                                                         text => 'Sternspuren über Bäumen, 2016.'."\n".
+                                                                 'Fotograf: Tom Mrazek. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Star_Trails_(157221829).jpeg][][_blank]{}{Wikimedia Commons, Star Trails (157221829).jpeg}, ursprünglich 500px.'."\n".
+                                                                 'Lizenz: \jump[https://creativecommons.org/licenses/by/3.0/][][_blank]{}{CC BY 3.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_AngkorWatReliefMilchocean  = array( fig_file_name => 'Naturphilosophie-Yoga/Angkor-Wat-Relief-Milchocean_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Relief zum Quirlen des Milchoceans in Angkor Wat', width => '660px', height => '438px', name => 'set local!',
+                                                         text => 'Ausschnitt aus dem Relief zum Quirlen des Milchoceans, Angkor Wat, Kambodscha.'."\n".
+                                                                 'Fotograf: Jadamta, 2012. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Angkor_Wat_-_Churning_of_the_Sea_of_Milk.JPG][][_blank]{}{Wikimedia Commons, Angkor Wat - Churning of the Sea of Milk.JPG}.'."\n".
+                                                                 'Das Relief ist alt, die Fotografie ist nicht gemeinfrei. Lizenz der Fotografie: \jump[https://creativecommons.org/licenses/by-sa/3.0/][][_blank]{}{CC BY-SA 3.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_SamudraManthanGouache      = array( fig_file_name => 'Naturphilosophie-Yoga/Samudra-Manthan-Gouache_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Historische indische Malerei zum Quirlen des Milchoceans', width => '660px', height => '447px', name => 'set local!',
+                                                         text => 'The Churning of the Milky Ocean, indische Gouache auf Papier, Company School, um 1820.'."\n".
+                                                                 'Quelle: \jump[https://www.britishmuseum.org/collection/object/A_2007-3005-7][][_blank]{}{British Museum, Objekt A_2007-3005-7}, über \jump[https://commons.wikimedia.org/wiki/File:The_Churning_of_the_Milky_Ocean.jpg][][_blank]{}{Wikimedia Commons, The Churning of the Milky Ocean.jpg}.'."\n".
+                                                                 'Gemeinfrei laut Commons, gekennzeichnet mit der \jump[https://creativecommons.org/publicdomain/mark/1.0/][][_blank]{}{Public Domain Mark 1.0}; die Rechtslage für fotografische Reproduktionen kann je nach Land abweichen.');
+
+  $NPYo_g_figure_ary_AngkorThomSuedtor          = array( fig_file_name => 'Naturphilosophie-Yoga/Angkor-Thom-Suedtor_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Dammweg am Südtor von Angkor Thom mit Devas und Asuras', width => '660px', height => '445px', name => 'set local!',
+                                                         text => 'Dammweg am Südtor von Angkor Thom mit den Devas auf der einen und den Asuras auf der anderen Seite.'."\n".
+                                                                 'Fotograf: Dennis G. Jarvis (archer10), 2009. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Devas_line_up_opposite_to_Asuras_in_Angkor_Thom_Hindu_temple_complex.jpg][][_blank]{}{Wikimedia Commons, Devas line up opposite to Asuras in Angkor Thom Hindu temple complex.jpg}, ursprünglich \jump[https://www.flickr.com/photos/22490717@N02/3595016972][][_blank]{}{Flickr}.'."\n".
+                                                                 'Lizenz: \jump[https://creativecommons.org/licenses/by-sa/2.0/][][_blank]{}{CC BY-SA 2.0}. Verkleinerte Wiedergabe.');
+
+  $NPYo_g_figure_ary_BayonTempel                = array( fig_file_name => 'Naturphilosophie-Yoga/Bayon-Tempel_v01', figPDF_is => false, figBigger_is => true, fig_alt_description => 'Außenansicht des Bayon-Tempels in Angkor Thom', width => '660px', height => '495px', name => 'set local!',
+                                                         text => 'Außenansicht des Bayon-Tempels im Zentrum von Angkor Thom.'."\n".
+                                                                 'Fotograf: KhalidAlzeyoudi, 2025. Quelle: \jump[https://commons.wikimedia.org/wiki/File:Bayon_Temple_Exterior_View.jpg][][_blank]{}{Wikimedia Commons, Bayon Temple Exterior View.jpg}.'."\n".
+                                                                 'Der Gemeinfreiheit gewidmet: \jump[https://creativecommons.org/publicdomain/zero/1.0/][][_blank]{}{CC0 1.0}. Verkleinerte Wiedergabe.');
+
   $NPYo_g_youtube_ary_ChurningTheSeaOfMilk      = array( video_title => 'Churning The Sea of Milk? Samudra Manthan Revealed | Praveen Mohan', source => 'https://www.youtube-nocookie.com/embed/Bu9vjNj1sqQ?si=3YDi1CNr3oeqSfWs', width => '560', height => '315'/* YouTube sagt 315px, was eine schwarze Kante oben und unten gibt */, name => 'set local',
                                                          text => '›Churning the sea of milk‹ meint ›Das Milchmeer umrühren‹ oder ›Den Milchocean quirlen‹.'."\n".
                                                                    'Dies ist eine zentrale hinduistische Legende, bei der Götter (Devas) und Dämonen (Asuras) gemeinsam den kosmischen Ozean aufwirbelten, um den Nektar der Unsterblichkeit (Amrita) zu gewinnen.'."\n".

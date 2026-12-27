@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="780" viewBox="0 0 340 260">
+  <title>Weltenbaum, Himmelsrotation und Zeitfaden</title>
+  <rect x="0" y="0" width="340" height="260" rx="8" fill="#fbfaf7"/>
+  <g stroke="#8296ac" stroke-width=".8" fill="none" stroke-dasharray="4 4">
+    <ellipse cx="170" cy="93" rx="34" ry="12.58"/>
+    <ellipse cx="170" cy="93" rx="66" ry="24.42"/>
+    <ellipse cx="170" cy="93" rx="100" ry="37"/>
+    <ellipse cx="170" cy="93" rx="132" ry="48.84"/>
+  </g>
+  <g stroke="#8296ac" stroke-width="1.2">
+    <path d="M37 91h6 M40 88v6 M97 72h6 M100 69v6 M205 81h6 M208 78v6 M263 70h6 M266 67v6 M282 110h6 M285 107v6 M129 128h6 M132 125v6 M223 133h6 M226 130v6 M75 112h6 M78 109v6 M148 60h6 M151 57v6 M190 53h6 M193 50v6"/>
+  </g>
+  <path d="M170 17 V232" stroke="#525961" stroke-dasharray="5 4" opacity=".8"/>
+  <circle cx="170" cy="17" r="2" fill="#525961"/>
+  <path d="M159 202 Q164 151 165 100 L147 70 L166 84 L169 43 L177 87 L198 66 L177 106 Q176 161 182 202 L207 221 L177 213 L170 231 L161 213 L134 223 Z" fill="#927044" fill-opacity=".85"/>
+  <path d="M170 132 C112 137 113 149 170 153 S226 168 170 174 S128 190 170 195 Q208 208 242 234" stroke="#b37c22" stroke-width="2.4" fill="none"/>
+  <path d="M44 104 C44 152 283 159 298 104" stroke="#8296ac" stroke-width="1.5" fill="none"/>
+  <path d="M298 104 l-9 7 9 3 Z" fill="#8296ac"/>
+  <g fill="#253242" font-family="DejaVu Sans,sans-serif" font-size="10">
+    <text x="182" y="22">Himmelspol</text>
+    <text x="15" y="40">Himmelsrotation</text>
+    <text x="191" y="186">Weltenbaum</text>
+    <text x="249" y="235">Zeitfaden</text>
+    <text x="52" y="248" text-anchor="middle">Urd</text>
+    <text x="170" y="248" text-anchor="middle">Verdandi</text>
+    <text x="290" y="248" text-anchor="middle">Skuld</text>
+  </g>
+</svg>
